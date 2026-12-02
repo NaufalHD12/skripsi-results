@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "nodes": 6261,
+    "edges": 7280,
+    "mention_decisions": {
+      "exact": 6261
+    },
+    "edges_with_multiple_documents": 64,
+    "final_graph": {
+      "nodes": 13571,
+      "edges": 29203,
+      "article_nodes": 30,
+      "assertion_nodes": 7280,
+      "weakly_connected_components": 9,
+      "largest_component_nodes": 13563,
+      "largest_component_ratio": 0.9994105077002432
+    }
+  },
+  "proposed": {
+    "nodes": 3851,
+    "edges": 3493,
+    "mention_decisions": {
+      "separate": 1336,
+      "no_equivalent_candidate": 1632,
+      "unsupported_equivalence": 883,
+      "context": 476,
+      "explicit_acronym": 76
+    },
+    "edges_with_multiple_documents": 17,
+    "final_graph": {
+      "nodes": 7374,
+      "edges": 13992,
+      "article_nodes": 30,
+      "assertion_nodes": 3493,
+      "weakly_connected_components": 1,
+      "largest_component_nodes": 7374,
+      "largest_component_ratio": 1.0
+    }
+  }
+}

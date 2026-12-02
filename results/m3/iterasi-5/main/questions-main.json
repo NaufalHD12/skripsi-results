@@ -1,0 +1,4224 @@
+{
+  "source_paper": "10.1038/s41598-023-33607-z",
+  "structure_paper": "10.18653/v1/2025.findings-emnlp.568",
+  "personas": [
+    {
+      "id": "pemrosesan-teks",
+      "label": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "documents": [
+        "2020-klasifikasi-auto-keras",
+        "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+        "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+        "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+        "2024-deteksi-berita-hoaks-bert",
+        "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho"
+      ]
+    },
+    {
+      "id": "sentimen",
+      "label": "Peneliti analisis sentimen dan opini publik",
+      "documents": [
+        "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+        "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+        "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+        "2022-analisis-sentimen-vaksinasi-covid19-svm",
+        "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen",
+        "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som"
+      ]
+    },
+    {
+      "id": "citra-medis",
+      "label": "Peneliti analisis citra medis",
+      "documents": [
+        "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+        "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+        "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+        "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+        "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas"
+      ]
+    },
+    {
+      "id": "visi-komputer",
+      "label": "Peneliti visi komputer untuk aplikasi praktis",
+      "documents": [
+        "2020-deeplearning-airsim",
+        "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+        "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+        "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+        "2025-sistem-deteksi-penyakit-ikan-koi-yolov5",
+        "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe"
+      ]
+    },
+    {
+      "id": "data-publik",
+      "label": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "documents": [
+        "2020-dbd-haima-ann",
+        "2020-xgboost-kebakaran-hutan",
+        "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means",
+        "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma",
+        "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur",
+        "2025-klasifikasi-stunting-kombinasi-knn-kmeans",
+        "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana masalah klasifikasi komentar video instruksional populer bertemakan pekarangan perkotaan dan klasifikasi teks berita bahasa Indonesia masing-masing diselesaikan oleh metode atau model yang digunakan dalam studinya?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0003",
+          "page": 1,
+          "quote": "Pekerjaan klasifikasi komentar dapat diselesaikan dengan mudah menggunakan Auto-Keras karena proses pemilihan model"
+        },
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0002",
+          "page": 1,
+          "quote": "Makalah ini bertujuan menganalisis penerapan kombinasi dua buah metode deep learning, yaitu CNN dan LSTM (C-LSTM)"
+        }
+      ]
+    },
+    {
+      "id": "q002",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Metode atau model apa yang digunakan untuk menangani masalah klasifikasi komentar video instruksional populer bertemakan pekarangan perkotaan dan klasifikasi dialek Bahasa Jawa berbentuk teks?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0015",
+          "page": 2,
+          "quote": "Auto-Keras merupakan framework AutoML untuk deep learning, proses pembangunan model menggunakan algoritma neural architecture search (NAS)"
+        },
+        {
+          "document": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+          "segment": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes:0004",
+          "page": 1,
+          "quote": "Data akan diolah dan dianalisis menggunakan algoritma Multinomial Naives Bayes karena cepat dalam proses perhitungan"
+        }
+      ]
+    },
+    {
+      "id": "q003",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana pendekatan yang digunakan untuk mengatasi masalah klasifikasi komentar video instruksional tanpa latar belakang machine learning, dan bagaimana pendekatan yang digunakan untuk mengatasi masalah pengelompokan berita Bahasa Indonesia tanpa label?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0015",
+          "page": 2,
+          "quote": "Automated Machine Learning (AutoML) memungkinkan seseorang yang tidak memiliki latar belakang keilmuan dasar machine learning dapat menyelesaikan pekerjaan klasifikasi data dengan mudah."
+        },
+        {
+          "document": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+          "segment": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding:0003",
+          "page": 1,
+          "quote": "Salah satu metode data mining yang dapat digunakan untuk mengelompokkan berita tanpa label, jumlah yang besar, dan sulit dilakukan secara manual adalah klastering."
+        }
+      ]
+    },
+    {
+      "id": "q004",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Metode atau model apa yang diterapkan untuk menyelesaikan masalah klasifikasi komentar video instruksional populer bertemakan pekarangan perkotaan dan deteksi berita hoaks?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0003",
+          "page": 1,
+          "quote": "Pekerjaan klasifikasi komentar dapat diselesaikan dengan mudah menggunakan Auto-Keras karena proses pemilihan model"
+        },
+        {
+          "document": "2024-deteksi-berita-hoaks-bert",
+          "segment": "2024-deteksi-berita-hoaks-bert:0018",
+          "page": 2,
+          "quote": "kami melakukan pendeteksian berita hoaks menggunakan metode fine-tuning BERT"
+        }
+      ]
+    },
+    {
+      "id": "q005",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana masalah klasifikasi komentar video instruksional populer bertemakan pekarangan perkotaan dan klasifikasi berita hoaks Program Makan Bergizi Gratis masing-masing diselesaikan oleh metode atau model yang digunakan?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0015",
+          "page": 2,
+          "quote": "Auto-Keras merupakan framework AutoML untuk deep learning, proses pembangunan model menggunakan algoritma neural architecture search (NAS)"
+        },
+        {
+          "document": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho",
+          "segment": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho:0018",
+          "page": 4,
+          "quote": "Metode klasifikasi yang digunakan dalam penelitian ini adalah K-Nearest Neighbor (KNN) dan Naïve Bayes"
+        }
+      ]
+    },
+    {
+      "id": "q006",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Dari mana asal teks pada studi C-LSTM dan apa saja variasi bahasa dalam set data studi Naive Bayes untuk dialek Jawa?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0003",
+          "page": 1,
+          "quote": "Data yang digunakan adalah teks berita bahasa Indonesia yang dikumpulkan dari portal-portal berita berbahasa Indonesia."
+        },
+        {
+          "document": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+          "segment": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes:0010",
+          "page": 1,
+          "quote": "Dataset yang digunakan dalam penelitian ini merupakan dataset Bahasa Jawa dengan Dialek Cirebon, Dialek Tegal dan Dialek Jawa Timur."
+        }
+      ]
+    },
+    {
+      "id": "q007",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan peran dataset berita berlabel kategori dalam studi C-LSTM dengan peran dataset berita tanpa label dari portal Tempo dalam studi klasterisasi K-Means dan Word Embedding?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0003",
+          "page": 1,
+          "quote": "Data yang dikumpulkan dikelompokkan menjadi tiga kategori berita berdasarkan lingkupnya, yaitu “Nasional”, “Internasional”, dan “Regional”."
+        },
+        {
+          "document": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+          "segment": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding:0004",
+          "page": 1,
+          "quote": "Sumber data yang digunakan adalah berita dari portal berita “Tempo” yang terdiri dari 520863 berita."
+        }
+      ]
+    },
+    {
+      "id": "q008",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan jenis dan peran data yang digunakan dalam studi klasifikasi teks berita bahasa Indonesia dengan C-LSTM dibandingkan dengan studi deteksi berita hoaks menggunakan BERT?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0022",
+          "page": 2,
+          "quote": "Terdapat 5.000 dokumen berita yang berhasil dikumpulkan."
+        },
+        {
+          "document": "2024-deteksi-berita-hoaks-bert",
+          "segment": "2024-deteksi-berita-hoaks-bert:0003",
+          "page": 1,
+          "quote": "data yang digunakan berasal dari tiga dataset publik yang diunduh dari website bernama “onlineacademiccommunity.uvic.ca”, “HuggingFace.co” dan “Kaggle.com”."
+        }
+      ]
+    },
+    {
+      "id": "q009",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan sumber dan peran data berita dalam studi klasifikasi C-LSTM dengan studi klasifikasi Naive Bayes berbasis TF-IDF untuk berita hoaks Program Makan Bergizi Gratis?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0022",
+          "page": 2,
+          "quote": "Teks berita dikumpulkan dari portal berita Detik, Suara, CNN Indonesia, Tribun, Tempo, dan Kompas."
+        },
+        {
+          "document": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho",
+          "segment": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho:0013",
+          "page": 2,
+          "quote": "Data berita fakta diperoleh dari media online terpercaya seperti CNN Indonesia dan CNBC Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "q010",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan peran dataset dialek Bahasa Jawa dalam studi Naive Bayes dengan peran dataset berita Tempo dalam studi klasterisasi K-Means dan Word Embedding terhadap masalah yang dihadapi?",
+      "evidence": [
+        {
+          "document": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+          "segment": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes:0003",
+          "page": 1,
+          "quote": "dialek yang digunakan sebagai dataset hanya dibatasi menjadi 3 dialek terpopuler dari setiap provinsi"
+        },
+        {
+          "document": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+          "segment": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding:0002",
+          "page": 1,
+          "quote": "Kesulitan ini semakin kompleks dengan tidak adanya kelas atau label pada berita tersebut."
+        }
+      ]
+    },
+    {
+      "id": "q011",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Untuk studi Naive Bayes pada bahasa daerah dan studi BERT pada berita daring, apa cakupan klasifikasi yang diteliti masing-masing?",
+      "evidence": [
+        {
+          "document": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+          "segment": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes:0010",
+          "page": 1,
+          "quote": "klasifikasi dialek di Pulau Jawa. Dataset yang digunakan dalam penelitian ini merupakan dataset Bahasa Jawa"
+        },
+        {
+          "document": "2024-deteksi-berita-hoaks-bert",
+          "segment": "2024-deteksi-berita-hoaks-bert:0003",
+          "page": 1,
+          "quote": "memerangi penyebaran berita hoaks di dunia digital yang semakin kompleks dengan melakukan klasifikasi berita benar dan berita hoaks"
+        }
+      ]
+    },
+    {
+      "id": "q012",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa batas cakupan yang ditetapkan dua studi Naive Bayes, baik untuk pemilihan dialek Jawa maupun untuk topik deteksi berita hoaks berbasis TF-IDF?",
+      "evidence": [
+        {
+          "document": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+          "segment": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes:0003",
+          "page": 1,
+          "quote": "dialek yang digunakan sebagai dataset hanya dibatasi menjadi 3 dialek terpopuler dari setiap provinsi"
+        },
+        {
+          "document": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho",
+          "segment": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho:0010",
+          "page": 2,
+          "quote": "klasifikasi berita hoaks terkait Program MBG, guna memperoleh metode yang paling efektif"
+        }
+      ]
+    },
+    {
+      "id": "q013",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Untuk tujuan praktis apa studi pengelompokan berita memakai K-Means dan Word Embedding, dan untuk tujuan apa studi klasifikasi berita daring memakai BERT?",
+      "evidence": [
+        {
+          "document": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+          "segment": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding:0002",
+          "page": 1,
+          "quote": "Analisis konten dari berita yang belum memiliki kelas atau label dapat dilakukan dengan pendekatan data mining"
+        },
+        {
+          "document": "2024-deteksi-berita-hoaks-bert",
+          "segment": "2024-deteksi-berita-hoaks-bert:0010",
+          "page": 2,
+          "quote": "Dengan klasifikasi sebuah berita, berita tersebut akan diberi label bahwa berita tersebut benar atau hoaks."
+        }
+      ]
+    },
+    {
+      "id": "q014",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Bagaimana tujuan pengolahan berita dengan K-Means dan Word Embedding berbeda dari tujuan pengolahan berita dengan Naive Bayes berbasis TF-IDF pada kedua studi?",
+      "evidence": [
+        {
+          "document": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+          "segment": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding:0002",
+          "page": 1,
+          "quote": "Analisis konten dari berita yang belum memiliki kelas atau label dapat dilakukan dengan pendekatan data mining"
+        },
+        {
+          "document": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho",
+          "segment": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho:0010",
+          "page": 2,
+          "quote": "klasifikasi berita hoaks terkait Program MBG, guna memperoleh metode yang paling efektif"
+        }
+      ]
+    },
+    {
+      "id": "q015",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Bagaimana cakupan topik berita pada studi deteksi hoaks berbasis BERT dibandingkan dengan studi deteksi hoaks berbasis Naive Bayes dan TF-IDF?",
+      "evidence": [
+        {
+          "document": "2024-deteksi-berita-hoaks-bert",
+          "segment": "2024-deteksi-berita-hoaks-bert:0032",
+          "page": 4,
+          "quote": "sebagian besar artikel berfokus pada topik politik dan berita dunia."
+        },
+        {
+          "document": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho",
+          "segment": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho:0010",
+          "page": 2,
+          "quote": "klasifikasi berita hoaks terkait Program MBG, guna memperoleh metode yang paling efektif"
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metrik evaluasi yang dilaporkan untuk mengukur kinerja model klasifikasi pada studi yang menggunakan Auto-Keras untuk komentar video instruksional dan studi yang menerapkan Convolutional Long Short-Term Memory untuk teks berita berbahasa Indonesia?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0033",
+          "page": 8,
+          "quote": "nilai akurasi dan loss pada fase training model word embedding sedikit lebih baik dari n-gram mencapai 86.91% dan 86.33%"
+        },
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0003",
+          "page": 1,
+          "quote": "nilai F1-score yang diperoleh dari hasil klasifikasi menggunakan metode C-LSTM adalah sebesar 93,27%"
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Metrik evaluasi apa yang digunakan untuk menilai kinerja klasifikasi pada studi Auto-Keras untuk komentar video dan studi Naive Bayes untuk dialek bahasa Jawa, dan bagaimana konteks evaluasi masing-masing dilaporkan?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0018",
+          "page": 2,
+          "quote": "Akurasi model klasifikasi pada komentar video (kalimat apresiasi, kalimat pertanyaan, & kalimat pernyataan) dari Auto-Keras akan diukur secara empiris"
+        },
+        {
+          "document": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+          "segment": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes:0004",
+          "page": 1,
+          "quote": "Algoritma akan diuji menggunakan K-fold Cross Validation untuk mengetahui performa algoritma Multinomial Naives Bayes"
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana cara evaluasi kinerja model dilaporkan pada studi klasifikasi komentar video dengan Auto-Keras dan studi klasterisasi berita bahasa Indonesia dengan K-Means dan word embedding?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0033",
+          "page": 8,
+          "quote": "Dari hasil evaluasi model, nilai akurasi dan loss pada fase training model word embedding sedikit lebih baik dari n-gram mencapai 86.91% dan 86.33%"
+        },
+        {
+          "document": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+          "segment": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding:0100",
+          "page": 5,
+          "quote": "peneliti menggunakan silhouette coefficient sebagai metode evaluasi klaster"
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Metrik evaluasi apa yang dilaporkan untuk mengukur kinerja pada studi Auto-Keras untuk klasifikasi komentar video dan studi BERT untuk deteksi berita hoaks?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0033",
+          "page": 8,
+          "quote": "nilai akurasi dan loss pada fase training model word embedding sedikit lebih baik dari n-gram mencapai 86.91% dan 86.33%"
+        },
+        {
+          "document": "2024-deteksi-berita-hoaks-bert",
+          "segment": "2024-deteksi-berita-hoaks-bert:0004",
+          "page": 1,
+          "quote": "Hasil evaluasi menunjukkan bahwa model klasifikasi BERT memiliki akurasi sebesar 76% pada data validasi"
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metrik evaluasi kinerja dilaporkan pada studi Auto-Keras untuk komentar video instruksional dan studi Naïve Bayes berbasis TF-IDF untuk klasifikasi berita hoaks?",
+      "evidence": [
+        {
+          "document": "2020-klasifikasi-auto-keras",
+          "segment": "2020-klasifikasi-auto-keras:0033",
+          "page": 8,
+          "quote": "nilai akurasi dan loss pada fase training model word embedding sedikit lebih baik dari n-gram mencapai 86.91% dan 86.33%"
+        },
+        {
+          "document": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho",
+          "segment": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho:0023",
+          "page": 4,
+          "quote": "Pengukuran kinerja model memakai beberapa parameter evaluasi yang diperoleh dari confusion matrix, yaitu accuracy, precision, recall, dan F1-score"
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan data antara eksperimen klasifikasi teks berita berbahasa Indonesia dengan C-LSTM dan klasifikasi dialek Bahasa Jawa dengan Naive Bayes, khususnya pada tahap pembagian data dan tahap prapemrosesan teks yang diterapkan?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0033",
+          "page": 3,
+          "quote": "Proses terakhir adalah proses data splitting, yang berfungsi membagi dataset menjadi data latih dan data uji."
+        },
+        {
+          "document": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+          "segment": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes:0031",
+          "page": 3,
+          "quote": "Pada penelitian ini hanya digunakan 4 tahapan text preprocessing dari semua tahapan yang ada yaitu cleansing, casefolding, tokenizing dan indexing with term frequency (TF)."
+        }
+      ]
+    },
+    {
+      "id": "q022",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan konfigurasi eksperimen antara studi klasifikasi teks berita dengan C-LSTM dan studi klasterisasi berita dengan K-Means dan Word Embedding, khususnya dalam hal variabel atau parameter yang divariasikan selama eksperimen?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0051",
+          "page": 4,
+          "quote": "Eksperimen dilakukan pada tiga buah nilai, yaitu jumlah dokumen untuk latihan, nilai learning rate, dan ukuran batch."
+        },
+        {
+          "document": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+          "segment": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding:0110",
+          "page": 6,
+          "quote": "Adapun nilai parameter yang digunakan yaitu embedding size 100, 200, 300 dan min count 1, 2, 3."
+        }
+      ]
+    },
+    {
+      "id": "q023",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan tahap penyiapan masukan antara studi klasifikasi teks berita dengan C-LSTM dan studi deteksi berita hoaks dengan BERT, khususnya pada proses pembagian data dan tokenisasi yang diterapkan sebelum pelatihan model?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0033",
+          "page": 3,
+          "quote": "Proses terakhir adalah proses data splitting, yang berfungsi membagi dataset menjadi data latih dan data uji."
+        },
+        {
+          "document": "2024-deteksi-berita-hoaks-bert",
+          "segment": "2024-deteksi-berita-hoaks-bert:0028",
+          "page": 3,
+          "quote": "Data digabungkan dari dua file (True.csv dan Fake.csv), diberi label, dan di-tokenisasi dengan BERT."
+        }
+      ]
+    },
+    {
+      "id": "q024",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan tahap penyiapan masukan teks yang diterapkan pada studi klasifikasi teks berita berbahasa Indonesia dengan C-LSTM dan studi klasifikasi berita hoaks Program Makan Bergizi Gratis dengan Naïve Bayes berbasis TF-IDF, khususnya pada tindakan pemrosesan data sebelum pemodelan?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks",
+          "segment": "2021-penerapan-convolutional-long-short-term-memory-untuk-klasifikasi-teks:0033",
+          "page": 3,
+          "quote": "Proses terakhir adalah proses data splitting, yang berfungsi membagi dataset menjadi data latih dan data uji."
+        },
+        {
+          "document": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho",
+          "segment": "2026-naive-bayes-berbasis-tf-idf-meningkatkan-kinerja-klasifikasi-berita-ho:0012",
+          "page": 2,
+          "quote": "preprocessing teks (case folding, tokenization, stopword removal, dan stemming), ekstraksi fitur menggunakan TF-IDF"
+        }
+      ]
+    },
+    {
+      "id": "q025",
+      "persona": "Peneliti pemrosesan teks dan klasifikasi dokumen",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan data antara studi klasifikasi dialek Bahasa Jawa dengan Naive Bayes dan studi klasterisasi berita Bahasa Indonesia dengan K-Means dan Word Embedding, khususnya pada tahap prapemrosesan teks yang diterapkan sebelum pemodelan?",
+      "evidence": [
+        {
+          "document": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes",
+          "segment": "2022-klasifikasi-dialek-bahasa-jawa-naive-bayes:0031",
+          "page": 3,
+          "quote": "Pada penelitian ini hanya digunakan 4 tahapan text preprocessing dari semua tahapan yang ada yaitu cleansing, casefolding, tokenizing dan indexing with term frequency (TF)."
+        },
+        {
+          "document": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding",
+          "segment": "2023-klasterisasi-berita-bahasa-indonesia-kmeans-word-embedding:0075",
+          "page": 4,
+          "quote": "Tahapan text preprocessing yang ( dilakukan yaitu, data cleaning, filtering, tokenizing, a case folding, stemming."
+        }
+      ]
+    },
+    {
+      "id": "q026",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode yang digunakan untuk menangani masalah identifikasi sentimen publik dan topik pembicaraan pariwisata Lombok secara manual, dibandingkan dengan metode untuk menangani masalah ketidakseimbangan kelas pada analisis sentimen gadget berbasis aspek?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0002",
+          "page": 1,
+          "quote": "sangat sulit untuk melakukan identifikasi sentimen publik maupun topik pembicaraan secara manual"
+        },
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0022",
+          "page": 2,
+          "quote": "Salah satu cara untuk menangani hal tersebut yaitu menggunakan Synthetic Minority Over-sampling Technique (SMOTE)"
+        }
+      ]
+    },
+    {
+      "id": "q027",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode yang digunakan untuk menangani masalah sulitnya identifikasi sentimen publik pariwisata Lombok secara manual, dibandingkan dengan metode untuk menangani masalah kelangkaan minyak goreng berdasarkan opini masyarakat terhadap Kementerian Perdagangan?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0002",
+          "page": 1,
+          "quote": "sangat sulit untuk melakukan identifikasi sentimen publik maupun topik pembicaraan secara manual"
+        },
+        {
+          "document": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+          "segment": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw:0012",
+          "page": 3,
+          "quote": "menganalisis opini masyarakat Indonesia mengenai kelangkaan minyak goreng dengan menggunakan metode Naïve Bayes"
+        }
+      ]
+    },
+    {
+      "id": "q028",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode yang digunakan untuk menangani masalah identifikasi sentimen publik pariwisata Lombok secara manual, dibandingkan dengan metode untuk menangani masalah pro dan kontra kebijakan vaksinasi COVID-19 di Twitter?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0002",
+          "page": 1,
+          "quote": "sangat sulit untuk melakukan identifikasi sentimen publik maupun topik pembicaraan secara manual"
+        },
+        {
+          "document": "2022-analisis-sentimen-vaksinasi-covid19-svm",
+          "segment": "2022-analisis-sentimen-vaksinasi-covid19-svm:0002",
+          "page": 1,
+          "quote": "Kebijakan vaksinasi COVID-19 di Indonesia menimbulkan pro dan kontra"
+        }
+      ]
+    },
+    {
+      "id": "q029",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode yang digunakan untuk menangani masalah identifikasi sentimen publik pariwisata Lombok secara manual, dibandingkan dengan metode untuk menangani masalah ketidakseimbangan kelas yang menurunkan performa klasifikasi sentimen wisata berbahasa Indonesia?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0002",
+          "page": 1,
+          "quote": "sangat sulit untuk melakukan identifikasi sentimen publik maupun topik pembicaraan secara manual"
+        },
+        {
+          "document": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen",
+          "segment": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen:0002",
+          "page": 1,
+          "quote": "masalah ketidakseimbangan kelas yang dapat menurunkan performa klasifikasi"
+        }
+      ]
+    },
+    {
+      "id": "q030",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode yang digunakan untuk menangani masalah identifikasi sentimen publik pariwisata Lombok secara manual, dibandingkan dengan metode untuk menangani masalah efisiensi komputasi pada analisis sentimen Bahasa Indonesia skala besar?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0002",
+          "page": 1,
+          "quote": "sangat sulit untuk melakukan identifikasi sentimen publik maupun topik pembicaraan secara manual"
+        },
+        {
+          "document": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som",
+          "segment": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som:0002",
+          "page": 1,
+          "quote": "efisiensi komputasi menjadi aspek krusial dalam penerapan analisis sentimen Bahasa Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "q031",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Apa jenis data yang digunakan dalam studi perbandingan Naïve Bayes, SVM, dan k-NN untuk sentimen gadget berbasis aspek, dan bagaimana data tersebut mendukung masalah analisis sentimen yang diangkat, dibandingkan dengan data tweet yang digunakan dalam studi sentimen terhadap Kementrian Perdagangan?",
+      "evidence": [
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0034",
+          "page": 3,
+          "quote": "Dataset penelitian berupa teks komentar Youtube bahasa Indonesia mengenai Gadget Samsung Galaxy Z Flip 3"
+        },
+        {
+          "document": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+          "segment": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw:0002",
+          "page": 1,
+          "quote": "Data yang digunakan pada penelitian ini adalah postingan tweet yang diberikan masyarakat"
+        }
+      ]
+    },
+    {
+      "id": "q032",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana peran data komentar Youtube dalam mendukung metode klasifikasi pada studi sentimen gadget berbasis aspek, dan bagaimana peran data tweet dalam mendukung metode SVM pada studi sentimen vaksinasi COVID-19?",
+      "evidence": [
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0031",
+          "page": 3,
+          "quote": "dataset yang digunakan bersumber dari komentar Youtube mengenai gadget Samsung Galaxy Z Flip 3"
+        },
+        {
+          "document": "2022-analisis-sentimen-vaksinasi-covid19-svm",
+          "segment": "2022-analisis-sentimen-vaksinasi-covid19-svm:0002",
+          "page": 1,
+          "quote": "Penelitian ini bertujuan untuk mengetahui tanggapan masyarakat terhadap vaksinasi COVID-19"
+        }
+      ]
+    },
+    {
+      "id": "q033",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan jenis data yang digunakan antara studi sentimen gadget berbasis aspek dengan studi trade-off performa dan stabilitas klasifikasi sentimen wisata, dan bagaimana masing-masing data tersebut berperan dalam masalah ketidakseimbangan kelas yang ditangani?",
+      "evidence": [
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0039",
+          "page": 3,
+          "quote": "Setelah dilakukan seleksi, didapatkan sebanyak 1.391 komentar yang sesuai dengan penelitian"
+        },
+        {
+          "document": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen",
+          "segment": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen:0033",
+          "page": 3,
+          "quote": "Dataset yang digunakan dalam penelitian ini merupakan dataset ulasan pengguna pada objek wisata di Kabupaten Indramayu"
+        }
+      ]
+    },
+    {
+      "id": "q034",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana peran data komentar Youtube dalam mendukung perbandingan metode klasifikasi pada studi sentimen gadget, dan bagaimana peran dataset Indo4B dalam mendukung pengembangan metode DistilBERT dengan Fuzzy SOM pada studi sentimen Bahasa Indonesia?",
+      "evidence": [
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0047",
+          "page": 4,
+          "quote": "Tiga algoritma klasifikasi yang digunakan yaitu NB, SVM, dan k-NN"
+        },
+        {
+          "document": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som",
+          "segment": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som:0003",
+          "page": 1,
+          "quote": "Dataset Indo4B digunakan melalui tahapan preprocessing, pelabelan, dan fine-tuning dengan model DistilBERT"
+        }
+      ]
+    },
+    {
+      "id": "q035",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan jenis data yang digunakan dalam studi sentimen terhadap Kementrian Perdagangan dan studi sentimen vaksinasi COVID-19, serta bagaimana masing-masing data tersebut berperan dalam masalah analisis opini publik yang diangkat?",
+      "evidence": [
+        {
+          "document": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+          "segment": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw:0002",
+          "page": 1,
+          "quote": "diambil sebanyak 1000 tweet"
+        },
+        {
+          "document": "2022-analisis-sentimen-vaksinasi-covid19-svm",
+          "segment": "2022-analisis-sentimen-vaksinasi-covid19-svm:0054",
+          "page": 8,
+          "quote": "data latih sebesar 47 410 tweet dan data uji sebesar 15 713 tweet"
+        }
+      ]
+    },
+    {
+      "id": "q036",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Topik opini apa yang dikaji pada studi Twitter tentang Kementerian Perdagangan dan studi tentang performa serta stabilitas model sentimen?",
+      "evidence": [
+        {
+          "document": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+          "segment": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw:0012",
+          "page": 3,
+          "quote": "menganalisis opini masyarakat Indonesia mengenai kelangkaan minyak goreng dengan menggunakan metode Naïve Bayes"
+        },
+        {
+          "document": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen",
+          "segment": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen:0033",
+          "page": 3,
+          "quote": "Dataset yang digunakan dalam penelitian ini merupakan dataset ulasan pengguna pada objek wisata di Kabupaten Indramayu yang diambil dari platform Google Reviews."
+        }
+      ]
+    },
+    {
+      "id": "q037",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa fokus penerapan analisis sentimen pada studi Naive Bayes tentang Kementerian Perdagangan dan studi DistilBERT dengan Fuzzy SOM?",
+      "evidence": [
+        {
+          "document": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+          "segment": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw:0012",
+          "page": 3,
+          "quote": "tujuan penelitian ini adalah untuk menganalisis opini masyarakat Indonesia mengenai kelangkaan minyak goreng dengan menggunakan metode Naïve Bayes"
+        },
+        {
+          "document": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som",
+          "segment": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som:0002",
+          "page": 1,
+          "quote": "Penelitian ini bertujuan mengembangkan metode analisis sentimen teks Bahasa Indonesia dengan menyederhanakan arsitektur deep learning IndoBERT menjadi DistilBERT"
+        }
+      ]
+    },
+    {
+      "id": "q038",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Untuk keperluan apa studi sentimen pengguna Twitter memakai SVM pada konteks vaksinasi, dan apa sasaran pengujian studi sentimen ulasan wisata?",
+      "evidence": [
+        {
+          "document": "2022-analisis-sentimen-vaksinasi-covid19-svm",
+          "segment": "2022-analisis-sentimen-vaksinasi-covid19-svm:0011",
+          "page": 2,
+          "quote": "sentimen pengguna Twitter terhadap vaksinasi COVID-19 di Indonesia dilakukan dalam penelitian ini untuk melihat polaritas opini masyarakat terhadap kebijakan vaksinasi"
+        },
+        {
+          "document": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen",
+          "segment": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen:0002",
+          "page": 1,
+          "quote": "Penelitian ini bertujuan untuk menganalisis performa dan stabilitas model klasifikasi sentimen pada dataset ulasan wisata berbahasa Indonesia yang berukuran kecil dan tidak seimbang."
+        }
+      ]
+    },
+    {
+      "id": "q039",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa tanggapan masyarakat yang hendak dipetakan melalui SVM pada studi kesehatan publik, dan apa tujuan pengembangan DistilBERT dengan Fuzzy SOM pada studi sentimen?",
+      "evidence": [
+        {
+          "document": "2022-analisis-sentimen-vaksinasi-covid19-svm",
+          "segment": "2022-analisis-sentimen-vaksinasi-covid19-svm:0002",
+          "page": 1,
+          "quote": "Penelitian ini bertujuan untuk mengetahui tanggapan masyarakat terhadap vaksinasi COVID-19 dengan melihat distribusi kata dan membuat model klasifikasi support vector machine (SVM)."
+        },
+        {
+          "document": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som",
+          "segment": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som:0002",
+          "page": 1,
+          "quote": "sulit diterapkan pada skenario pemrosesan data skala besar secara realtime atau pada perangkat dengan spesifikasi terbatas"
+        }
+      ]
+    },
+    {
+      "id": "q040",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa kendala praktis yang melatarbelakangi studi sentimen ulasan wisata dan studi pengembangan metode berbasis DistilBERT dengan Fuzzy SOM?",
+      "evidence": [
+        {
+          "document": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen",
+          "segment": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen:0002",
+          "page": 1,
+          "quote": "Analisis sentimen pada dataset berukuran kecil sering menghadapi masalah ketidakseimbangan kelas yang dapat menurunkan performa klasifikasi."
+        },
+        {
+          "document": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som",
+          "segment": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som:0002",
+          "page": 1,
+          "quote": "efisiensi komputasi menjadi aspek krusial dalam penerapan analisis sentimen Bahasa Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "q041",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metrik evaluasi yang dilaporkan untuk menilai kinerja model klasifikasi sentimen pada studi pariwisata Lombok dengan Naive Bayes dan pada studi perbandingan Naive Bayes, SVM, serta k-NN untuk sentimen gadget berbasis aspek?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0003",
+          "page": 1,
+          "quote": "nilai akurasi, presisi, recall dan spesifisitas masing-masing sebesar 92%, 100%, 83,84% dan 100%."
+        },
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0050",
+          "page": 4,
+          "quote": "accuracy (Rumus 1), precision (Rumus 2), recall (Rumus 3) dan F-measure (Rumus 4)."
+        }
+      ]
+    },
+    {
+      "id": "q042",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan cara evaluasi kinerja klasifikasi sentimen antara studi pariwisata Lombok yang memakai Naive Bayes dan LDA dengan studi sentimen terhadap Kementerian Perdagangan yang memakai Naive Bayes?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0085",
+          "page": 6,
+          "quote": "Pengujian model menggunakan metode confusion matrix, sebanyak 200 tweet akan diujicobakan untuk mengetahui perfoma model berdasarkan akurasi, presisi, recall dan spesifisitas."
+        },
+        {
+          "document": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+          "segment": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw:0058",
+          "page": 8,
+          "quote": "menghitung nilai accuracy, pos pred value dan neg pred value."
+        }
+      ]
+    },
+    {
+      "id": "q043",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Metrik evaluasi apa yang dilaporkan pada studi sentimen pariwisata Lombok dengan Naive Bayes dan pada studi sentimen vaksinasi COVID-19 dengan SVM?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0114",
+          "page": 8,
+          "quote": "nilai akurasi sebesar 92%, presisi 100%, recall 83,84% dan Spesifisitas 100%."
+        },
+        {
+          "document": "2022-analisis-sentimen-vaksinasi-covid19-svm",
+          "segment": "2022-analisis-sentimen-vaksinasi-covid19-svm:0003",
+          "page": 1,
+          "quote": "akurasi, presisi, recall, dan f1-score sebesar 90%."
+        }
+      ]
+    },
+    {
+      "id": "q044",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana studi pariwisata Lombok dengan Naive Bayes dan studi trade-off performa-stabilitas dengan data balancing melaporkan evaluasi model klasifikasi sentimennya?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0023",
+          "page": 2,
+          "quote": "mengukur hasil kinerja model berdasarkan empat kriteria yaitu akurasi, presisi, recall dan spesifitas."
+        },
+        {
+          "document": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen",
+          "segment": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen:0080",
+          "page": 7,
+          "quote": "metrik precision, recall, F1-score, serta metrik stabilitas berupa Stability Sensitivity Index (SSI) atau standar deviasi, dan Relative Robustness Score (RRS)."
+        }
+      ]
+    },
+    {
+      "id": "q045",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan fokus evaluasi antara studi sentimen pariwisata Lombok dengan Naive Bayes dan LDA dan studi pengembangan DistilBERT dengan Fuzzy SOM?",
+      "evidence": [
+        {
+          "document": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al",
+          "segment": "2021-analisis-sentimen-dan-pemodelan-topik-pariwisata-lombok-menggunakan-al:0004",
+          "page": 1,
+          "quote": "semakin tinggi nilai koherensi suatu topik maka semakin mudah topik tersebut diinterpretasikan oleh manusia."
+        },
+        {
+          "document": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som",
+          "segment": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som:0003",
+          "page": 1,
+          "quote": "Hasil evaluasi menunjukkan peningkatan akurasi dari 79.85% menjadi 80.42%, serta peningkatan pada Precision, Recall, dan F1-Score."
+        }
+      ]
+    },
+    {
+      "id": "q046",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan data antara studi yang membandingkan Naïve Bayes, SVM, dan k-NN pada sentimen gadget berbasis aspek dengan studi sentimen terhadap Kementerian Perdagangan di Twitter, khususnya pada tahap normalisasi dan pemilihan rentang data?",
+      "evidence": [
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0063",
+          "page": 5,
+          "quote": "Pada tahap normalisasi ini digunakan untuk koreksi kata singkat atau kurang jelas"
+        },
+        {
+          "document": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+          "segment": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw:0014",
+          "page": 3,
+          "quote": "Data diambil dari tanggal, 3 Januari 2022 sampai 31 maret 2022"
+        }
+      ]
+    },
+    {
+      "id": "q047",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan data masukan antara studi perbandingan Naïve Bayes, SVM, dan k-NN pada sentimen gadget berbasis aspek dengan studi sentimen vaksinasi COVID-19 menggunakan SVM, ditinjau dari tahap praproses yang diterapkan sebelum pemodelan klasifikasi?",
+      "evidence": [
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0063",
+          "page": 5,
+          "quote": "Pada tahap normalisasi ini digunakan untuk koreksi kata singkat atau kurang jelas."
+        },
+        {
+          "document": "2022-analisis-sentimen-vaksinasi-covid19-svm",
+          "segment": "2022-analisis-sentimen-vaksinasi-covid19-svm:0019",
+          "page": 3,
+          "quote": "Tahapan yang dilakukan pada praproses ada beberapa langkah yaitu case folding, data cleaning, stopword removal, tokenisasi, normalisasi, dan stemming."
+        }
+      ]
+    },
+    {
+      "id": "q048",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan tahap penyiapan masukan teks antara studi perbandingan Naïve Bayes, SVM, dan k-NN pada sentimen gadget berbasis aspek dengan studi analisis trade-off performa dan stabilitas pada klasifikasi sentimen wisata berbahasa Indonesia, ditinjau dari tindakan normalisasi yang diterapkan sebelum pelatihan model?",
+      "evidence": [
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0063",
+          "page": 5,
+          "quote": "Pada tahap normalisasi ini digunakan untuk koreksi kata singkat atau kurang jelas."
+        },
+        {
+          "document": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen",
+          "segment": "2026-analisis-trade-off-antara-performa-dan-stabilitas-pada-klasifikasi-sen:0036",
+          "page": 3,
+          "quote": "Normalisasi, yaitu mengubah kata tidak baku atau informal menjadi bentuk baku menggunakan kamus normalisasi."
+        }
+      ]
+    },
+    {
+      "id": "q049",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan kondisi penyiapan masukan antara studi perbandingan Naïve Bayes, SVM, dan k-NN pada sentimen gadget berbasis aspek dengan studi pengembangan metode sentimen analisis DistilBERT dengan Fuzzy SOM, ditinjau dari sumber dan skala data yang digunakan?",
+      "evidence": [
+        {
+          "document": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek",
+          "segment": "2021-perbandingan-naive-bayes-svm-knn-sentimen-gadget-aspek:0003",
+          "page": 1,
+          "quote": "komentar Youtube gadget Samsung Galaxy Z Flip 3 dengan total 9,597 komentar"
+        },
+        {
+          "document": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som",
+          "segment": "2026-pengembangan-metode-sentimen-analisis-distilbert-fuzzy-som:0005",
+          "page": 1,
+          "quote": "Model ini dilatih dengan dataset Indo4B, yang berisi sekitar 4 miliar kata"
+        }
+      ]
+    },
+    {
+      "id": "q050",
+      "persona": "Peneliti analisis sentimen dan opini publik",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi pengumpulan dan penyiapan data antara studi sentimen terhadap Kementerian Perdagangan di Twitter dengan studi sentimen vaksinasi COVID-19 menggunakan SVM, khususnya pada teknik pengambilan data dan tahap praproses?",
+      "evidence": [
+        {
+          "document": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw",
+          "segment": "2022-analisis-sentimen-terhadap-kementrian-perdagangan-pada-sosial-media-tw:0003",
+          "page": 1,
+          "quote": "Metode pengumpulan data dilakukan dengan cara crawling menggunakan acces token api key"
+        },
+        {
+          "document": "2022-analisis-sentimen-vaksinasi-covid19-svm",
+          "segment": "2022-analisis-sentimen-vaksinasi-covid19-svm:0019",
+          "page": 3,
+          "quote": "Tahapan yang dilakukan pada praproses ada beberapa langkah yaitu case folding, data cleaning, stopword removal, tokenisasi, normalisasi, dan stemming"
+        }
+      ]
+    },
+    {
+      "id": "q051",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode CNN diterapkan untuk mengklasifikasi citra rontgen paru-paru guna mendeteksi COVID-19, dan bagaimana arsitektur U-Net digunakan untuk melakukan segmentasi citra hati dalam upaya deteksi dini kanker liver?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0003",
+          "page": 1,
+          "quote": "Salah satunya adalah menggunakan algoritma Convolutional Neural Network (CNN)."
+        },
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0002",
+          "page": 1,
+          "quote": "dilakukan segmentasi hati menggunakan metode Convolutional Neural Network (CNN) dengan arsitektur U-Net pada citra hati."
+        }
+      ]
+    },
+    {
+      "id": "q052",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana pendekatan CNN menangani klasifikasi citra rontgen paru-paru untuk deteksi SARS-CoV-2, dan bagaimana arsitektur U-Net diterapkan pada segmentasi kepala janin dalam citra ultrasound?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0003",
+          "page": 1,
+          "quote": "Model CNN yang dibangun terdiri dari 1 convolutional 2D layer, 2 activation layer, 1 maxpooling layer"
+        },
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0003",
+          "page": 1,
+          "quote": "Penelitian ini berfokus pada penggunaan metode U-Net untuk segmentasi kepala janin pada citra USG."
+        }
+      ]
+    },
+    {
+      "id": "q053",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana CNN digunakan untuk mengklasifikasi citra rontgen paru-paru dalam deteksi COVID-19, dan bagaimana metode U-Net diterapkan untuk segmentasi citra ultrasonografi dalam visualisasi tumor payudara?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0003",
+          "page": 1,
+          "quote": "Penelitian ini bertujuan untuk mengukur performa akurasi, sensitivitas, dan spesifisitas dari CNN dalam melakukan klasifikasi citra rontgen"
+        },
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0004",
+          "page": 1,
+          "quote": "Penelitian ini berfokus pada penggunaan metode U-Net untuk segmentasi tumor payudara pada citra ultrasound ( USG )"
+        }
+      ]
+    },
+    {
+      "id": "q054",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana CNN diterapkan untuk klasifikasi citra rontgen paru-paru guna mendeteksi COVID-19, dan bagaimana perbandingan model U-Net dengan ELU-Net dilakukan untuk segmentasi semantik citra kanker pankreas?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0003",
+          "page": 1,
+          "quote": "Model CNN yang dibangun terdiri dari 1 convolutional 2D layer, 2 activation layer, 1 maxpooling layer"
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0002",
+          "page": 1,
+          "quote": "Kedua model akan dibandingkan berdasarkan akurasi, penggunaan penyimpanan, dan waktu proses dalam melakukan segmentasi semantik citra kanker pankreas."
+        }
+      ]
+    },
+    {
+      "id": "q055",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana arsitektur U-Net digunakan untuk segmentasi citra hati dalam deteksi dini kanker liver, dan bagaimana arsitektur U-Net diterapkan pada segmentasi kepala janin dalam citra ultrasound?",
+      "evidence": [
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0002",
+          "page": 1,
+          "quote": "dilakukan segmentasi hati menggunakan metode Convolutional Neural Network (CNN) dengan arsitektur U-Net pada citra hati."
+        },
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0003",
+          "page": 1,
+          "quote": "Penelitian ini berfokus pada penggunaan metode U-Net untuk segmentasi kepala janin pada citra USG."
+        }
+      ]
+    },
+    {
+      "id": "q056",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan peran dataset citra hati dari Kaggle dalam mendukung arsitektur U-Net untuk deteksi dini kanker liver dibandingkan peran dataset citra ultrasonografi dalam mendukung segmentasi untuk visualisasi tumor payudara?",
+      "evidence": [
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0003",
+          "page": 1,
+          "quote": "Penelitian ini menggunakan dataset hati yang didapatkan dari website Kaggle."
+        },
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0051",
+          "page": 7,
+          "quote": "Data citra gambar yang digunakan berjumlah 192 data citra gambar untuk diuji"
+        }
+      ]
+    },
+    {
+      "id": "q057",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan karakteristik dataset yang menopang pelatihan U-Net pada segmentasi citra hati untuk deteksi kanker liver dengan dataset yang menopang perbandingan U-Net dan ELU-Net pada segmentasi kanker pankreas?",
+      "evidence": [
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0016",
+          "page": 3,
+          "quote": "terbagi menjadi 400 citra hati dan 400 groundtruth dengan ukuran 256×256 piksel"
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0003",
+          "page": 1,
+          "quote": "Citra kanker pankreas yang digunakan pada penelitian ini berasal dari sebuah PAIP 2023 Challenge"
+        }
+      ]
+    },
+    {
+      "id": "q058",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan peran dataset citra ultrasonografi dalam mendukung penerapan metode U-Net pada studi segmentasi kepala janin dibandingkan studi visualisasi tumor payudara?",
+      "evidence": [
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0008",
+          "page": 2,
+          "quote": "sebanyak 995 citra training set dan 335 citra test set"
+        },
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0051",
+          "page": 7,
+          "quote": "Data citra gambar yang digunakan berjumlah 192 data citra gambar untuk diuji"
+        }
+      ]
+    },
+    {
+      "id": "q059",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan peran dataset citra ultrasound kepala janin dalam mendukung segmentasi dengan U-Net dibandingkan peran dataset citra H&E kanker pankreas dalam mendukung perbandingan U-Net dan ELU-Net?",
+      "evidence": [
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0009",
+          "page": 2,
+          "quote": "Sehingga jumlah seluruh dataset yang akan Selain itu, banyak penelitian telah dilakukan digunakan dalam penelitian ini sebanyak 1330 data."
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0033",
+          "page": 2,
+          "quote": "Terdapat 53 data pelatihan beserta label dengan 50 citra pankreas dan 3 citra usus besar."
+        }
+      ]
+    },
+    {
+      "id": "q060",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan peran dataset citra ultrasonografi dalam mendukung segmentasi tumor payudara dengan U-Net dibandingkan peran dataset citra H&E kanker pankreas dalam mendukung perbandingan U-Net dan ELU-Net?",
+      "evidence": [
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0051",
+          "page": 7,
+          "quote": "Data citra gambar yang digunakan berjumlah 192 data citra gambar untuk diuji"
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0043",
+          "page": 3,
+          "quote": "Data yang digunakan untuk pelatihan model dalam penelitian ini tergolong sedikit, yaitu hanya terdiri atas 36 buah citra."
+        }
+      ]
+    },
+    {
+      "id": "q061",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa objek citra yang dianalisis dalam studi CNN untuk deteksi SARS-CoV-2 dan studi U-Net untuk deteksi dini kanker?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0003",
+          "page": 1,
+          "quote": "klasifikasi citra rontgen seseorang untuk mengetahui apakah orang tersebut tepapar COVID-19 atau tidak"
+        },
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0002",
+          "page": 1,
+          "quote": "dilakukan segmentasi hati menggunakan metode Convolutional Neural Network (CNN) dengan arsitektur U-Net pada citra hati"
+        }
+      ]
+    },
+    {
+      "id": "q062",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Dalam studi CNN untuk deteksi SARS-CoV-2 dan studi U-Net untuk pencitraan janin, apa sasaran analisis dan hasil yang ingin diperoleh masing-masing?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0003",
+          "page": 1,
+          "quote": "klasifikasi citra rontgen seseorang untuk mengetahui apakah orang tersebut tepapar COVID-19 atau tidak"
+        },
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0002",
+          "page": 1,
+          "quote": "menghasilkan bentuk potongan area kepala janin pada citra ultrasound (USG)"
+        }
+      ]
+    },
+    {
+      "id": "q063",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa keluaran analisis yang dituju oleh CNN pada studi deteksi SARS-CoV-2 dan oleh U-Net pada studi ultrasonografi payudara?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0003",
+          "page": 1,
+          "quote": "klasifikasi citra rontgen seseorang untuk mengetahui apakah orang tersebut tepapar COVID-19 atau tidak"
+        },
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0004",
+          "page": 1,
+          "quote": "segmentasi tumor payudara pada citra ultrasound ( USG ) dan memvisualisasikan-nya"
+        }
+      ]
+    },
+    {
+      "id": "q064",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa jenis citra yang menjadi sasaran penerapan CNN untuk deteksi SARS-CoV-2 dan U-Net atau ELU-Net untuk kanker pankreas?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0003",
+          "page": 1,
+          "quote": "klasifikasi citra rontgen seseorang untuk mengetahui apakah orang tersebut tepapar COVID-19 atau tidak"
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0003",
+          "page": 1,
+          "quote": "Citra kanker pankreas yang digunakan pada penelitian ini berasal dari sebuah PAIP 2023 Challenge"
+        }
+      ]
+    },
+    {
+      "id": "q065",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Bagian organ atau tubuh apa yang dipisahkan oleh U-Net pada studi deteksi dini kanker dan studi ultrasonografi janin?",
+      "evidence": [
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0002",
+          "page": 1,
+          "quote": "dilakukan segmentasi hati menggunakan metode Convolutional Neural Network (CNN) dengan arsitektur U-Net pada citra hati"
+        },
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0002",
+          "page": 1,
+          "quote": "menghasilkan bentuk potongan area kepala janin pada citra ultrasound (USG)"
+        }
+      ]
+    },
+    {
+      "id": "q066",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Metrik evaluasi apa yang dilaporkan pada studi segmentasi citra hati dengan arsitektur U-Net, dan bagaimana studi segmentasi citra ultrasonografi untuk visualisasi tumor payudara mengevaluasi kinerja model U-Net-nya?",
+      "evidence": [
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0003",
+          "page": 1,
+          "quote": "nilai akurasi sebesar 97,62%, sensitivitas sebesar 89,84%, spesifisitas sebesar 98,37%, koefisen jaccard sebesar 76,99%, dan dice similarity coefficient (DSC) sebesar 87%"
+        },
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0066",
+          "page": 9,
+          "quote": "tingkat akurasi tertinggi mencapai 88,79%, dan pencapaian ini terjadi pada dan ke-50"
+        }
+      ]
+    },
+    {
+      "id": "q067",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana studi segmentasi citra hati dengan U-Net mengukur kinerja model melalui confusion matrix, dan metrik apa yang digunakan studi perbandingan U-Net dan ELU-Net untuk mengevaluasi segmentasi kanker pankreas?",
+      "evidence": [
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0047",
+          "page": 7,
+          "quote": "Evaluasi kinerja model pada proses segmentasi citra hati dilakukan dengan menggunakan confusion matrix"
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0079",
+          "page": 5,
+          "quote": "Perhitungan akurasi pada penelitian ini hanya sebatas dengan menggunakan indeks Jaccard"
+        }
+      ]
+    },
+    {
+      "id": "q068",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Metrik apa yang dipakai untuk mengevaluasi segmentasi kepala janin pada citra ultrasound dengan U-Net, dan bagaimana studi segmentasi citra ultrasonografi tumor payudara melaporkan hasil evaluasi akurasi model U-Net-nya?",
+      "evidence": [
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0004",
+          "page": 1,
+          "quote": "dengan menggunakan ukuran koefisien Jaccard diperoleh rata-rata sebesar 87%"
+        },
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0074",
+          "page": 10,
+          "quote": "diperoleh akurasi tertinggi sebesar 88,79% setelah 50 epoch pelatihan"
+        }
+      ]
+    },
+    {
+      "id": "q069",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metrik evaluasi yang digunakan untuk menilai kinerja segmentasi pada studi segmentasi kepala janin dengan U-Net dan studi perbandingan U-Net dengan ELU-Net untuk kanker pankreas, serta bagaimana konteks evaluasi masing-masing?",
+      "evidence": [
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0038",
+          "page": 5,
+          "quote": "dengan menggunakan IoU atau koefisien Jaccard"
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0079",
+          "page": 5,
+          "quote": "Perhitungan akurasi pada penelitian ini hanya sebatas dengan menggunakan indeks Jaccard."
+        }
+      ]
+    },
+    {
+      "id": "q070",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana studi segmentasi citra ultrasonografi tumor payudara dengan U-Net mengevaluasi akurasi pelatihannya, dan metrik apa yang digunakan studi perbandingan U-Net dan ELU-Net untuk mengukur akurasi segmentasi kanker pankreas?",
+      "evidence": [
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0069",
+          "page": 10,
+          "quote": "dapat didefenisikan berdasarkan metrik seperti Intersection over Union ( IoU ), Dice Coefficient, atau piksel-wise accuracy"
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0072",
+          "page": 5,
+          "quote": "nilai indeks Jaccard dihitung untuk masing-masing citra dan rata-rata dari nilai-nilai tersebut menjadi nilai akhir akurasi"
+        }
+      ]
+    },
+    {
+      "id": "q071",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan masukan citra antara eksperimen klasifikasi rontgen paru-paru dan segmentasi hati, khususnya pada tahap pra-pengolahan yang diterapkan?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0064",
+          "page": 4,
+          "quote": "Tahapan pra-pengolahan dataset digunakan untuk menyiapkan dataset agar dapat digunakan sesuai dengan skenario-skenario eksperimen yang dilakukan."
+        },
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0003",
+          "page": 1,
+          "quote": "Langkah awal pada penelitian ini dilakukan pre-processing data yang menerapkan teknik green channel, histogram equalization (HE), dan contrast limited adaptive histogram equalization (CLAHE)."
+        }
+      ]
+    },
+    {
+      "id": "q072",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan masukan citra antara eksperimen klasifikasi rontgen paru-paru dengan CNN dan eksperimen segmentasi kepala janin dengan U-Net, khususnya pada tahap pra-pengolahan yang diterapkan sebelum model dilatih?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0064",
+          "page": 4,
+          "quote": "Tahapan pra-pengolahan dataset digunakan untuk menyiapkan dataset agar dapat digunakan sesuai dengan skenario-skenario eksperimen yang dilakukan."
+        },
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0003",
+          "page": 1,
+          "quote": "diikuti oleh proses image preprocessing untuk meningkatkan kualitas citra agar hasil proses segmentasi menjadi lebih baik"
+        }
+      ]
+    },
+    {
+      "id": "q073",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana kondisi tahap pra-pemrosesan citra dibedakan antara studi klasifikasi rontgen paru-paru dan studi segmentasi tumor payudara, khususnya tindakan yang dilakukan sebelum pelatihan model?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0066",
+          "page": 4,
+          "quote": "Setelah setiap citra dimasukkan ke dalam masing-masing folder maka langkah berikutnya adalah mengunggah dataset ke Google Drive sesuai dengan skenario yang akan digunakan."
+        },
+        {
+          "document": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis",
+          "segment": "2025-penerapan-metode-u-net-dalam-segmentasi-citra-ultrasonografi-untuk-vis:0057",
+          "page": 8,
+          "quote": "Sebelum memulai proses pelatihan data, langkah awal pra-pemrosesan citra melibatkan dua tahap utama dapat dilihat pada Gambar 4.2 Resized dan Cropping Data Image Preprocessing."
+        }
+      ]
+    },
+    {
+      "id": "q074",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan kondisi eksperimen yang membatasi metode antara studi klasifikasi rontgen paru-paru dan studi perbandingan U-Net/ELU-Net, ditinjau dari cara data pelatihan dan validasi diacak atau dibagi?",
+      "evidence": [
+        {
+          "document": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un",
+          "segment": "2021-penerapan-convolutional-neural-network-pada-citra-rontgen-paru-paru-un:0089",
+          "page": 6,
+          "quote": "Berikutnya DS diacak dengan memasukkannya ke dalam fungsi Rand()."
+        },
+        {
+          "document": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas",
+          "segment": "2025-perbandingan-u-net-elu-net-segmentasi-kanker-pankreas:0040",
+          "page": 3,
+          "quote": "Data pelatihan dan validasi diacak pada tahapan pelatihan untuk menghindari overfitting."
+        }
+      ]
+    },
+    {
+      "id": "q075",
+      "persona": "Peneliti analisis citra medis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan konfigurasi pelatihan antara segmentasi citra hati dengan U-Net dan segmentasi kepala janin pada citra ultrasound, khususnya dalam hal optimizer dan pembagian data yang digunakan?",
+      "evidence": [
+        {
+          "document": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke",
+          "segment": "2022-arsitektur-u-net-pada-segmentasi-citra-hati-sebagai-deteksi-dini-kanke:0054",
+          "page": 8,
+          "quote": "dataset yang digunakan dibagi dengan perbandingan sebesar 70:30 untuk data latih dan data validasi"
+        },
+        {
+          "document": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net",
+          "segment": "2024-segmentasi-kepala-janin-citra-ultrasound-u-net:0033",
+          "page": 4,
+          "quote": "Opsi Nilai menggunakan konfigurasi opsi pelatihan pada Tabel optimizer Sgdm"
+        }
+      ]
+    },
+    {
+      "id": "q076",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana pendekatan deep learning diterapkan untuk mengatasi masalah pengemudian otonom dalam simulasi, dan bagaimana transfer learning dengan model terlatih digunakan untuk mengatasi masalah klasifikasi penyakit padi berdasarkan citra daun?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0007",
+          "page": 1,
+          "quote": "Pada Autonomous Drive ini, pendekatan metode yang akan digunakan adalah Deep Learning (DL) yang menggunakan algoritma Artificial Neural Network (ANN)."
+        },
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0004",
+          "page": 1,
+          "quote": "Model dikembangkan dengan menggunakan metode transfer learning dengan pretrained model Resnet101 dengan tambahan beberapa lapisan arsitekur"
+        }
+      ]
+    },
+    {
+      "id": "q077",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Metode apa yang digunakan untuk menangani masalah pengemudian otonom dalam lingkungan simulasi, dan arsitektur deep learning apa yang dipakai untuk mengatasi masalah pengenalan alfabet bahasa isyarat BISINDO?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0022",
+          "page": 4,
+          "quote": "teknologi Autonomous Driving akan dibentuk dengan menggunakan bantuan AirSim yang merupakan software untuk simulasi mengemudi mobil"
+        },
+        {
+          "document": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+          "segment": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning:0003",
+          "page": 1,
+          "quote": "YOLOv4 sebagai salah satu arsitektur deep learning yang memiliki performa tinggi di berbagai pengenalan citra akan diuji"
+        }
+      ]
+    },
+    {
+      "id": "q078",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana masalah pengemudian otonom ditangani melalui simulasi deep learning, dan bagaimana masalah klasifikasi motif batik ditangani dengan model CNN yang dilengkapi augmentasi data serta penyetelan hyperparameter?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0023",
+          "page": 4,
+          "quote": "Penerapan teknologi Autonomous Driving ini akan dilakukan dengan menggunakan metode DL dikarenakan jumlah dataset yang diolah sangat banyak."
+        },
+        {
+          "document": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+          "segment": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter:0003",
+          "page": 1,
+          "quote": "mengklasifikasikan jenis-jenis batik berdasarkan motifnya dengan menggunakan model deep learning Convolutional Neural Network dengan menggunakan Data Augmentation dan Hyperparameter Tuning"
+        }
+      ]
+    },
+    {
+      "id": "q079",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Metode deep learning apa yang dipakai untuk menangani masalah pengemudian otonom dalam simulasi, dan bagaimana masalah deteksi penyakit ikan koi ditangani menggunakan metode YOLOv5?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0007",
+          "page": 1,
+          "quote": "pendekatan metode yang akan digunakan adalah Deep Learning (DL) yang menggunakan algoritma Artificial Neural Network (ANN)"
+        },
+        {
+          "document": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5",
+          "segment": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5:0003",
+          "page": 1,
+          "quote": "Sistem deteksi penyakit ikan koi pada penelitian ini menggunakan YOLOv5."
+        }
+      ]
+    },
+    {
+      "id": "q080",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana masalah pengemudian otonom diselesaikan melalui simulasi berbasis deep learning, dan bagaimana masalah klasifikasi motif batik Indonesia diselesaikan menggunakan CNN VGG16 dengan transfer learning serta fine-tuning?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0022",
+          "page": 4,
+          "quote": "teknologi Autonomous Driving akan dibentuk dengan menggunakan bantuan AirSim yang merupakan software untuk simulasi mengemudi mobil"
+        },
+        {
+          "document": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe",
+          "segment": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe:0002",
+          "page": 1,
+          "quote": "mengembangkan sistem klasifikasi otomatis motif batik menggunakan metode Convolutional Neural Network (CNN) dengan model VGG16 melalui pendekatan transfer learning"
+        }
+      ]
+    },
+    {
+      "id": "q081",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana peran dataset citra daun padi dalam mendukung klasifikasi penyakit padi, dan bagaimana peran dataset citra alfabet BISINDO dalam mendukung deteksi objek bahasa isyarat?",
+      "evidence": [
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0033",
+          "page": 3,
+          "quote": "Dataset yang digunakan dalam penelitian ini didapatkan dari situs repositori terbuka bernama UCI Machine Learning Repository"
+        },
+        {
+          "document": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+          "segment": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning:0013",
+          "page": 2,
+          "quote": "Dataset sendiri juga berperan penting guna pengembangan serta evaluasi pada pendeteksian objek"
+        }
+      ]
+    },
+    {
+      "id": "q082",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan peran dataset citra daun padi dari UCI Machine Learning Repository dan dataset citra batik dari Kaggle dalam mendukung masalah klasifikasi dan metode pembelajaran mendalam pada masing-masing studi?",
+      "evidence": [
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0033",
+          "page": 3,
+          "quote": "Dataset yang digunakan dalam penelitian ini didapatkan dari situs repositori terbuka bernama UCI Machine Learning Repository"
+        },
+        {
+          "document": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+          "segment": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter:0041",
+          "page": 5,
+          "quote": "Dataset batik yang diambil dari website Kaggle ini terdiri dari 15 kelas"
+        }
+      ]
+    },
+    {
+      "id": "q083",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana dataset citra daun padi dimanfaatkan untuk klasifikasi penyakit padi, dan bagaimana dataset citra ikan koi dimanfaatkan untuk deteksi penyakit ikan koi?",
+      "evidence": [
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0027",
+          "page": 3,
+          "quote": "masing-masing terdiri atas 40 gambar"
+        },
+        {
+          "document": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5",
+          "segment": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5:0024",
+          "page": 4,
+          "quote": "Sumber dataset berasal dari ikan koi yang dipelihara secara langsung"
+        }
+      ]
+    },
+    {
+      "id": "q084",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Apa peran dataset citra daun padi dalam klasifikasi penyakit dengan model ResNet101, dan apa peran dataset motif batik dalam klasifikasi motif dengan CNN VGG16 dan transfer learning?",
+      "evidence": [
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0042",
+          "page": 4,
+          "quote": "Jumlah dari data yang digunakan dalam penelitian pada setiap kelas masing-masing berjumlah 40"
+        },
+        {
+          "document": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe",
+          "segment": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe:0002",
+          "page": 1,
+          "quote": "Dataset diperoleh dari repositori Indonesia Batik Motifs di Kaggle dan terdiri dari tiga kelas"
+        }
+      ]
+    },
+    {
+      "id": "q085",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana dataset citra alfabet BISINDO mendukung deteksi objek bahasa isyarat, dan bagaimana dataset citra batik mendukung klasifikasi jenis batik dengan CNN?",
+      "evidence": [
+        {
+          "document": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+          "segment": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning:0015",
+          "page": 3,
+          "quote": "Data yang telah terkumpul dalam penelitian ini sejumlah 494 data citra, yang terdiri dari 26 alfabet BISINDO"
+        },
+        {
+          "document": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+          "segment": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter:0034",
+          "page": 4,
+          "quote": "Dataset yang berupa gambar citra dapat diolah dengan terlebih dahulu melakukan pemisahan dataset"
+        }
+      ]
+    },
+    {
+      "id": "q086",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa yang ingin dikenali oleh sistem YOLOv4 dalam studi BISINDO dan sistem YOLOv5 dalam studi budidaya ikan koi?",
+      "evidence": [
+        {
+          "document": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+          "segment": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning:0003",
+          "page": 1,
+          "quote": "YOLOv4 sebagai salah satu arsitektur deep learning yang memiliki performa tinggi di berbagai pengenalan citra akan diuji untuk mengenali alfabet BISINDO."
+        },
+        {
+          "document": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5",
+          "segment": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5:0003",
+          "page": 1,
+          "quote": "Sistem deteksi penyakit ikan koi pada penelitian ini menggunakan YOLOv5."
+        }
+      ]
+    },
+    {
+      "id": "q087",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa kategori objek yang hendak dikenali oleh YOLOv4 pada studi bahasa isyarat dan VGG16 pada studi klasifikasi batik?",
+      "evidence": [
+        {
+          "document": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+          "segment": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning:0032",
+          "page": 6,
+          "quote": "Total kategori yang akan dikenali adalah 26 kategori terdapat pada huruf a hingga z."
+        },
+        {
+          "document": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe",
+          "segment": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe:0002",
+          "page": 1,
+          "quote": "Dataset diperoleh dari repositori Indonesia Batik Motifs di Kaggle dan terdiri dari tiga kelas, yaitu Batik Bali, Batik Kawung, dan Batik Megamendung."
+        }
+      ]
+    },
+    {
+      "id": "q088",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa tujuan praktis pengenalan citra dengan CNN pada studi batik dan dengan YOLOv5 pada studi budidaya ikan hias?",
+      "evidence": [
+        {
+          "document": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+          "segment": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter:0003",
+          "page": 1,
+          "quote": "Penelitian ini bertujuan untuk mengklasifikasikan jenis-jenis batik berdasarkan motifnya dengan menggunakan model deep learning Convolutional Neural Network dengan menggunakan Data Augmentation dan Hyperparameter Tuning."
+        },
+        {
+          "document": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5",
+          "segment": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5:0002",
+          "page": 1,
+          "quote": "Identifikasi penyakit ikan koi secara otomatis pada tahap awal merupakan langkah penting untuk mencegah penyebaran penyakit."
+        }
+      ]
+    },
+    {
+      "id": "q089",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Bagaimana cakupan kategori motif pada studi CNN dengan augmentasi dan penyetelan hiperparameter dibandingkan dengan studi VGG16 dengan transfer learning?",
+      "evidence": [
+        {
+          "document": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+          "segment": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter:0033",
+          "page": 4,
+          "quote": "dibagi menjadi 15 kelas motif batik yaitu Batik Bali, Batik Lasem, Batik Betawi, Batik Megamendung"
+        },
+        {
+          "document": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe",
+          "segment": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe:0014",
+          "page": 2,
+          "quote": "membedakan motif Batik Bali, Batik Kawung, dan Batik Megamendung"
+        }
+      ]
+    },
+    {
+      "id": "q090",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa alasan pemilihan objek penelitian pada studi YOLOv5 untuk budidaya ikan, dan apa cakupan motif pada studi VGG16 dengan transfer learning?",
+      "evidence": [
+        {
+          "document": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5",
+          "segment": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5:0012",
+          "page": 2,
+          "quote": "Ikan koi dipilih sebagai objek penelitian dikarenakan ikan koi merupakan ikan hias unggulan di Indonesia"
+        },
+        {
+          "document": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe",
+          "segment": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe:0031",
+          "page": 4,
+          "quote": "Objek penelitian berfokus pada tiga motif batik Indonesia yaitu Batik Bali, Batik Megamendung, dan Batik Kawung"
+        }
+      ]
+    },
+    {
+      "id": "q091",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan cara evaluasi yang dilaporkan antara studi implementasi deep learning pada simulasi autonomous drive dan studi klasifikasi penyakit padi dengan ResNet101, khususnya dalam hal metrik yang digunakan untuk menilai kinerja model?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0038",
+          "page": 6,
+          "quote": "pengujian akan dilakukan dengan mengubah tiga parameter pada tahap pelatihan (ROI, Brightness, Zero_Drop) yang kemudian akan dievaluasi berdasarkan waktu training dan seberapa jauh mobil bisa berjalan"
+        },
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0004",
+          "page": 1,
+          "quote": "Metode yang diusulkan menunjukkan performa klasifikasi sebesar 100% pada data validasi, dengan nilai loss sebesar 5,61%"
+        }
+      ]
+    },
+    {
+      "id": "q092",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan fokus evaluasi antara studi deep learning pada simulasi autonomous drive dan studi deteksi objek bahasa isyarat alfabet BISINDO menggunakan YOLOv4, ditinjau dari metrik yang dilaporkan untuk mengukur keberhasilan sistem?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0039",
+          "page": 8,
+          "quote": "setiap pengubahan nilai parameter pelatihan, yaitu ROI, Brightness, dan Zero_Drop, akan mempengaruhi nilai outputnya, baik itu waktu pelatihannya maupun jarak tempuhnya"
+        },
+        {
+          "document": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+          "segment": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning:0003",
+          "page": 1,
+          "quote": "nilai accuracy, precision, dan recall yang didapatkan menggunakan arsitektur YOLOv4 adalah 99,4%, 92,3%, dan 92,3%"
+        }
+      ]
+    },
+    {
+      "id": "q093",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan pendekatan evaluasi antara studi deep learning pada simulasi autonomous drive dan studi klasifikasi jenis batik dengan CNN yang menggunakan augmentasi data dan hyperparameter tuning, terutama dalam hal metrik yang dipakai untuk menilai performa model?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0038",
+          "page": 6,
+          "quote": "pengujian juga dilakukan dengan mengubah jumlah rekaman yang dijadikan referensi yang digunakan oleh mesin saat melakukan pelatihan"
+        },
+        {
+          "document": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+          "segment": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter:0004",
+          "page": 1,
+          "quote": "mendapatkan nilai akurasi validasi, presisi dan recall jauh lebih tinggi yaitu sebesar 66,67%"
+        }
+      ]
+    },
+    {
+      "id": "q094",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan metrik evaluasi yang dilaporkan antara studi deep learning pada simulasi autonomous drive dan studi sistem deteksi penyakit ikan koi menggunakan YOLOv5, khususnya dalam mengukur kinerja model pada data uji?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0039",
+          "page": 8,
+          "quote": "pengujian dengan jumlah rekaman yang lebih banyak akan menghasilkan output yang lebih baik dibanding dengan rekaman yang lebih sedikit"
+        },
+        {
+          "document": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5",
+          "segment": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5:0003",
+          "page": 1,
+          "quote": "model dievaluasi berdasarkan nilai accuracy, recall, precision, dan mean Average Precision (mAP)"
+        }
+      ]
+    },
+    {
+      "id": "q095",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan cara evaluasi antara studi deep learning pada simulasi autonomous drive dan studi klasifikasi motif batik Indonesia menggunakan CNN VGG16 dengan transfer learning, ditinjau dari metrik yang digunakan untuk menilai kinerja model?",
+      "evidence": [
+        {
+          "document": "2020-deeplearning-airsim",
+          "segment": "2020-deeplearning-airsim:0038",
+          "page": 6,
+          "quote": "pengujian akan dilakukan dengan mengubah tiga parameter pada tahap pelatihan (ROI, Brightness, Zero_Drop)"
+        },
+        {
+          "document": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe",
+          "segment": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe:0014",
+          "page": 2,
+          "quote": "mengevaluasi performa model berdasarkan hasil pengujian menggunakan metrik akurasi, precision, recall, F1-score, dan confusion matrix"
+        }
+      ]
+    },
+    {
+      "id": "q096",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan masukan citra antara studi klasifikasi penyakit padi dengan ResNet101 dan studi deteksi alfabet BISINDO dengan YOLOv4, khususnya terkait kebutuhan tahap prapemrosesan sebelum pelatihan model?",
+      "evidence": [
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0052",
+          "page": 5,
+          "quote": "Dilanjutkan dengan proses augmentasi (augmentation), yang diberlakukan pada baik data latih."
+        },
+        {
+          "document": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+          "segment": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning:0018",
+          "page": 4,
+          "quote": "Citra yang diambil dengan kamera peneliti menggunakan pengaturan yang sama sehingga tidak perlu dilakukan preprocessing."
+        }
+      ]
+    },
+    {
+      "id": "q097",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan konfigurasi augmentasi data yang diterapkan pada studi klasifikasi penyakit padi dengan ResNet101 dan studi klasifikasi jenis batik dengan CNN?",
+      "evidence": [
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0041",
+          "page": 4,
+          "quote": "Parameter augmentasi yang digunakan dalam penelitian ini adalah preprocessing_function dengan nilainya berasal dari library yang disediakan oleh Tensorflow"
+        },
+        {
+          "document": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+          "segment": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter:0045",
+          "page": 5,
+          "quote": "Pada penelitian ini augmentasi data menggunakan libabry Keras ImageDataGenerator."
+        }
+      ]
+    },
+    {
+      "id": "q098",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi pembagian dataset antara studi klasifikasi penyakit padi dengan ResNet101 dan studi deteksi penyakit ikan koi dengan YOLOv5?",
+      "evidence": [
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0043",
+          "page": 4,
+          "quote": "Data kemudian dibagi (splitting) menjadi 2 bagian, yaitu data latih (train) dan data validasi (validation)"
+        },
+        {
+          "document": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5",
+          "segment": "2025-sistem-deteksi-penyakit-ikan-koi-yolov5:0050",
+          "page": 6,
+          "quote": "dibagi ke dalam tiga bagian dataset: latih (70%), validasi (20%), dan uji (10%)."
+        }
+      ]
+    },
+    {
+      "id": "q099",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan tahap penyiapan masukan citra antara studi klasifikasi penyakit padi dengan ResNet101 dan studi klasifikasi motif batik dengan VGG16, khususnya dalam hal augmentasi dan penyesuaian ukuran citra?",
+      "evidence": [
+        {
+          "document": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101",
+          "segment": "2021-klasifikasi-penyakit-padi-citra-daun-resnet101:0041",
+          "page": 4,
+          "quote": "Parameter augmentasi yang digunakan dalam penelitian ini adalah preprocessing_function dengan nilainya berasal dari library yang disediakan oleh Tensorflow"
+        },
+        {
+          "document": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe",
+          "segment": "2026-klasifikasi-motif-batik-indonesia-menggunakan-cnn-vgg16-dengan-transfe:0032",
+          "page": 4,
+          "quote": "Setiap citra diubah ukurannya menjadi 224 x 224 piksel agar sesuai dengan spesifikasi input VGG16"
+        }
+      ]
+    },
+    {
+      "id": "q100",
+      "persona": "Peneliti visi komputer untuk aplikasi praktis",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan data masukan antara studi deteksi alfabet BISINDO dengan YOLOv4 dan studi klasifikasi jenis batik dengan CNN, khususnya terkait pelabelan citra dan pembagian dataset?",
+      "evidence": [
+        {
+          "document": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning",
+          "segment": "2024-deteksi-objek-bahasa-isyarat-alfabet-bisindo-menggunakan-deep-learning:0018",
+          "page": 4,
+          "quote": "Langkah selanjutnya adalah pelabelan citra untuk masing-masing huruf dengan menggunakan LabelImg"
+        },
+        {
+          "document": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter",
+          "segment": "2024-klasifikasi-jenis-batik-cnn-augmentasi-hyperparameter:0034",
+          "page": 4,
+          "quote": "Dataset yang berupa gambar citra dapat diolah dengan terlebih dahulu melakukan pemisahan dataset menjadi 2 bagian"
+        }
+      ]
+    },
+    {
+      "id": "q101",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode yang digunakan untuk mengatasi masalah prediksi penyebaran DBD di Kabupaten Bandung dan klasifikasi titik panas kebakaran hutan di Pulau Sumatera?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0003",
+          "page": 1,
+          "quote": "penulis mengembangkan model hybrid Autoregressive Integrated Moving Average (ARIMA) dan Artificial Neural Network (ANN) untuk membantu memprediksi incident rate DBD"
+        },
+        {
+          "document": "2020-xgboost-kebakaran-hutan",
+          "segment": "2020-xgboost-kebakaran-hutan:0002",
+          "page": 1,
+          "quote": "Penelitian ini bertujuan mengklasifikasikan type titik panas dengan metode XGBoost dan feature importance yang terdapat di pulau Sumatera"
+        }
+      ]
+    },
+    {
+      "id": "q102",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana pendekatan yang digunakan untuk menangani masalah prediksi DBD di Kabupaten Bandung dan heterogenitas data dalam analisis distribusi tenaga kesehatan di Indonesia?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0016",
+          "page": 3,
+          "quote": "Penelitian ini menggunakan metode hyrid ARIMA – ANN"
+        },
+        {
+          "document": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means",
+          "segment": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means:0005",
+          "page": 2,
+          "quote": "Metode clustering, khususnya K- Means Clustering, menawarkan solusi untuk mengatasi tantangan ini"
+        }
+      ]
+    },
+    {
+      "id": "q103",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode yang diterapkan untuk mengatasi masalah prediksi penyebaran DBD di Kabupaten Bandung dan kesulitan pengidentifikasian daerah prioritas penanganan penyakit di Jawa Timur?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0003",
+          "page": 1,
+          "quote": "model hybrid Autoregressive Integrated Moving Average (ARIMA) dan Artificial Neural Network (ANN)"
+        },
+        {
+          "document": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma",
+          "segment": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma:0003",
+          "page": 1,
+          "quote": "pengembangan model clustering menggunakan K-Means dan prediksi menggunakan Simple Moving Average"
+        }
+      ]
+    },
+    {
+      "id": "q104",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana pendekatan yang digunakan untuk menangani masalah prediksi DBD di Kabupaten Bandung dan pengelompokan wilayah berdasarkan tingkat pengangguran terbuka di Jawa Timur?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0003",
+          "page": 1,
+          "quote": "model hybrid Autoregressive Integrated Moving Average (ARIMA) dan Artificial Neural Network (ANN)"
+        },
+        {
+          "document": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur",
+          "segment": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur:0002",
+          "page": 1,
+          "quote": "menggunakan metode K-Means Clustering"
+        }
+      ]
+    },
+    {
+      "id": "q105",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan pendekatan untuk masalah yang dikaji",
+      "pattern_id": "metode-masalah",
+      "source_pattern": "comparison-based, Handcrafted 3",
+      "relations": [
+        [
+          "Masalah",
+          "ditangani oleh",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana metode yang digunakan untuk mengatasi masalah prediksi penyebaran DBD di Kabupaten Bandung dan klasifikasi data stunting pada bayi di Kota Medan?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0003",
+          "page": 1,
+          "quote": "model hybrid Autoregressive Integrated Moving Average (ARIMA) dan Artificial Neural Network (ANN)"
+        },
+        {
+          "document": "2025-klasifikasi-stunting-kombinasi-knn-kmeans",
+          "segment": "2025-klasifikasi-stunting-kombinasi-knn-kmeans:0002",
+          "page": 1,
+          "quote": "menggunakan kombinasi algoritma K-Means Clustering dan K-Nearest Neighbors (K-NN)"
+        }
+      ]
+    },
+    {
+      "id": "q106",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan peran data dalam mendukung metode pada studi pengelompokan risiko diabetes berbasis data Kaggle dan studi prediksi penyebaran DBD berbasis data Insiden Rate serta faktor cuaca?",
+      "evidence": [
+        {
+          "document": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd",
+          "segment": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd:0002",
+          "page": 1,
+          "quote": "Data yang digunakan bersumber dari platform Kaggle, terdiri atas 5.452 entri dan 22 atribut."
+        },
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0017",
+          "page": 4,
+          "quote": "Dalam penelitian ini terdapat dua jenis dataset, yakni data Incident Rate (IR) dan Data faktor cuaca."
+        }
+      ]
+    },
+    {
+      "id": "q107",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan jenis data yang menopang metode klasifikasi XGBoost pada studi kebakaran hutan dan metode K-Means pada studi distribusi tenaga kesehatan?",
+      "evidence": [
+        {
+          "document": "2020-xgboost-kebakaran-hutan",
+          "segment": "2020-xgboost-kebakaran-hutan:0012",
+          "page": 2,
+          "quote": "Data yang berhasil dikumpulkan sebanyak 300 titik panas dengan 12 variabel (tabel 1) dan empat tipe titik panas."
+        },
+        {
+          "document": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means",
+          "segment": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means:0038",
+          "page": 5,
+          "quote": "Pada proses pengolahan data ini setelah mengimpor data maka yang dilakukan adalah menghapus subset data yang tidak menjadi perhatian"
+        }
+      ]
+    },
+    {
+      "id": "q108",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan sumber dan cakupan data yang digunakan untuk klasifikasi titik panas dengan XGBoost dan untuk pengelompokan serta prediksi penyakit dengan K-Means dan Simple Moving Average?",
+      "evidence": [
+        {
+          "document": "2020-xgboost-kebakaran-hutan",
+          "segment": "2020-xgboost-kebakaran-hutan:0012",
+          "page": 2,
+          "quote": "data kebakaran hutan dikumpulkan dari Global Forest Watch (GFW)"
+        },
+        {
+          "document": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma",
+          "segment": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma:0002",
+          "page": 1,
+          "quote": "Berdasarkan buku Profil Kesehatan Provinsi Jawa Timur dari tahun 2017 hingga 2021"
+        }
+      ]
+    },
+    {
+      "id": "q109",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Apa perbedaan data yang menjadi dasar klasifikasi titik panas dengan XGBoost dan data yang menjadi dasar pengelompokan tingkat pengangguran terbuka dengan K-Means?",
+      "evidence": [
+        {
+          "document": "2020-xgboost-kebakaran-hutan",
+          "segment": "2020-xgboost-kebakaran-hutan:0012",
+          "page": 2,
+          "quote": "Data yang berhasil dikumpulkan sebanyak 300 titik panas dengan 12 variabel (tabel 1) dan empat tipe titik panas."
+        },
+        {
+          "document": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur",
+          "segment": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur:0018",
+          "page": 3,
+          "quote": "Data ini mencakup informasi dari semua kota dan kabupaten di Jawa Timur untuk periode tahun 2019 hingga 2023."
+        }
+      ]
+    },
+    {
+      "id": "q110",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Menelusuri set data dan perannya",
+      "pattern_id": "data-penelitian",
+      "source_pattern": "paper-based, Autogenerated 524",
+      "relations": [
+        [
+          "Data",
+          "digunakan untuk",
+          "Masalah"
+        ],
+        [
+          "Data",
+          "digunakan untuk",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan asal dan struktur data yang digunakan untuk klasifikasi titik panas dengan XGBoost dan untuk klasifikasi stunting dengan kombinasi K-Means dan K-NN?",
+      "evidence": [
+        {
+          "document": "2020-xgboost-kebakaran-hutan",
+          "segment": "2020-xgboost-kebakaran-hutan:0012",
+          "page": 2,
+          "quote": "Data yang berhasil dikumpulkan sebanyak 300 titik panas dengan 12 variabel (tabel 1) dan empat tipe titik panas."
+        },
+        {
+          "document": "2025-klasifikasi-stunting-kombinasi-knn-kmeans",
+          "segment": "2025-klasifikasi-stunting-kombinasi-knn-kmeans:0002",
+          "page": 1,
+          "quote": "Dataset yang digunakan berasal dari dinas Kesehatan kota medan tahun 2021-2024 dengan total 683 data."
+        }
+      ]
+    },
+    {
+      "id": "q111",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa tujuan penggunaan hasil klasifikasi XGBoost dalam studi titik panas dan hasil pengelompokan K-Means dalam studi risiko diabetes?",
+      "evidence": [
+        {
+          "document": "2020-xgboost-kebakaran-hutan",
+          "segment": "2020-xgboost-kebakaran-hutan:0002",
+          "page": 1,
+          "quote": "mengklasifikasikan jenis titik panas di lahan, sehingga di dapat skala prioritas dalam pemadaman titik api"
+        },
+        {
+          "document": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd",
+          "segment": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd:0002",
+          "page": 1,
+          "quote": "mengelompokkan individu berdasarkan tingkat risiko diabetes menggunakan algoritma K-Means Clustering dengan mempertimbangkan atribut gaya hidup"
+        }
+      ]
+    },
+    {
+      "id": "q112",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Unit apa yang dikelompokkan pada studi distribusi tenaga kesehatan, dan apa sasaran pengelompokan serta prediksi pada studi pemodelan kesehatan di Jawa Timur?",
+      "evidence": [
+        {
+          "document": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means",
+          "segment": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means:0006",
+          "page": 2,
+          "quote": "pengelompokan wilayah berdasarkan jumlah dan jenis tenaga kesehatan yang tersedia"
+        },
+        {
+          "document": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma",
+          "segment": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma:0003",
+          "page": 1,
+          "quote": "mengelompokkan kasus ke dalam kelompok yang relevan dan dapat diidentifikasi, memprediksi tren kasus penyakit"
+        }
+      ]
+    },
+    {
+      "id": "q113",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Wilayah apa yang menjadi cakupan K-Means pada studi pemerataan tenaga kesehatan dan studi pemetaan tingkat pengangguran terbuka?",
+      "evidence": [
+        {
+          "document": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means",
+          "segment": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means:0017",
+          "page": 3,
+          "quote": "menganalisis distribusi jumlah tenaga kesehatan di berbagai wilayah di Indonesia"
+        },
+        {
+          "document": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur",
+          "segment": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur:0002",
+          "page": 1,
+          "quote": "menganalisisTingkatPengangguranTerbuka(TPT)diProvinsiJawaTimur menggunakan metode K-Means Clustering"
+        }
+      ]
+    },
+    {
+      "id": "q114",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Masalah praktis apa yang hendak ditangani studi K-Means tentang pembagian tenaga kesehatan dan studi kombinasi K-Means dengan K-NN berbasis web?",
+      "evidence": [
+        {
+          "document": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means",
+          "segment": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means:0002",
+          "page": 2,
+          "quote": "distribusi tenaga kesehatan yang merata dan sesuai dengan kebutuhan setiap wilayah merupakan faktor krusial"
+        },
+        {
+          "document": "2025-klasifikasi-stunting-kombinasi-knn-kmeans",
+          "segment": "2025-klasifikasi-stunting-kombinasi-knn-kmeans:0002",
+          "page": 1,
+          "quote": "mengembangkan sistem klasifikasi data stunting berbasis web menggunakan kombinasi algoritma K-Means Clustering dan K-Nearest Neighbors"
+        }
+      ]
+    },
+    {
+      "id": "q115",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan skenario penerapan",
+      "pattern_id": "penerapan",
+      "source_pattern": "comparison-based, Handcrafted 78",
+      "relations": [
+        [
+          "Masalah",
+          "diterapkan pada",
+          "Penerapan"
+        ],
+        [
+          "Metode",
+          "diterapkan pada",
+          "Penerapan"
+        ]
+      ],
+      "question": "Apa perbedaan unit yang menjadi sasaran pengelompokan K-Means pada studi pemerataan layanan kesehatan dan studi risiko diabetes?",
+      "evidence": [
+        {
+          "document": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means",
+          "segment": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means:0006",
+          "page": 2,
+          "quote": "pengelompokan wilayah berdasarkan jumlah dan jenis tenaga kesehatan yang tersedia"
+        },
+        {
+          "document": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd",
+          "segment": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd:0002",
+          "page": 1,
+          "quote": "mengelompokkan individu berdasarkan tingkat risiko diabetes menggunakan algoritma K-Means Clustering dengan mempertimbangkan atribut gaya hidup"
+        }
+      ]
+    },
+    {
+      "id": "q116",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana studi tentang prediksi jenis penyakit di Jawa Timur mengevaluasi sistem yang dikembangkannya, dan metrik apa yang dipakai studi analisis tingkat pengangguran terbuka di Jawa Timur untuk menilai kualitas klaster yang terbentuk?",
+      "evidence": [
+        {
+          "document": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma",
+          "segment": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma:0096",
+          "page": 8,
+          "quote": "hasil pengujian pengguna menggunakan metode usability dengan survei berbasis WebQual 4.0, yang menghasilkan nilai rata-rata 4,34 (sangat baik)"
+        },
+        {
+          "document": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur",
+          "segment": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur:0003",
+          "page": 1,
+          "quote": "Evaluasi menggunakan Silhouette Score menghasilkan nilai rata-rata sebesar 0,43"
+        }
+      ]
+    },
+    {
+      "id": "q117",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Apa ukuran keberhasilan yang dilaporkan pada studi prediksi penyakit di Jawa Timur yang memakai K-Means dan Simple Moving Average, dan bagaimana studi klasifikasi stunting dengan kombinasi K-NN dan K-Means menghitung akurasi klasifikasinya?",
+      "evidence": [
+        {
+          "document": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma",
+          "segment": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma:0004",
+          "page": 1,
+          "quote": "Hasil penelitian menunjukkan berhasilnya implementasi clustering dalam 3 cluster: rendah, sedang dan tinggi"
+        },
+        {
+          "document": "2025-klasifikasi-stunting-kombinasi-knn-kmeans",
+          "segment": "2025-klasifikasi-stunting-kombinasi-knn-kmeans:0033",
+          "page": 5,
+          "quote": "Proses penghitungan nilai akurasi dapat dilakukan dengan menggunakan persamaan dibawah ini"
+        }
+      ]
+    },
+    {
+      "id": "q118",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana studi prediksi penyakit di Jawa Timur menguji fungsionalitas dan kompatibilitas sistemnya, dan indeks apa yang digunakan studi pengelompokan risiko diabetes untuk menilai kualitas pengelompokan yang terbentuk?",
+      "evidence": [
+        {
+          "document": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma",
+          "segment": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma:0074",
+          "page": 7,
+          "quote": "pengujian fungsional menggunakan metode blackbox, pengujian kompatibilitas antar-browser"
+        },
+        {
+          "document": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd",
+          "segment": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd:0003",
+          "page": 1,
+          "quote": "Evaluasi kualitas Cluster dilakukan dengan Davies-Bouldin Index (DBI), yang menghasilkan nilai sebesar 0,7678"
+        }
+      ]
+    },
+    {
+      "id": "q119",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Metrik evaluasi apa yang dipakai dalam studi analisis pengangguran terbuka di Jawa Timur dan bagaimana studi klasifikasi stunting menilai performa modelnya?",
+      "evidence": [
+        {
+          "document": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur",
+          "segment": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur:0024",
+          "page": 4,
+          "quote": "dilakukan perhitungan Silhouette Score. Silhouette Score memberikan evaluasi kualitas cluster"
+        },
+        {
+          "document": "2025-klasifikasi-stunting-kombinasi-knn-kmeans",
+          "segment": "2025-klasifikasi-stunting-kombinasi-knn-kmeans:0017",
+          "page": 3,
+          "quote": "Pembagian data dilakukan dengan maksud untuk mengevaluasi performa model secara objektif"
+        }
+      ]
+    },
+    {
+      "id": "q120",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan karakteristik evaluasi metode",
+      "pattern_id": "evaluasi-metode",
+      "source_pattern": "paper-based, Autogenerated 1355",
+      "relations": [
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan pendekatan evaluasi antara studi pengangguran terbuka di Jawa Timur yang menggunakan Silhouette Score dan studi pengelompokan risiko diabetes yang menggunakan Davies-Bouldin Index?",
+      "evidence": [
+        {
+          "document": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur",
+          "segment": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur:0051",
+          "page": 9,
+          "quote": "Silhouette Score digunakan untuk mengukur dua aspek utama, kohesi dan separasi"
+        },
+        {
+          "document": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd",
+          "segment": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd:0007",
+          "page": 2,
+          "quote": "mengevaluasi kualitas pengelompokan menggunakan Davies-Bouldin Index (DBI) sebagai metrik"
+        }
+      ]
+    },
+    {
+      "id": "q121",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi penyiapan data antara studi klasifikasi stunting yang menggabungkan K-NN dengan K-Means dan studi pengelompokan risiko diabetes menggunakan K-Means, khususnya dalam hal teknik normalisasi dan pembagian data yang diterapkan?",
+      "evidence": [
+        {
+          "document": "2025-klasifikasi-stunting-kombinasi-knn-kmeans",
+          "segment": "2025-klasifikasi-stunting-kombinasi-knn-kmeans:0003",
+          "page": 1,
+          "quote": "preprocessing informasi yang diterapkan dengan StandartScaler, serta pengelompokkan data menjadi 70% untuk data latih dan 30% untuk data uji"
+        },
+        {
+          "document": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd",
+          "segment": "2025-penerapan-k-means-clustering-untuk-mengelompokkan-risiko-diabetes-berd:0002",
+          "page": 1,
+          "quote": "Proses pre-processing mencakup data cleaning, normalization, serta feature selection secara manual."
+        }
+      ]
+    },
+    {
+      "id": "q122",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Apa keputusan penyiapan data sebelum pemodelan pada studi prediksi DBD dengan ARIMA–ANN dan studi klasifikasi titik panas dengan XGBoost?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0033",
+          "page": 6,
+          "quote": "kecil dari 0,05 sehingga data tidak perlu melalui proses differencing."
+        },
+        {
+          "document": "2020-xgboost-kebakaran-hutan",
+          "segment": "2020-xgboost-kebakaran-hutan:0010",
+          "page": 2,
+          "quote": "pra proses data dilakukan dengan normalisasi dan pemilihan variable dengan metode feature importance"
+        }
+      ]
+    },
+    {
+      "id": "q123",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi eksperimen antara studi prediksi DBD dengan hybrid ARIMA-ANN dan studi analisis distribusi tenaga kesehatan dengan K-Means, khususnya dalam hal metodologi tahapan analisis yang digunakan?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0016",
+          "page": 3,
+          "quote": "Penelitian ini memiliki dua tahap yakni proses peramalan menggunakan metode ARIMA dan dilanjutkan dengan prediksi menggunakan ANN"
+        },
+        {
+          "document": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means",
+          "segment": "2024-analisis-distribusi-tenaga-kesehatan-di-indonesia-menggunakan-k-means:0021",
+          "page": 3,
+          "quote": "Metodologi yang dipilih dalam pengolahan data yaitu metodologi data mining KDD"
+        }
+      ]
+    },
+    {
+      "id": "q124",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan konfigurasi eksperimen antara studi prediksi DBD dengan hybrid ARIMA-ANN dan studi prediksi jenis penyakit di Jawa Timur dengan K-Means dan Simple Moving Average, ditinjau dari tahapan pemodelan yang dijalankan?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0016",
+          "page": 3,
+          "quote": "Penelitian ini menggunakan metode hyrid ARIMA – ANN"
+        },
+        {
+          "document": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma",
+          "segment": "2024-prediksi-jenis-penyakit-jawa-timur-kmeans-sma:0003",
+          "page": 1,
+          "quote": "pengembangan model clustering menggunakan K-Means dan prediksi menggunakan Simple Moving Average"
+        }
+      ]
+    },
+    {
+      "id": "q125",
+      "persona": "Analis pemodelan data kesehatan, lingkungan, dan sosial",
+      "task": "Membandingkan kondisi atau konfigurasi metode",
+      "pattern_id": "kondisi-metode",
+      "source_pattern": "comparison-based, Handcrafted 55",
+      "relations": [
+        [
+          "Kondisi",
+          "membatasi",
+          "Metode"
+        ],
+        [
+          "Kondisi",
+          "membatasi",
+          "Masalah"
+        ],
+        [
+          "Karakteristik",
+          "ciri dari",
+          "Metode"
+        ]
+      ],
+      "question": "Bagaimana perbedaan kondisi praproses data antara studi prediksi DBD dengan hybrid ARIMA-ANN dan studi analisis tingkat pengangguran terbuka di Jawa Timur dengan K-Means, khususnya dalam hal tindakan standardisasi atau normalisasi data?",
+      "evidence": [
+        {
+          "document": "2020-dbd-haima-ann",
+          "segment": "2020-dbd-haima-ann:0028",
+          "page": 5,
+          "quote": "karena nilai f(x) adalah x itu sendiri maka tidak diperlukan normalisasi pada hasil datanya"
+        },
+        {
+          "document": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur",
+          "segment": "2024-prediksi-tingkat-pengangguran-terbuka-jawa-timur:0020",
+          "page": 4,
+          "quote": "Standarisasi dilakukan pada data dari kolom tahun 2019 hingga 2023 menggunakan metode StandardScaler"
+        }
+      ]
+    }
+  ],
+  "editorial_review": {
+    "revised_question_ids": [
+      "q006",
+      "q011",
+      "q012",
+      "q013",
+      "q014",
+      "q015",
+      "q036",
+      "q037",
+      "q038",
+      "q039",
+      "q040",
+      "q061",
+      "q062",
+      "q063",
+      "q064",
+      "q065",
+      "q086",
+      "q087",
+      "q088",
+      "q089",
+      "q090",
+      "q111",
+      "q112",
+      "q113",
+      "q114",
+      "q115",
+      "q122"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "ok": 1680,
+    "empty": 1042
+  },
+  "proposed": {
+    "ok": 1621,
+    "empty": 1101
+  }
+}

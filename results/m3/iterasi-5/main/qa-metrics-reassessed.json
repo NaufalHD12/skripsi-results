@@ -1,0 +1,47 @@
+{
+  "questions": 125,
+  "position_swap": {
+    "comprehensiveness": {
+      "proposed": 55,
+      "baseline": 50,
+      "tie": 20
+    },
+    "diversity": {
+      "proposed": 47,
+      "baseline": 45,
+      "tie": 33
+    },
+    "empowerment": {
+      "proposed": 58,
+      "baseline": 47,
+      "tie": 20
+    },
+    "overall": {
+      "proposed": 57,
+      "baseline": 49,
+      "tie": 19
+    }
+  },
+  "faithfulness": {
+    "proposed": {
+      "defined": 125,
+      "undefined": 0,
+      "mean": 0.9180743157577825
+    },
+    "baseline": {
+      "defined": 125,
+      "undefined": 0,
+      "mean": 0.9162682288146354
+    }
+  },
+  "evaluation_efforts": {
+    "pairwise": {
+      "pair-judge-order-1": "high",
+      "pair-judge-order-2": "high"
+    },
+    "faithfulness": {
+      "faithfulness-by-sentence": "high",
+      "faithfulness-verdicts": "high"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_paper": "10.1038/s41598-023-33607-z",
+  "structure_paper": "10.18653/v1/2025.findings-emnlp.568",
+  "coverage": {
+    "questions": 125,
+    "source_documents": 30,
+    "evidence_excerpts": 250
+  },
+  "output_sha256": {
+    "questions-main.json": "3ba5795ae4d6787a5897877c1cdfee865627df5c8a6e4a0684597c6908903e93",
+    "segments.json": "5602744816f37af9fa7b4790d7186b75c49d3ada9f2d617b708a23c09bbf6094"
+  },
+  "reference_sha256": {
+    "configs/questions-sciqa-indonesia.json": "3fb506a801f3beb8c6fc74a3198afae5facf3a0ccff738457b35f2dd712a84b3",
+    "configs/ontology-liu-indonesia.json": "47bb8ce7c61e0ba21025bdab94c89338a6df439c6728a9031dd8c8fa00a6fef7",
+    "configs/pdf-layout-corpus.json": "d13f7ab3816533f7afcb53bc184f2405015dcf4c8cf827310d55022a3e346ae6",
+    "reference/auer2023-sciqa.pdf": "41c28f03a55c9b10457acab693ea37c2c48e32d7bdea36eff72abb3e67bd2e30",
+    "reference/guo2025-lightrag.pdf": "cdd04718353c5b59c94c0ff810af25c16e7b6c2af390532d8172cb2901f584a7"
+  }
+}

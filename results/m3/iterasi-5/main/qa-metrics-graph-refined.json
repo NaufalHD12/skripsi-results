@@ -1,0 +1,61 @@
+{
+  "questions": 125,
+  "win_rate": {
+    "comprehensiveness": {
+      "proposed_first": 0.488,
+      "proposed_second": 0.552,
+      "proposed_mean": 0.52,
+      "baseline_mean": 0.48
+    },
+    "diversity": {
+      "proposed_first": 0.384,
+      "proposed_second": 0.632,
+      "proposed_mean": 0.508,
+      "baseline_mean": 0.492
+    },
+    "empowerment": {
+      "proposed_first": 0.512,
+      "proposed_second": 0.576,
+      "proposed_mean": 0.544,
+      "baseline_mean": 0.45599999999999996
+    },
+    "overall": {
+      "proposed_first": 0.496,
+      "proposed_second": 0.568,
+      "proposed_mean": 0.532,
+      "baseline_mean": 0.46799999999999997
+    }
+  },
+  "faithfulness": {
+    "proposed": {
+      "defined": 125,
+      "mean": 0.9180743157577825
+    },
+    "baseline": {
+      "defined": 125,
+      "mean": 0.9162682288146354
+    }
+  },
+  "retrieval": {
+    "proposed": {
+      "ok": 125,
+      "empty": 0,
+      "query_error": 0
+    },
+    "baseline": {
+      "ok": 125,
+      "empty": 0,
+      "query_error": 0
+    }
+  },
+  "evaluation_efforts": {
+    "pairwise": {
+      "pair-judge-order-1": "high",
+      "pair-judge-order-2": "high"
+    },
+    "faithfulness": {
+      "faithfulness-by-sentence": "high",
+      "faithfulness-verdicts": "high"
+    }
+  }
+}

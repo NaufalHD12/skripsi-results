@@ -1,0 +1,242 @@
+{
+  "status": "complete",
+  "started_at": "2026-11-29T02:50:19+07:00",
+  "reference_pilot": "results/m3/pilot/final-akgc-low/pilot-execution.json",
+  "question_source": "results/m3/iterasi-4/main",
+  "request_cache": ".cache/akgc/perbaikan-pilot/requests",
+  "source_sha256": {
+    "src/extraction.py": "39490a658ff6bab4ae17fcf813075d8775cac5fa6d25242010b187306680105e",
+    "src/gateways.py": "b490ae3583728ec62566d8b1e55b4e758c0b6249c91f4e9b23689cb434fa3a16",
+    "src/graph.py": "87cf9ebf151ccdcebc56b77202c2d967a865f5bc179e24ff28a0d638bb1d438c",
+    "src/pilot.py": "96560f479c67ae0789ea58d982b6522ee0b9073706ba82802fd170493627c6d4",
+    "src/provenance.py": "6828c7efb3870674c5333b23b8638347f318598e3066865c37a1f7a4e575a460",
+    "src/qa.py": "a8a1e20f5b7a9577264d9bc674831678f0b0520fe36658cf78b1c0eebf1760ea",
+    "src/qa_evidence.py": "b3df22b6a097aafdd1ce92736003be16610894353862f028c5ae2d624dea0cf5",
+    "src/qa_reassessment.py": "23184939113c492d5d8d2c11ac62bc8e2350658cdf682eee4dcdab3e810d8915",
+    "src/scholarly_questions.py": "c15f67ab5681cf2f8c874d4d03d290ef89ce00cde2c86691cfe05d35bd47450b",
+    "src/segments.py": "ba9bd928aab9f116b01f0e6017930855398a66250f7a77d2d123a301803c0e57",
+    "src/validation.py": "f9cababe1437038c297a036b12756dfa2a2f6b5997c9672cfe098e0e1d1fef92",
+    "configs/ontology-liu-id.json": "92871c007dcac12fe8e19cbe78f2cc7e5cc9b95a61f2a675a83b9a1f9698abfc",
+    "configs/ontology-liu-indonesia.json": "47bb8ce7c61e0ba21025bdab94c89338a6df439c6728a9031dd8c8fa00a6fef7",
+    "configs/pdf-layout-corpus.json": "d13f7ab3816533f7afcb53bc184f2405015dcf4c8cf827310d55022a3e346ae6",
+    "configs/pdf-layout-pilot.json": "905cd7a5fc5a7779b810ba93478bf3c402a7f48d45d687116dadbc46fac54cf1",
+    "configs/questions-sciqa-id.json": "a7c2578ccaf54530b4fd8145267b51882927855eef38ba50546ea55fe5d52dd8",
+    "configs/questions-sciqa-indonesia.json": "3fb506a801f3beb8c6fc74a3198afae5facf3a0ccff738457b35f2dd712a84b3"
+  },
+  "documents": 30,
+  "segments": 2722,
+  "questions": 125,
+  "configuration": {
+    "akgc_effort": "low",
+    "testing_effort": "high",
+    "workers": 8,
+    "extraction_batch_size": 1,
+    "validator_context": "adjacent",
+    "qa_context": "triples",
+    "opencode_interval_seconds": 1.2
+  },
+  "stages": [
+    {
+      "stage": "prepare",
+      "status": "complete",
+      "started_at": "2026-11-29T02:50:19+07:00",
+      "attempt": 1,
+      "finished_at": "2026-11-29T02:51:49+07:00",
+      "wall_seconds": 90.34
+    },
+    {
+      "stage": "extract",
+      "status": "failed",
+      "started_at": "2026-11-29T02:51:49+07:00",
+      "attempt": 1,
+      "error": "GatewayError",
+      "finished_at": "2026-11-29T05:32:32+07:00",
+      "wall_seconds": 9642.61
+    },
+    {
+      "stage": "extract",
+      "status": "failed",
+      "started_at": "2026-11-29T05:32:32+07:00",
+      "attempt": 2,
+      "error": "GatewayError",
+      "finished_at": "2026-11-29T05:32:38+07:00",
+      "wall_seconds": 6.7
+    },
+    {
+      "stage": "extract",
+      "status": "failed",
+      "started_at": "2026-11-29T05:32:38+07:00",
+      "attempt": 3,
+      "error": "GatewayError",
+      "finished_at": "2026-11-29T05:32:40+07:00",
+      "wall_seconds": 1.78
+    },
+    {
+      "stage": "extract",
+      "status": "complete",
+      "started_at": "2026-11-29T05:34:49+07:00",
+      "attempt": 1,
+      "finished_at": "2026-11-29T05:35:45+07:00",
+      "wall_seconds": 55.91
+    },
+    {
+      "stage": "kg",
+      "status": "complete",
+      "started_at": "2026-11-29T05:35:45+07:00",
+      "attempt": 1,
+      "finished_at": "2026-11-29T07:02:41+07:00",
+      "wall_seconds": 5216.27
+    },
+    {
+      "stage": "graph",
+      "status": "complete",
+      "started_at": "2026-11-29T07:02:41+07:00",
+      "attempt": 1,
+      "finished_at": "2026-11-29T07:24:26+07:00",
+      "wall_seconds": 1305.0
+    },
+    {
+      "stage": "qa-graphs",
+      "status": "complete",
+      "started_at": "2026-11-29T07:24:26+07:00",
+      "attempt": 1,
+      "finished_at": "2026-11-29T08:37:19+07:00",
+      "wall_seconds": 4372.81
+    },
+    {
+      "stage": "reassess-qa",
+      "status": "complete",
+      "started_at": "2026-11-29T08:37:19+07:00",
+      "attempt": 1,
+      "finished_at": "2026-11-29T08:37:19+07:00",
+      "wall_seconds": 0.19
+    }
+  ],
+  "requests_by_role": {
+    "acronyms": {
+      "calls": 29,
+      "cache_present": 0,
+      "truncated": 0,
+      "errors": 0,
+      "cumulative_request_seconds": 426.18,
+      "reasoning_tokens_on_cache_miss": 51110
+    },
+    "baseline": {
+      "calls": 2742,
+      "cache_present": 184,
+      "truncated": 20,
+      "errors": 0,
+      "cumulative_request_seconds": 32355.09,
+      "reasoning_tokens_on_cache_miss": 3599156
+    },
+    "cypher-search-terms": {
+      "calls": 143,
+      "cache_present": 0,
+      "truncated": 17,
+      "errors": 0,
+      "cumulative_request_seconds": 2214.6,
+      "reasoning_tokens_on_cache_miss": 299312
+    },
+    "embeddings": {
+      "calls": 184,
+      "cache_present": 0,
+      "truncated": 0,
+      "errors": 0,
+      "cumulative_request_seconds": 763.29,
+      "reasoning_tokens_on_cache_miss": 0
+    },
+    "entity-linker": {
+      "calls": 339,
+      "cache_present": 0,
+      "truncated": 0,
+      "errors": 0,
+      "cumulative_request_seconds": 8105.18,
+      "reasoning_tokens_on_cache_miss": 1344969
+    },
+    "faithfulness-by-sentence": {
+      "calls": 252,
+      "cache_present": 0,
+      "truncated": 1,
+      "errors": 0,
+      "cumulative_request_seconds": 10620.21,
+      "reasoning_tokens_on_cache_miss": 1689183
+    },
+    "faithfulness-verdicts": {
+      "calls": 266,
+      "cache_present": 0,
+      "truncated": 16,
+      "errors": 0,
+      "cumulative_request_seconds": 13189.35,
+      "reasoning_tokens_on_cache_miss": 2145112
+    },
+    "graph-comparison-answer": {
+      "calls": 250,
+      "cache_present": 0,
+      "truncated": 0,
+      "errors": 0,
+      "cumulative_request_seconds": 3397.59,
+      "reasoning_tokens_on_cache_miss": 329721
+    },
+    "pair-judge-order-1": {
+      "calls": 126,
+      "cache_present": 0,
+      "truncated": 0,
+      "errors": 0,
+      "cumulative_request_seconds": 1961.97,
+      "reasoning_tokens_on_cache_miss": 214044
+    },
+    "pair-judge-order-2": {
+      "calls": 125,
+      "cache_present": 0,
+      "truncated": 0,
+      "errors": 0,
+      "cumulative_request_seconds": 1931.47,
+      "reasoning_tokens_on_cache_miss": 215793
+    },
+    "proposed": {
+      "calls": 2891,
+      "cache_present": 191,
+      "truncated": 169,
+      "errors": 0,
+      "cumulative_request_seconds": 44517.51,
+      "reasoning_tokens_on_cache_miss": 5787907
+    },
+    "semantic-validator": {
+      "calls": 338,
+      "cache_present": 0,
+      "truncated": 7,
+      "errors": 0,
+      "cumulative_request_seconds": 13423.27,
+      "reasoning_tokens_on_cache_miss": 2080885
+    },
+    "triplet-evaluator": {
+      "calls": 394,
+      "cache_present": 0,
+      "truncated": 58,
+      "errors": 1,
+      "cumulative_request_seconds": 27749.28,
+      "reasoning_tokens_on_cache_miss": 4491642
+    }
+  },
+  "finished_at": "2026-11-29T08:37:19+07:00",
+  "verification": {
+    "frozen_inputs_verified": true,
+    "paired_segments": 2722,
+    "articles_per_graph": 30,
+    "qa_pairs": 125,
+    "role_effort_checks_passed": true,
+    "graph_provenance_checked": true,
+    "qa_aggregates_recomputed": true
+  },
+  "runtime": {
+    "wall_seconds": 20820.0,
+    "stage_attempt_seconds": {
+      "prepare": 90.34,
+      "extract": 9707.0,
+      "kg": 5216.27,
+      "graph": 1305.0,
+      "qa-graphs": 4372.81,
+      "reassess-qa": 0.19
+    }
+  }
+}

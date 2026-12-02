@@ -1,0 +1,117 @@
+{
+  "documents": 30,
+  "segments": 2722,
+  "paired_segments": 2722,
+  "excluded_segment_ids": [],
+  "extraction": {
+    "baseline": {
+      "ok": 1680,
+      "empty": 1042
+    },
+    "proposed": {
+      "ok": 1621,
+      "empty": 1101
+    }
+  },
+  "baseline": {
+    "count": 7889,
+    "supported": 5883,
+    "triplet_correctness": 0.7457218912409684
+  },
+  "proposed_raw": {
+    "count": 5618,
+    "supported": 4480,
+    "triplet_correctness": 0.797436810252759
+  },
+  "proposed_verified": {
+    "count": 3677,
+    "supported": 3574,
+    "triplet_correctness": 0.9719880337231439
+  },
+  "ontology_conformance": {
+    "baseline": {
+      "canonical": 7889,
+      "count": 7889,
+      "rate": 1.0
+    },
+    "proposed": {
+      "canonical": 5618,
+      "count": 5618,
+      "rate": 1.0
+    }
+  },
+  "ablation": [
+    {
+      "filters": [],
+      "count": 5618,
+      "supported": 4480,
+      "triplet_correctness": 0.797436810252759
+    },
+    {
+      "filters": [
+        "schema"
+      ],
+      "count": 5561,
+      "supported": 4441,
+      "triplet_correctness": 0.7985973745729186
+    },
+    {
+      "filters": [
+        "quote_found"
+      ],
+      "count": 5595,
+      "supported": 4461,
+      "triplet_correctness": 0.797319034852547
+    },
+    {
+      "filters": [
+        "semantic"
+      ],
+      "count": 3723,
+      "supported": 3619,
+      "triplet_correctness": 0.9720655385441848
+    },
+    {
+      "filters": [
+        "schema",
+        "quote_found"
+      ],
+      "count": 5538,
+      "supported": 4422,
+      "triplet_correctness": 0.7984832069339112
+    },
+    {
+      "filters": [
+        "schema",
+        "semantic"
+      ],
+      "count": 3695,
+      "supported": 3591,
+      "triplet_correctness": 0.9718538565629229
+    },
+    {
+      "filters": [
+        "quote_found",
+        "semantic"
+      ],
+      "count": 3705,
+      "supported": 3602,
+      "triplet_correctness": 0.9721997300944669
+    },
+    {
+      "filters": [
+        "schema",
+        "quote_found",
+        "semantic"
+      ],
+      "count": 3677,
+      "supported": 3574,
+      "triplet_correctness": 0.9719880337231439
+    }
+  ],
+  "generation_model": "deepseek/deepseek-v4.1-flash",
+  "transport_model": "deepseek-v4.1-flash",
+  "reasoning_effort": "high",
+  "validator_reasoning_effort": "low",
+  "validator_context": "adjacent"
+}
