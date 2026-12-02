@@ -1,0 +1,1954 @@
+[
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0001",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 1,
+    "section": "Judul",
+    "text": "MENGIPLEMENTASIKAN VECTOR SPACE MODEL SIMILARITY EUCLIDEAN DISTANCE MENGGUNAKAN TFIDF PADA KLASIFIKASI TEKS BAHASA INDONESIA",
+    "words": 14
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0002",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "PENDAHULUAN",
+    "text": "Dalam penelitian kali ini bertujuan untuk mengenal karakteristik notasi pembobotan TFIDF serta mengimplementasikan model ruang vektor menggunakan notasi pada metode pembobotan TFIDF pada sistem Information Retrieval (IR). Fungsi yang digunakan untuk pembobotan TFIDF pada penelitian ini adalah fungsi Euclidean Distance.",
+    "words": 40
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0003",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "METODE",
+    "text": "Metode yang digunakan untuk menguji klasifikasian dokumen classifier dengan Euclidean Distance. Instrumentasi pada penelitian yakni peneliti sendiri, dengan melakukan sebagai berikut: Identifikasi sebuh sistem yang telah digunakan saat ini, dalam segi analisa relevansi untuk pencarian dokumen maka belum ada yang menganalisis tingkat ketepatan dan kelengkapan antara vector Space model TFIDF dengan fungsi Euclidean Distance. Penulis mengambil sample dokmen PDF untuk di analisa nilai pembobotannya sehingga dapat di lihat tingkat prcision dan recall dokumennya.",
+    "words": 73
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0004",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "METODE",
+    "text": "Pengujian Data",
+    "words": 2
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0005",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "METODE",
+    "text": "Pengujian Ketepatan",
+    "words": 2
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0006",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "METODE",
+    "text": "Precision adalah sebuah proses hasil yang tepat dari sebuah dokumen relevan pada sebuah data yang dicocokan. Cara menghitung precision adalah :",
+    "words": 21
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0007",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "METODE",
+    "text": "𝐽𝑢𝑚𝑙𝑎ℎ 𝑑𝑜𝑘𝑢𝑚𝑒𝑛 𝑟𝑒𝑙𝑒𝑣𝑎𝑛 𝑦𝑎𝑛𝑔 𝑡𝑒𝑟𝑎𝑚𝑏𝑖𝑙 𝑃𝑟𝑒𝑐𝑖𝑠𝑖𝑜𝑛 = 𝐽𝑢𝑚𝑙𝑎ℎ 𝑑𝑜𝑘𝑢𝑚𝑒𝑛 𝑦𝑎𝑛𝑔 𝑡𝑒𝑟𝑎𝑚𝑏𝑖𝑙 𝑑𝑎𝑙𝑎𝑚 𝑝𝑒𝑛𝑐𝑎𝑟𝑖𝑎𝑛",
+    "words": 13
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0008",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "METODE",
+    "text": "Pengujian Kelengkapan Recall adalah sebuah proses menggali sebuah data terbaca. Cara mencari recall adalah",
+    "words": 14
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0009",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "METODE",
+    "text": "𝐽𝑢𝑚𝑙𝑎ℎ 𝑑𝑜𝑘𝑢𝑚𝑒𝑛 𝑟𝑒𝑙𝑒𝑣𝑎𝑛 𝑦𝑎𝑛𝑔 𝑡𝑒𝑟𝑎𝑚𝑏𝑖𝑙 𝑅𝑒𝑐𝑎𝑙𝑙 = 𝐽𝑢𝑚𝑙𝑎ℎ 𝑑𝑜𝑘𝑢𝑚𝑒𝑛 𝑟𝑒𝑙𝑒𝑣𝑎𝑛 𝑦𝑎𝑛𝑔 𝑎𝑑𝑎 𝑑𝑎𝑙𝑎𝑚 𝑑𝑎𝑡𝑎𝑏𝑎𝑠𝑒",
+    "words": 14
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0010",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Analisis Koleksi Dokumen",
+    "words": 3
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0011",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Menguji data yang sudah di siapkan berbentuk format file pdf data set/eksperiment, Di uji dari 10 dipisah menjadi dua data,dari sebuah data terdiri dari 5 dokumen, yaitu politik, teknologi, Dokumen bersumber dari koran online, lalu data yang sudah disapkan berdasarkan kategori.",
+    "words": 41
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0012",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 2,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Jurnal Teknologi Informasi (JUTECH) 159 Juli – Desember 2022, Vol 3 (2) : hlm 158-163",
+    "words": 15
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0013",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 3,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Di lihat dari table diatas, maka kategori dari dokumen uji coba yang terdiri dari 10 dokumen yang dapat dari dua koran online, diantaranya : tempo.com, CNN.com. maka memperoleh data, yang terbagi dari koran online dapat di lihat pada tabel berikut.",
+    "words": 40
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0014",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 3,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Prediksi Rangking K-Nearest Neighbour",
+    "words": 4
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0015",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 3,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Prediksi Rangking Q13 Untuk K10",
+    "words": 5
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0016",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 3,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Mengiplementasikan Vector Space Model Similarity Euclidean Distance Menggunakan Tfidf Pada Klasifikasi Teks Bahasa Indonesia (Reza Fitriansyah, Ellya Sestri, Vany Terisia)",
+    "words": 20
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0017",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 4,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Penjelasan Tabel III",
+    "words": 3
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0018",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 4,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Saat menguji, Rangking :",
+    "words": 4
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0019",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 4,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "1. Menginput sebuah data lalu diproses oleh algoritma 2. Memasukan 10 dokumen Document Learning yang sudah disiapkan. 3. Menguji dokumen dengan klasifikasi 10 Document Classification, yang digunakan metode TFIDF serta similarity Euclidean Distance. 4. Ketika proses dari no.1 s/d no.3 dijalankan, lalukukan diakumulasi hasil 5. rangking (KNN).",
+    "words": 47
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0020",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 4,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Hasil Precision dan Recall",
+    "words": 4
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0021",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 4,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "K-Nearest Neighbour dengan k=10 mengasilkan nilai precision dan recall sebagai berikut,",
+    "words": 11
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0022",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 4,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Jurnal Teknologi Informasi (JUTECH) 161 Juli – Desember 2022, Vol 3 (2) : hlm 158-163",
+    "words": 15
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0023",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 5,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "7 Teknologi Q7 90% 90%",
+    "words": 5
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0024",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 5,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Penjelasan Tabel IV",
+    "words": 3
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0025",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 5,
+    "section": "HASIL DAN PEMBAHASAN",
+    "text": "Pada uji coba maka akan mehasilkan nilai precision dan recall yang relevan, berikut definisi sebuah hasil table precision dan recall diatas : 1. Q5(D5) dengan kategori Politik akan di hasilkan nilai yang valid precision 100% dan recall 100%. 2. Q6(D6) dengan kategori Politik akan di hasilkan nilai yang valid precision 100% dan recall 100%. 3. Q8(D8) dengan kategori Politik akan di hasilkan nilai yang valid precision 80% dan recall 80%.",
+    "words": 70
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0026",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 5,
+    "section": "KESIMPULAN",
+    "text": "Nilai precision dan recall menggunakan pembobotan frekuensi kata dalam dokumen hasil rata-rata precision dan recall.",
+    "words": 15
+  },
+  {
+    "id": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf:0027",
+    "document": "2022-fitriansyah-klasifikasi-teks-indonesia-knn-tfidf",
+    "page": 5,
+    "section": "KESIMPULAN",
+    "text": "Pengujian - Hasil 1. Precision - 90,00% 2. Recall - 90,00%",
+    "words": 11
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0001",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 1,
+    "section": "Judul",
+    "text": "PERBANDINGAN METODE SUPERVISED MACHINE LEARNING UNTUK PREDIKSI PREVALENSI STUNTING DI PROVINSI JAWA TIMUR",
+    "words": 13
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0002",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Stunting atau kasus balita kerdil/pendek adalah salah satu masalah di bidang kesehatan yang saat ini sedang dihadapi oleh masyarakat Indonesia. Provinsi Jawa Timur memiliki nilai prevalensi stunting sebesar 26,8% berdasarkan integrasi data Kementerian Kesehatan dan Badan Pusat Statistik. Nilai tersebut masih tergolong tinggi karena standar minimal yang ditetapkan oleh World Health Organization (WHO) adalah sebesar 20%.",
+    "words": 56
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0003",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Oleh karena itu, penelitian ini bertujuan untuk memberikan kontribusi dalam penyelesaian permasalahan stunting di Provinsi Jawa Timur dengan cara menganalisis faktor-faktor yang diprediksi bisa memengaruhi tingkat prevalensi stunting berdasarkan data sekunder hasil survei dari beberapa lembaga resmi dan terpercaya di bidang kesehatan yang telah dipublikasikan. Supervised machine learning merupakan pendekatan dalam pembuatan kecerdasan buatan (artificial intelligence) yang menggunakan data-data berlabel sebagai data latihnya.",
+    "words": 63
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0004",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Pendekatan ini dirasa sangat sesuai digunakan dalam prediksi nilai prevalensi stunting pada suatu wilayah berdasarkan data-data lain yang relevan. Penelitian-penelitian sebelumnya tentang prediksi prevalensi stunting rata-rata hanya menggunakan salah satu metode supervised machine learning saja dan data sekunder yang digunakan hanya bersumber dari salah satu sumber survei saja. Hasil penelitian menunjukkan bahwa faktor-faktor penyebab yang memiliki korelasi tinggi terhadap nilai prevalensi stunting bukan hanya Berat Badan Lahir Rendah (BBLR) saja, namun juga Indeks Pembangunan Manusia, sanitasi, dan Indeks Penduduk Miskin.",
+    "words": 80
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0005",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Selain itu, beberapa metode dalam supervised machine learning juga dibandingkan yaitu, linier regression, support vector regression, dan random forest regression. Metode support vector regression dalam penelitian ini memiliki nilai galat yang lebih rendah yaitu 0,91 untuk MAE dan 1,30 untuk MSE.",
+    "words": 41
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0006",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Kejadian balita kerdil ketika lahir yang biasa disebut sebagai stunting, sampai saat ini masih menjadi permasalahan utama kesehatan gizi di Indonesia. Data prevalensi balita stunting yang dikumpulkan World Health Organization (WHO), Indonesia termasuk ke dalam negara ketiga dengan prevalensi tertinggi di Regional Asia Tenggara atau South-East Asia Regional (SEAR). Rata-rata prevalensi balita stunting di Indonesia tahun 2005- 2017 adalah 36,4%. Kejadian balita stunting merupakan masalah gizi utama yang dihadapi Indonesia.",
+    "words": 70
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0007",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Berdasarkan data Pemantauan Status Gizi (PSG), Balita stunting memiliki prevalensi tertinggi dibandingkan dengan masalah gizi lainnya seperti gizi kurang, kurus, dan gemuk. Prevalensi Balita stunting mengalami peningkatan dari tahun 2016 yaitu 27,5% menjadi 29,6% pada tahun 2017 (Kemenkes RI, 2018). Provinsi Jawa Timur sendiri memiliki nilai prevalensi stunting sebesar 26,8% berdasarkan integrasi data Kementerian Kesehatan dan Badan Pusat Statistik pada tahun 2019. Nilai tersebut masih tergolong tinggi karena standar minimal yang ditetapkan oleh World Health Organization (WHO) adalah sebesar 20%.",
+    "words": 80
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0008",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Permasalahan stunting tidak dapat dipandang remeh. Stunting Balita menimbulkan dampak yang luar biasa pada anak, selain menyebabkan terhambatnya pertumbuhan fisik dan juga kerentanan oleh penyakit, stunting juga mengakibatkan pada sisi perkembangan kognitif. Kejadian stunting pada anak pula dapat menyebabkan gangguan degeneratif ketika menyerang gangguan metabolik pada anak.",
+    "words": 47
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0009",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Penderita stunting mengalami pertumbuhan dengan banyak risiko yang meliputi obesitas, penyakit jantung koroner, tekanan darah tinggi, tulang keropos, menurunnya produktivitas penderita, sehingga dampaknya bukan hanya pada sisi individu namun jangka panjangnya berdampak pada pertumbuhan suatu negara. Permasalahan stunting diperkirakan berdampak pada hilangnya 2- 3% Produk Domestik Bruto (PDB) pada tiap negara setiap tahunnya (Galasso & Wagstaff, 2019).",
+    "words": 57
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0010",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Melihat dari dampak yang dapat dihasilkan oleh permasalahan stunting ini maka diperlukannya suatu prediksi jangka panjang dalam memperkirakan kondisi stunting di masa yang akan datang sehingga dapat mencegah penyakit stunting tersebut. Prediksi penyakit dapat dilakukan dengan menggunakan bantuan machine learning. Prediksi yang dibangun menggunakan machine learning, berdasar dari data-data masa lalu yang diolah menjadi pola-pola data yang dapat dijadikan prediksi hal yang akan datang (Kusuma, 2020).",
+    "words": 66
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0011",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Pembelajaran mesin (machine learning) adalah bagian dari kecerdasan artifisial (artificial intelligence) yang mampu menghasilkan sistem cerdas komputer tanpa penentuan aturan (rule) oleh",
+    "words": 22
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0012",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "manusia secara langsung, akan tetapi sistem dibuat agar mengenali pola kumpulan data yang digunakan sebagai data latih sehingga menghasilkan sebuah model yang bisa digunakan untuk melakukan prediksi suatu nilai (regresi) atau kelompok data (klasifikasi) (Retnoningsih & Pramudita, 2020). Pembelajaran mesin mungkin untuk dilakukan jika tersedia data sebagai masukan (input) untuk dilakukan analisis terhadap kumpulan data yang",
+    "words": 56
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0013",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "besar sehingga bisa ditemukan pola tertentu. Dalam pembelajaran mesin dikenal data latih (training data) dan data uji (testing data), data latih untuk melatih algoritme dan data uji untuk mengetahui performa dari machine learning yang telah dilatih yaitu ketika menemukan data baru yang belum pernah diberikan dalam data latih (Kusuma, 2020).",
+    "words": 50
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0014",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "2. METODE PENELITIAN",
+    "text": "Tahapan yang harus dilakukan pada penelitian ini sebanyak 6 (enam) tahap, yaitu kajian pustaka, pengumpulan data, pra-pemrosesan (preprocessing) data, pembagian data, pemodelan data dan evaluasi model sebagaimana diilustrasikan pada Gambar 1.",
+    "words": 31
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0015",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "Kajian Pustaka",
+    "text": "Pengumpulan Data",
+    "words": 2
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0016",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "Kajian Pustaka",
+    "text": "Pra-Pemrosesan Data",
+    "words": 2
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0017",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "Kajian Pustaka",
+    "text": "Pembagian Data",
+    "words": 2
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0018",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "Kajian Pustaka",
+    "text": "Pemodelan Data",
+    "words": 2
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0019",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "Kajian Pustaka",
+    "text": "Evaluasi Model",
+    "words": 2
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0020",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "2.1. Kajian Pustaka",
+    "text": "Pada tahapan ini dilakukan inventarisasi informasi dari beberapa sumber sebagai penunjang penelitian ini dilakukan. Artikel ilmiah yang digunakan sebagai dasar kerangka berfikir penelitian ini meliputi artikel ilmiah seputar stunting pada balita, metode machine learning, prediksi stunting, penggunaan metode support vector regression, penggunaan metode linier regression, penggunaan metode random forest regression dan penggunaan metode feature selection.",
+    "words": 55
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0021",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 2,
+    "section": "2.2. Pengumpulan Data",
+    "text": "Data yang digunakan dalam penelitian ini merupakan data prevalensi stunting di Jawa Timur dan data hasil survei di bidang kesehatan dari beberapa lembaga yaitu: 1. Studi Status Gizi Balita Indonesia (SSGBI) tahun 2019 (Kemenkes RI & BPS, 2019),",
+    "words": 38
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0022",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.2. Pengumpulan Data",
+    "text": "M. Syauqi, dkk,",
+    "words": 3
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0023",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.2. Pengumpulan Data",
+    "text": "2. Survei Sosial Ekonomi Nasional (SUSENAS) tahun 2019 (Kemenkes RI & BPS, 2019), 3. Laporan Direktorat Statistik Kesejahteraan Rakyat Badan Pusat Statistik tahun 2019 (Subdirektorat Statistik Rumah Tangga, 2019), 4. Statistik Perumahan dan Pemukiman tahun 2019 (Subdirektorat Statistik Kesehatan dan Perumahan, 2019), 5. Indeks Pembangunan Manusia tahun 2019 (Subdirektorat Analisis Statistik, 2019).",
+    "words": 52
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0024",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.2. Pengumpulan Data",
+    "text": "Adapun data-data yang bisa dikompilasi dan digunakan sebagai atribut dalam pemodelan prediksi prevalensi stunting sebagai berikut:",
+    "words": 16
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0025",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.2. Pengumpulan Data",
+    "text": "1. Persentase Ibu Hamil K4, 2. Persentase Ibu Hamil Mendapat Tablet Tambah Darah (90 Tablet), 3. Persentase Persalinan Ditolong Nakes, 4. Persentase Ibu Nifas Mendapat Vitamin A, 5. Persentase Berat Badan Lahir Rendah (BBLR), 6. Persentase Bayi Baru Lahir Mendapat IMD, 7. Persentase Baduta diberi ASI, 8. Rata-rata Lama Pemberian ASI (bulan), 9. Rata-rata Lama Pemberian ASI dengan Makanan Pendamping, 10. Persentase Balita Imunisasi Lengkap, 11. Persentase Bayi 6-11 Bulan Vitamin A, 12. Persentase Bayi 12-59 Bulan Vitamin A, 13.",
+    "words": 80
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0026",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.2. Pengumpulan Data",
+    "text": "Persentase Bayi 6-59 Bulan Vitamin A, 14. Persentase Cakupan Pelayanan Kesehatan Balita, 15. Rata-rata Jiwa/Rumah Tangga, 16. Persentase RT Memiliki Akses Sanitasi Layak, 17. Persentase RT Memiliki Akses Sumber Air Minum Layak, 18. Indeks Pembangunan Manusia (IPM) 2019, 19. Pengeluaran Riil per Kapita, 20. dan Indeks Penduduk Miskin.",
+    "words": 48
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0027",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.2. Pengumpulan Data",
+    "text": "Data yang telah dikompilasi disimpan dalam bentuk berkas Comma Separated Value (CSV) agar bisa diproses menggunakan supervised machine learning tools yaitu Python menggunakan Jupiter Notebook.",
+    "words": 25
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0028",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.3. Pra-Pemrosesan Data",
+    "text": "Pada tahapan ini, dilakukan pemrosesan data sebelum dimodelkan. Preprocessing data dilakukan dengan melakukan data cleaning atau melakukan pengecekan data, apakah terdapat data yang tidak valid dan data yang memiliki nilai kosong. Setelah data diperiksa dengan menggunakan teknik data cleaning dilakukan feature selection yang berguna untuk mengetahui fitur atau atribut yang paling dominan yang akan digunakan dalam pemodelan data.",
+    "words": 58
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0029",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.3. Pra-Pemrosesan Data",
+    "text": "Pada tahapan pembersihan data (data cleaning), dilakukan pengecekan data untuk mengetahui apakah terdapat ada dengan nilai kosong pada setiap data kabupaten. Teknik data cleaning merupakan suatu teknik yang digunakan dalam menangani data kosong",
+    "words": 33
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0030",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.3. Pra-Pemrosesan Data",
+    "text": "Perbandingan Metode Supervised Machine Learning 1573",
+    "words": 6
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0031",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.3. Pra-Pemrosesan Data",
+    "text": "atau data dengan nilai yang tidak lengkap. Teknik Data Cleaning juga dapat digunakan dalam proses enrichment, artinya sebuah langkah untuk “memperkaya” data pada sebuah dataset (Jasmir 2016). Proses ini dilakukan dengan cara mencari ada atau tidaknya nilai yang hilang (null) pada dataset yang digunakan.",
+    "words": 44
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0032",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.3. Pra-Pemrosesan Data",
+    "text": "Pada tahapan seleksi fitur (feature selection) dilakukan pengukuran dari setiap fitur guna untuk mengetahui fitur yang dominan yang akan dipakai dalam pemodelan data. Pada penelitian ini feature selection dilakukan dengan cara menghitung korelasi",
+    "words": 33
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0033",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.3. Pra-Pemrosesan Data",
+    "text": "antar fitur. Korelasi fitur ditentukan oleh nilai korelasi variabel independent-nya dengan variabel dependent-nya. Fitur yang dipilih adalah variabel dengan nilai korelasi sedang dan tinggi baik itu positif (> 0.2) maupun negatif (< -0.2). Ilustrasi korelasi fitur bisa dilihat pada heatmap pada Gambar 2.",
+    "words": 43
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0034",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.4. Pembagian Data",
+    "text": "Pada tahapan selanjutnya setelah preprocessing data maka dilakukan proses pembagian data. Data dibagi menjadi data latih dan data uji. Data latih digunakan dalam pemodelan machine learning sedangkan data uji digunakan untuk mencoba hasil r dari pembelajaran machine learning. Data dibagi dengan rasio 80% untuk data latih dan 20% digunakan sebagai data uji. Pembagian data dengan rasio 4:1 diharapkan semakin banyak data yang a dilatih menggunakan machine learning maka akan menghasilkan akurasi sistem yang valid dengan nilai yang tinggi.",
+    "words": 78
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0035",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.5.1. Linier Regression",
+    "text": "Linear regression atau regresi linier merupakan salah satu algoritma machine learning. Regresi linier digunakan untuk memodelkan data dengan mencari hubungan antara satu atau lebih variabel bebas",
+    "words": 26
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0036",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.5.1. Linier Regression",
+    "text": "terhadap variabel respon. Regresi linier dapat dibedakan menjadi dua, yaitu regresi linier sederhana dan regresi linier berganda. Perbedaan diantara",
+    "words": 19
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0037",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 3,
+    "section": "2.5.1. Linier Regression",
+    "text": "keduanya dilihat dari jumlah variabel bebas yang dihitung hubungannya dengan variabel responnya",
+    "words": 12
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0038",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "2.5.1. Linier Regression",
+    "text": "1574 Jurnal Teknologi Informasi dan Ilmu Kompu",
+    "words": 7
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0039",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "2.5.1. Linier Regression",
+    "text": "(Indarwati et al., 2019). Dikatakan regresi linier sederhana jika terdapat satu variabel bebas, namun jika variabel bebas terdapat lebih dari satu maka disebut regresi linier berganda.",
+    "words": 26
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0040",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "2.5.2. Support Vector Regression (SVR)",
+    "text": "Algoritma SVR merupakan turunan dari metode Support Vector Machine (SVM) yang sering digunakan dalam proses klasifikasi. Implementasi metode SVR diterapkan dalam permasalahan regresi. Metode SVM melakukan klasifikasi pada data yang memiliki nilai bulat, sedangkan metode SVR melakukan pemecahan kasus regresi pada hasil yang memiliki luaran bilangan riil (Purnama et al., 2020).",
+    "words": 51
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0041",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "2.5.2. Support Vector Regression (SVR)",
+    "text": "Konsep metode Support Vector Regression menjalankan sebuah estimasi proses regresi dengan menghitung nilai fungsi linier dengan menggunakan variabel lagrange non-negative multiplier. Pemecahan dari permasalaham ini secara manual didapatkan dengan menjalankan pemrograman kuadratik. Permukaan aproksimasi optimal menggunakan formulasi yang telah dimodifikasi setelah memperpanjang Support Vector Regression menjadi non linier (Hidayat, 2013).",
+    "words": 50
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0042",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "2.5.3. Random Forest Regression",
+    "text": "Random forest merupakan salah satu algoritma supervised learning. Random forest diimplementasikan untuk mengklasifikasikan sebuah kelompok dari pohon regresi, pemodelan menggunakan fungsi acak dalam proses pengacakan pohon keputusan. Setelah sejumlah besar tree telah di-generate, maka tree di-voting guna memilih kelas yang paling populer. Tahapan voting tree secara keseluruhan ini dijelaskan sebagai random forest (Ramadhan et al., 2019).",
+    "words": 56
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0043",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "2.6. Evaluasi Model",
+    "text": "Tahap evaluasi adalah tahap yang dilakukan untuk melihat seberapa baik performa algoritma klasifikasi yang digunakan dalam penelitian. Tolok ukur yang digunakan untuk mengukur performa tersebut adalah nilai galat (error) dalam Mean Absolute Error (MAE) dan Mean Squared Error (MSE).",
+    "words": 39
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0044",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "Telah ada beberapa penelitian sebelumnya terkait prediksi stunting dengan metode machine learning. Penelitian sebelumnya, menerapkan metode support vector regression dalam memprediksi stunting. Support vector regression diterapkan dengan menghitung semua kernel. Kernel yang dihitung meliputi kernel linier, polynomial dan RBF. Model terbaik dengan menggunakan kernel RBF, yang memiliki nilai korelasi tertinggi dan galat terendah di tiap jenis Z-score yang diprediksi (Hidayat, 2013).",
+    "words": 61
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0045",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "Pada Penelitian lain, juga melakukan prediksi stunting menggunakan salah satu algoritma machine learning. Penelitian prediksi stunting dilakukan dengan menggunakan bantuan algoritma random forest. Pada penelitian ini data stunting difokuskan pada bulan Januari hingga Oktober e tahun 2020 di Kecamatan Pitu, Kabupaten Ngawi, Jawa Timur.",
+    "words": 44
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0046",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "Hasil yang didapatkan pada penelitian ini berupa sebuah pembelajaran dari data dan dilakukan pemodelan data dengan membagi data latih dan data uji sehingga mampu menghasilkan R sebuah model yang dapat memprediksi tingkat stunting pada balita (Perdana et al., 2021).",
+    "words": 39
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0047",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "Penelitian sebelumnya juga melakukan prediksi stunting dengan membandingkan dua metode machine learning. Penelitian ini berjudul “Prediksi Tingkat Risiko Kejadian Stunting Pada Anak Menggunakan Algoritma K-Nearest l Neighbor dan Random Forest” dengan melakukan komparasi dua algoritma yaitu k-nearest neighbour dengan algoritma random forest. Penelitian ini menggunakan feature selection dalam menentukan atribut pada data yang akan dimodelkan menggunakan dua algoritma tersebut.",
+    "words": 59
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0048",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "Hasil dari feature selection didapatkan atribut yang berpengaruh atau memiliki korelasi adalah jenis kelamin anak, berat badan lahir anak, pekerjaan orang tua, tinggi ayah, pendidikan terakhir ibu,",
+    "words": 27
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0049",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "tinggi badan lahir anak, tinggi ibu, pendidikan terakhir ayah, usia, berat badan anak sekarang (Labolo et al., 2022).",
+    "words": 18
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0050",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "Pada penelitian lain juga serupa, membahas terkait stunting dengan bantuan machine learning,",
+    "words": 12
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0051",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "namun penelitian ini berfokus pada pemetaan",
+    "words": 6
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0052",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "faktor-faktor yang mempengaruhi risiko penyakit stunting pada bayi lima tahun. Penelitian dengan fokus pemetaan ini mengimplementasikan sebuah metode, yaitu Geographically Weighted Regression (GWR). Tujuan dari penelitian ini adalah n memahami faktor eksternal yang mempengaruhi atau menyebabkan kasus stunting di Indonesia.",
+    "words": 40
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0053",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "Hasil yang didapatkan pada penelitian ini dengan menghitung faktor menggunakan regresi linier adalah faktor persentase bayi yang mendapatkan imunisasi lengkap dan presentasi ibu hamil risiko kekurangan energi kronik merupakan faktor yang signifikan dalam penyebab stunting pada balita (Cholid et al., 2019).",
+    "words": 41
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0054",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 4,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "Berdasarkan beberapa penelitian terdahulu yang masih belum banyak melakukan penelitian seputar stunting dengan memperhatikan pra pemrosesan data, dan juga belum banyak yang membandingkan beberapa metode regresi, maka pada penelitian ini prediksi stunting pada balita menggunakan 3 (tiga) metode yaitu Support Vector Regression, Random Forest Regression dan Linier Regression. Pada proses pra pemodelan data maka dilakukan feature selection dan data cleaning untuk memastikan data yang digunakan dalam pemodelan merupakan data yang valid dan memiliki nilai",
+    "words": 74
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0055",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "M. Syauqi, dkk,",
+    "words": 3
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0056",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "3. PENELITIAN TERKAIT",
+    "text": "atribut yang signifikan dalam memprediksi stunting pada balita.",
+    "words": 8
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0057",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "4. HASIL DAN PEMBAHASAN",
+    "text": "Proses seleksi fitur pada penelitian ini dilakukan dengan cara menghitung nilai korelasi antara data variabel yang diperoleh dari hasil pengumpulan data terhadap nilai prevalensi stunting. Seleksi variabel ini diharapkan mampu mengeliminasi variabel-variabel yang memiliki nilai korelasi rendah (nilai antara -0,20 sampai dengan 0,20) antara nilai variabel terhadap nilai prevalensi stunting sehingga bisa diperoleh faktor-faktor yang memiliki korelasi sedang dan tinggi terhadap nilai prevalensi stunting yang disajikan pada Tabel 1.",
+    "words": 69
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0058",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "4. HASIL DAN PEMBAHASAN",
+    "text": "Prevalensi Stunting",
+    "words": 2
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0059",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "4. HASIL DAN PEMBAHASAN",
+    "text": "Variabel Nilai Korelasi Persalinan Nakes 0,24 Asi Baduta -0,21 IPM -0,67 Miskin 0,54 Hamil -0,35 Tambah Darah -0.20 BBLR 0,44 IMD 0,26 Imunisasi 0,20 Jiwa RT 0.22 Sanitasi -0,64 Air Minum -0,36",
+    "words": 32
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0060",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "4. HASIL DAN PEMBAHASAN",
+    "text": "Penelitian komparasi algoritma supervised learning untuk memprediksi stunting pada balita menunjukkan bahwa algoritma Support Vector Regression (SVR) memiliki nilai MAE 0,93 dan MSE 1,34. Pada algoritma Random Forest Regression diperoleh hasil prediksi dengan nilai MAE 1,07 dan MSE 1,81. Adapun Linier Regression memiliki nilai 0,93 untuk MAE dan 1,34 untuk MSE sebagaimana bisa dilihat pada Tabel 2.",
+    "words": 57
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0061",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "4. HASIL DAN PEMBAHASAN",
+    "text": "Machine learning",
+    "words": 2
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0062",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "4. HASIL DAN PEMBAHASAN",
+    "text": "Metode MAE MSE Linier Regression 0,93 1,34 Support Vector Regression 0,91 1,30 Random Forest Regression 1,07 1,81",
+    "words": 17
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0063",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "5. KESIMPULAN",
+    "text": "Data-data yang dikumpulkan dari beberapa hasil survei pada tahun yang sama yaitu SSGBI 2019, SUSENANS 2019, Statistik Kesejahteraan Rakyat 2019, Statistik Perumahan dan Pemukiman 2019, dan IPM 2019 menghasilkan 20 variabel yang diduga menjadi faktor penyebab kejadian bayi kerdil atau stunting. 20 variabel tersebut diseleksi menggunakan analisis korelasi terhadap nilai prevalensi stunting",
+    "words": 52
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0064",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "5. KESIMPULAN",
+    "text": "Perbandingan Metode Supervised Machine Learning 1575",
+    "words": 6
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0065",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "5. KESIMPULAN",
+    "text": "pada tahun yang sama sehingga dapat diperoleh 12 variabel yang diduga sebagai faktor penyebab yang memengaruhi nilai prevalensi stunting pada suatu daerah. Berdasarkan nilai korelasi yang diperoleh, faktor utama yang memiliki pengaruh tertinggi adalah Indeks Pembangunan Manusia dengan nilai korelasi negatif yaitu -0,67. Faktor berikutnya yang juga i memiliki pengaruh tinggi adalah sanitasi dengan nilai korelasi negatif yaitu -0,64 dan Indeks Penduduk Miskin dengan nilai korelasi sebesar 0,54.",
+    "words": 68
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0066",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "5. KESIMPULAN",
+    "text": "Hal ini merupakan hal yang baru dikarenakan rata-rata nilai prevalensi stunting hanya diasosiasikan dengan faktor Berat Badan Lahir Rendah (BBLR) saja.",
+    "words": 21
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0067",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "5. KESIMPULAN",
+    "text": "Penelitian komparasi algoritma supervised learning untuk memprediksi stunting pada balita dapat disimpulkan bahwa algoritma Support Vector Regression (SVR) memiliki pemodelan yang terbaik dikarenakan memiliki nilai MAE dan MSE lebih kecil dari pada algoritma Random Forest Regression dan Linier Regression sebesar 0,91 untuk nilai MAE dan 1,30 untuk nilai MSE.",
+    "words": 49
+  },
+  {
+    "id": "2022-haris-perbandingan-supervised-ml-prediksi-stunting:0068",
+    "document": "2022-haris-perbandingan-supervised-ml-prediksi-stunting",
+    "page": 5,
+    "section": "5. KESIMPULAN",
+    "text": "Penelitian selanjutnya diharapkan bisa menggunakan data dari seluruh kabupaten/kota yang ada di Indonesia. Dengan banyaknya data latih diharapkan model yang dihasilkan bisa lebih akurat dan lebih aplikatif untuk diterapkan sebagai dasar pengambilan kebijakan pemerintah nasional dalam menentukan langkah-langkah preventif guna menekan nilai prevalensi stunting di Negara Indonesia.",
+    "words": 47
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0001",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 1,
+    "section": "Judul",
+    "text": "Analisis Perbandingan Algoritma Machine Learning Terhadap Sentimen Analis Pemindahan Ibu Kota Negara",
+    "words": 12
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0002",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Bangsa indonesia diramaikan dengan berita tentang pemindahan Ibu Kota Negara (IKN). Rencana pemerintah memindahkan IKN beralaskan pada visi misi Indonesia tahun 2045 yaitu Indonesia maju. Twitter menjadi salah satu alat komunikasi microblogging yang digunakan untuk menyampaikan opini. Berbagai algoritma telah digunakan untuk menganalisa sentimen terhadap suatu opini seperti Support Vector Machine, Naive Bayes dan Random Forest. Penelitian ini bertujuan untuk membandingkan kinerja tiga algoritma klasifikasi yaitu Support Vector Machine, Naïve Bayes dan Random Fores.",
+    "words": 74
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0003",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Hasil akurasi tertinggi menggunakan algoritma Support Vector Machine dan di tambah feature Synthetic Minority Oversampling Technique Method (SMOTE) sebesar 82.82%, Presisi 79.34%, Recall 88.75%, 87,78% dan ROC AUC 82.82%. Akurasi Naive bayes sebesar 81.18%, Presisi 84.89%, Recall 75.86%, 80.13% dan ROC AUC 81.18%. dan akurasi Random Forest sebebar 79.55 Presisi 84.48%, Recall 72.39%, 77.97% dan ROC AUC 77.55%.",
+    "words": 58
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0004",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "1. Latar Belakang",
+    "text": "Tahun lalu, 26 Agustus 2019 bangsa indonesia diramaikan dengan berita tentang pemindahan Ibu Kota Negara (IKN) [1]. Meski rencana pemindahan IKN bukanlah rencana baru, mengingat hal ini pernah direncanakan oleh presiden pertama republik Indonesia bapak ir. Soekarno pada tanggal 17 Juli 1957 dengan memilih palangkaraya sebagai ibu kota negara. Pada masa orde baru, yakni tahun 1990-an, presiden kedua republik Indonesia juga merencanakan pemindahan IKN ke Jonggol Jawa Barat.",
+    "words": 68
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0005",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "1. Latar Belakang",
+    "text": "Namun, pemindahan IKN baru serius digarap pada masa pemerintahan presiden Joko Widodo, hal ini terlihat dengan disahkannya RUU IKN menjadi UU IKN pada tanggal 18 Januari 2022 [3][4]. Rencana pemerintah memindahkan IKN beralaskan pada visi misi Indonesia tahun 2045 yaitu Indonesia maju, ekonomi Indonesia akan masuk 5 besar dunia 2045 (Nainggolan, 2022), pemindahan IKN akan mendorong pertumbuhan ekonomi yang merata termasuk di kawasan timur Indonesia (Aziz, 2022). Namun demikian pemindahan IKN juga akan beresiko pada tingginya pembiayaan pemindahan ibukota [1].",
+    "words": 80
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0006",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "1. Latar Belakang",
+    "text": "Sentimen adalah pandangan atau emosi seseorang yang tertulis dalam bahasa tertulis [4]. Analisis adalah suatu kegiatan penyelidikan untuk mengetahui fakta yang sebenarnya [4]. Sedangkan sentimen analisis adalah salah satu bidang penelitian yang bertujuan untuk menganalisisa pendapat, perasaan, penilaian, sikap dan perasaan individu terhadap suatu peristiwa, topik, isu, politik, produk, jasa, organisasi, individu, dan properti [5]. Twitter adalah salah satu alat komunikasi microblogging populer bagi pengguna internet [6]. Selain itu twitter juga digunakan oleh pengguna dalam menyampaikan opininya [7].",
+    "words": 78
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0007",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "1. Latar Belakang",
+    "text": "Dalam tweet tersebut terdapat cuitan yang berupa opini masyarakat baik itu opini positif maupun opini negatif mengenai wacana pemindahan IKN. Hal yang sama telah dilakukan oleh Mas’udah (2020), penelitian tersebut mengambil data dari twitter menggunakan library Twitterscrapper dengan kata kunci “ibu kota”. Data kemudian diklasifikasi dengan membandingkan 3 buah metode yaitu Gaussian Naïve Bayes (GNB), Multinomial Naïve Bayes (MNB) dan Bernoulli Naïve Bayes (BNB). Hasil akurasi tertinggi diperoleh sebanyak 68.10% menggunakan metode BNB dengan ditambah feature Synthetic Minority",
+    "words": 78
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0008",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "1. Latar Belakang",
+    "text": "Oversampling Technique (SMOTE) [8]. Pada penelitian Natasuwarna (2019), didapatkan dataset sebanyak 200 tweet dengan tagar Ibukota Palangkaraya, Indonesia Ibu Kotabaru, Yuk Usul Ibukota. Data tersebut di klasifikasi menggunakan metode Naïve Bayes dan tools Rapidminer Studio, didapatkan hasil akurasi rata rata sebanyak 89.86% [9]. Penelitian yang dilakukan Asri dkk (2021), algoritma Support Vector Machine (SVM) digunakan untuk analisis sentimen twitter dengan lima buah kata kunci yaitu ibu kota pindah, pemindahan ibu kota jakarta, pemindahan ibu kota, dan ibu kota jakarta.",
+    "words": 79
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0009",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "1. Latar Belakang",
+    "text": "Penelitian tersebut mendapatkan hasil akurasi tertinggi sebesar 96,68% [10].",
+    "words": 9
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0010",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "1. Latar Belakang",
+    "text": "Pada penelitian sebelumnya masih menggunakan satu jenis algoritma untuk malakukan sentimen analis, belum ada perbandingan nilai akurasi dengan algoritma klasifikasi yang lain, maka dari itu penelitian ini bertujuan untuk membandingkan kinerja tiga algoritma klasifikasi yaitu SVM, Naïve Bayes (NB) dan Random Forest (RF) dalam menganalisa sentimen yang dilontarkan masyarakat melalui media sosial twitter dengan topik ibu kota negara.",
+    "words": 58
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0011",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "1. Latar Belakang",
+    "text": "Ketiga algoritma tersebut dievaluasi menggunakan teknik cross validation dengan melihat lima metrik evaluasi yaitu Accuration, Pression, Recall, F1 score, dan ROC – AUC [11][12].",
+    "words": 24
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0012",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 2,
+    "section": "2. Metode Penelitian",
+    "text": "Dalam penelitian ini terdapat alur proses penelitian untuk dapat melakukan analisis sentimen menggunakan metode CRISP DM (Cross-Industry Standard Process for Data Mining ) yang terdiri 6 tahapan, yaitu Business Understanding, Data Understanding, Data Preparation, Modeling, Evaluation, dan Deployment [13].",
+    "words": 39
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0013",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 3,
+    "section": "2. Metode Penelitian",
+    "text": "Pada gambar 1 penjabaran alur CRISP DM sebagai berikut [14]: a) Business Understanding Pada tahapan business understanding dilakukan langkah pendefinisian pengetahuan yang diinginkan dan diperoleh sebagai pertanyaan umum seperti tingkat proses pengambilan data melalui sosial media. b) Data Understanding. merupakan tahapan untuk mengumpulkan data dari twitter, mengidentifikasi kalimat yang tidak diperlukan yang digunakan sebagai data tweet dan data yang diperoleh serta menentukan penggunaan Jupyter Notebook dan library Twint sebagai alat crawling c) Data Preparation.",
+    "words": 74
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0014",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 3,
+    "section": "2. Metode Penelitian",
+    "text": "Langkah ini memiliki banyak proses seperti pembersihan data yang telah didapatkan, format ulang data, mengeleminasi jumlah data, dan lain lain. d) Modeling. Langkah ini adalah representasi komputasi hasil pengamatan dan merupakan hasil identifikasi pola yang terkandung pada data. e) Evaluation. Langkah ini adalah langkah untuk memastikan nilai dari model yang telah ditentukan pada tahap modeling sebelumnya f) Deployment. Langkah ini merupakan langkah terakhir dari pendekatan CRISP DM, langkah ini merupakan hasil yang didapatkan dari seluruh tahapan sebelumnya yang kita digunakan.",
+    "words": 80
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0015",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 3,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Business Understanding Penelitian ini bertujuan untuk membandingkan kinerja algoritma SVM, NB dan RF dalam melakukan klasifikasi sentimen analisis pemindahan IKN. Data dibagi menjadi dua opini sentimen negatif dan sentimen positif menggunakan library Textbloob. Selain itu algoritma juga akan dibandingkan dengan menambahkan feature Synthetic Minority Oversampling Technique (SMOTE).",
+    "words": 47
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0016",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 3,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Data Understanding Tahapan ini adalah tahapan pemahaman data yang",
+    "words": 9
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0017",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 3,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "akan digunakan. Penelitian ini menggunakan data tweet dari sosial media twitter dengan kata kunci “IKN” menggunakan Jupyter Notebook dan library Twint. Data diambil sebanyak 1500 data dari mulai tanggal 01-09- 2021 sampai dengan tanggal 09-05-2022.",
+    "words": 35
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0018",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 3,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Data Preparation Tahap ini adalah tahap pemberian label sentimen negatif atau positif dan pembersihan data atau data preprocessing. Adapun tahapan pembersihan data pada penelitian ini adalah sebagai berikut a) Case Folding Case folding merupakan proses merubah semua huruf, kata atau kalimat menjadi huruf kecil [15]. Proses ini menghilangkan inkonsistensi penggunaan huruf kapital. b) Cleaning Cleaning merupakan proses pembersihan data dari noise [16].",
+    "words": 62
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0019",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 3,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Pada penelitian ini pembersihan noise meliputi pembersihan karakter “RT”, emoji, url, username, duplikat data, duplikat huruf, number, duplikat spasi, tanda baca, tanda hashtag, duplikat data dan data kosong, c) Tokenizing Tokenizing merupakan proses memotong kalimat atau string input berdasarkan tiap kata penyusun kalimat [17] d) Stopword Stopword adalah proses penghapusan atau penghilangan kata tidak penting seperti di, ke, dan , yang, dan lain lain [18]. e) Stemming Stemming adalah proses penghilangan kata yang mempunyai imbuhan menjadi bentuk kata dasar",
+    "words": 79
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0020",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 3,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Proses pelabelan sentimen dilakukan setelah data dilakukan proses case folding dan cleaning. Pelabelan",
+    "words": 13
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0021",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "sentimen menggunakan library Textblob. Textblob merupakan library python yang menyediakan API untuk menganalisis Natural Language Processing (NLP) salah satunya adalah analis sentimen [20].",
+    "words": 23
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0022",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Modeling Pemodelan menggunakan algoritma SVM, Hasil dari algoritma SVM akan dibandingkan dengan algoritma NB dan algoritma RF. Sebelum dilakukan perbandingan, data akan dilakukan pembobotan kata menggunakan dengan TF-IDF (Term Frequency - Inverse Document Frequency). Perbandingan kinerja juga akan dibandingkan dengan ditambahkan nya feature Synthetic Minority Oversampling Technique Method (SMOTE). Setelah dilakukan pemodelan data kemudian dipecah menjadi dua bagian yaitu untuk data latih sebanyak 80% dan data uji sebanyak 20%.",
+    "words": 69
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0023",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Dataset",
+    "words": 1
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0024",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "TF IDF",
+    "words": 2
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0025",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Performa Algoritma + Spliting (8:2) SMOTE",
+    "words": 6
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0026",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Evaluation Tahap ini merupakan tahap validasi keakuratan dari sebuah model algoritma. Validasi akan digunakan untuk mendapatkan hasil prediksi dari model yang ada, kemudian hasil validasi ini dibandingkan dengan model yang lain, ini adalah langkah terpenting dalam proses membangun model (Saputra, 2020). Pengujian dilakuan dengan menggunakan environment Jupyter Notebook, Pada model pertama menggunakan cross validation dengan nilai k = 10. Algoritma SVM mendapatkan skor accuration 74.80%, precision 69.11%, recall 60.20%, F1 score 64.38%, ROC-AUC 71.95%.",
+    "words": 74
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0027",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Perbandingan kinerja algoritma dapat dilihat pada tabel berikut.",
+    "words": 8
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0028",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Algoritma Accuration Precision Recall F1 ROC Score AUC Support 74.80 69.11 60.20 64.38 71.95 Vector Machine Naibe 58.52 46.57 66.33 54.72 60.05 Bayes Random 71.37 79.50 32.66 46.30 63.77 Forest",
+    "words": 30
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0029",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Support Vector Naibe Bayes Random Forest Machine",
+    "words": 7
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0030",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 4,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Accuration Precission Recall F1 Score ROC AUC",
+    "words": 7
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0031",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 5,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Pengujian selanjutnya masih dengan menggunakan environment Jupyter Notebook namun dengan menambahkan teknik SMOTE pada data label target agar data target menjadi seimbang. Dengan menambahkan SMOTE didapatkan hasil accuration 82.82%, precision 79.34%, recall 88.75%, F1 Score 83.78%, ROC AUC 82.82%. Perbandingan dengan algoritma lain dapat dilihat pada tabel berikut.",
+    "words": 48
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0032",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 5,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "SMOTE Algoritma Accuration Precision Recall F1 ROC Score AUC Support 82.82 79.34 88.75 83.78 82.82 Vector Machine + SMOTE Naibe 81.18 84.89 75.86 80.13 81.18 Bayes + SMOTE Random 79.55 84.48 72.39 77.97 79.55 Forest + SMOTE",
+    "words": 37
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0033",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 5,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Support Vector Naibe Bayes + Random Forest + Machine + SMOTE SMOTE SMOTE",
+    "words": 13
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0034",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 5,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Accuration Precission Recall F1 Score ROC AUC",
+    "words": 7
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0035",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 5,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "SMOTE",
+    "words": 1
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0036",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 5,
+    "section": "3. Hasil dan Pembahasan",
+    "text": "Deployment Hasil dari evaluasi pengujian model antara algoritma SVM dengan model algoritma NB, dan algoritma RF dan perbandingan algoritma yang ditambahkan dengan feature Synthetic Minority Over-sampling Technique Methode (SMOTE), didapati hasil pengujian model tertinggi dari seluruh hasil pengujian algoritma adalah model algoritma SVM yang ditambahkan feature SMOTE. Proses Deployment menggunakan environment jupiter Notebook.",
+    "words": 53
+  },
+  {
+    "id": "2023-hakim-perbandingan-ml-sentimen-ikn:0037",
+    "document": "2023-hakim-perbandingan-ml-sentimen-ikn",
+    "page": 5,
+    "section": "4. Kesimpulan",
+    "text": "Dari hasil pengujian yang sudah dilakukan dapat disimpulkan dari total 1506 data tweet setelah dilakukan proses preparation, data berkurang menjadi 786 data yang terdiri dari 489 sentimen negatif dan 297 sentimen positif. Algoritma SVM memiliki nilai akurasi paling tinggi sebesar 74.80% untuk data tanpa SMOTE dan 82.82% untuk data yang telah ditambahkan SMOTE. Terdapat peningkatan nilai akurasi setelah ditambahkan teknik SMOTE pada algoritma SVM maupun RF.",
+    "words": 66
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0001",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 1,
+    "section": "Judul",
+    "text": "PENGARUH INFORMATION GAIN DAN NORMALISASI KATA PADA ANALISIS SENTIMEN BERBASIS ASPEK",
+    "words": 11
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0002",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Informasi di internet sangat beragam, namun begitu banyak pendapat yang mempersulit pengguna lain untuk mendapatkan informasi. Analisis sentimen adalah proses menganalisis atau mengidentifikasi pendapat seseorang terhadap subjek atau produk tertentu yang termasuk dalam kategori positif, negatif, atau netral. Analisis sentimen tingkat aspek menunjukkan kinerja yang lebih baik dibandingkan level dokumen dan level kalimat. Tujuan dari penelitian ini yaitu untuk mengetahui performansi akurasi dari optimalisasi fitur menggunakan Information Gain dengan normalisasi kata pada analisis sentimen berbasis aspek.",
+    "words": 76
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0003",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Hasilnya, Support Vector Machine dan perbaikan kata non-standar dengan kamus digunakan dalam penelitian ini sebagai algoritme klasifikasi dengan kernel polinomial juga perbaikan kata tidak baku menggunakan kamus Slang Word dan Singkatan (SS) dilanjutkan Spelling Corrector menggunakan algoritma Peter Norvig dengan tambahan seleksi fitur Information Gain untuk mengoptimalkan jumlah fitur. Data yang digunakan adalah sebanyak 1020 data dengan K-fold sebesar 10.",
+    "words": 60
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0004",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Berdasarkan hasil pengujian yang telah dilakukan dengan menggunakan K-fold Cross Validation dan Confusion Matrix terhadap data uji mendapatkan hasil akurasi yang berbeda-beda sesuai dengan alur proses pengujian. Akurasi terbaik didapatkan dari penggunaan Information Gain tanpa normaliasasi kata Peter Norvig menghasilkan rata-rata akurasi sebesar 83%. Kesalahan yang sering ditemukan ialah pada saat pengubahan kata. Terjadinya kesalahan ini yaitu dikarenakan kata yang dapat diubah hanya dapat mengoreksi satu huruf yang salah. Sehingga perlu dicari lagi metode untuk mengkoreksi kata yang lebih baik.",
+    "words": 80
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0005",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 1,
+    "section": "1. PENDAHULUAN",
+    "text": "Informasi di internet sangat beragam, salah satunya adalah informasi tentang perspektif pelanggan dari sudut pandang wisata pantai Malang Selatan. Pendapat pelanggan dapat diperoleh dalam bentuk ulasan di platform online. Namun, banyak pendapat yang mempersulit pengguna lain untuk mendapatkan informasi",
+    "words": 39
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0006",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "ini. Analisis sentimen adalah proses menganalisis atau mengidentifikasi pendapat seseorang yang menunjukkan sikap terhadap subjek atau produk tertentu yang termasuk dalam kategori positif, negatif, atau netral [1]. Secara umum, analisis opini dibagi menjadi tiga level, yaitu level dokumen, level kalimat, dan level aspek. Penelitian ini menggunakan analisis sentimen pada tingkat aspek, analisis sentimen level aspek menunjukkan kinerja yang lebih baik dibandingkan pada level dokumen dan kalimat.",
+    "words": 66
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0007",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Ini karena ketika Anda mengungkapkan pendapat Anda cenderung membahas setiap aspek suatu entitas, bukan keseluruhan [2]. Dalam analisis sentimen berbasis aspek, aspek adalah komponen atau atribut dari suatu entitas. Produk, layanan, topik, pertanyaan, orang, organisasi, atau peristiwa dapat dianggap sebagai entitas",
+    "words": 41
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0008",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Analisis sentimen membutuhkan beberapa hal yang harus dipersiapkan sebelumnya, salah satunya adalah memilih classifier mana yang akan digunakan. Metode klasifikasi yang memungkinkan data dibagi menjadi beberapa kategori [4]. Support Vector Machine (SVM) dipilih sebagai classifier dalam penelitian ini, yang merupakan salah satu metode klasifikasi dan regresi yang paling populer, efisien dan akurat [5]. Namun proses klasifikasi Machine Learning seringkali menemukan kelemahan dalam pemilihan fitur atau parameter yang dapat mempengaruhi akurasi.",
+    "words": 70
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0009",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Pemilihan fitur adalah cara alternatif untuk mengurangi fitur yang tidak relevan, sehingga dimensi data berkurang dan kinerja klasifikasi menjadi tinggi. Fitur individual terbaik dapat dihasilkan dengan menggunakan beberapa metode, salah satunya adalah Information Gain (IG) [6]. Dalam penulisan jawaban dan umpan balik, Proses penilaian dapat dipersulit oleh kesalahan-kesalahan yang sering ditemukan. Kesalahan ini dapat mencakup kesalahan ejaan, aksen, dan tata bahasa dalam bahasa tertulis, yang membuat pemrosesan bahasa alami menjadi sulit [7]. Koreksi kata atipikal memiliki banyak algoritma dalam penerapannya.",
+    "words": 80
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0010",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Peter Norvig adalah algoritma yang menggabungkan operasi penghapusan, penyisipan, substitusi, dan transposisi untuk kata-kata yang dikenali oleh kesalahan ketik dan mencarinya di kamus [8]. Sebelum klasifikasi, pembobotan fitur diperlukan untuk meningkatkan akurasi klasifikasi. Pembobotan yang umum digunakan adalah istilah Term Frequency-Inverse Document Frequency (TF-IDF) [9].",
+    "words": 45
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0011",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Berdasarkan penelitian sebelumnya tentang analisis sentimen berbasis perspektif pada wisata pantai di Malang Selatan, ditemukan bahwa metode untuk meningkatkan penggunaan kata-kata yang tidak biasa dengan tujuan mengoptimalkan jumlah fitur harus digunakan dalam langkah klasifikasi [10]. Selain itu, kajian tentang fungsi seleksi fitur dalam proses klasifikasi menunjukkan bahwa seleksi fitur berguna untuk mereduksi fitur agar proses klasifikasi dapat lebih efisien dan efektif [11].",
+    "words": 62
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0012",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Kemudian, penelitian yang berkaitan dengan normalisasi kata dalam pre-processing dan penggunaan seleksi fitur Information Gain menemukan bahwa dengan normalisasi meningkatkan hasil akurasi sebelumnya 94% pada pra-pemrosesan tanpa normalisasi kata dan sebesar 98% untuk pre-processing dengan kata-kata normalisasi dikombinasikan dengan Information Gain sebagai pemilihan fitur [12].",
+    "words": 45
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0013",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Selanjutnya, penelitian terkait Naive Bayes yang dikombinasikan dengan metode pemilihan fitur, yaitu Information Gain sebagai metode seleksi untuk memilih fitur yang efektif untuk setiap pengenal kelas, menunjukkan bahwa akurasi dan f-measure diperoleh dengan memilih fitur Information Gain pada klasifikasi yaitu 91,33% dan 89,18% [13]. Kemudian studi tentang penggunaan koreksi ejaan dengan metode Peter Norvig dan N-Gram.",
+    "words": 56
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0014",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Hasil pengujian menunjukkan bahwa kombinasi kedua metode tersebut memberikan akurasi sebesar 73,684% dan tingkat kelulusan sebesar 37,037% untuk akurasi keseluruhan dari aplikasi ini adalah 69,09% [8]. Lalu kajian normalisasi kata oleh Peter Norvig, hasil penelitian ini menunjukkan normalisasi kata Peter Norvig menghasilkan precision 0,903, recall 0,944, f-measure 0,922 dan accuracy 0,903 [14].",
+    "words": 52
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0015",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "1. PENDAHULUAN",
+    "text": "Penelitian ini berfokus pada latar belakang yang dijelaskan pada beberapa penelitian sebelumnya berdasarkan analisis sentimen yang dilakukan pada tingkat aspek dengan metode Support Vector Machine (SVM) dilanjutkan perbaikan pada kata yang tidak baku menggunakan algoritma Peter Norvig dengan Seleksi Fitur Information Gain untuk mengoptimalkan jumlah feature, kemudian dilakukan pembobotan data menggunakan Term Frequency-Inverse Document Frequency (TF-IDF) yang akan digunakan pada analisis sentimen berbasis aspek terhadap review pariwisata pantai Malang Selatan.",
+    "words": 70
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0016",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 2,
+    "section": "2. METODOLOGI",
+    "text": "Metodologi menjelaskan mengenai metode penelitian, dataset, analisis sentimen berbasis aspek, kata baku, arsitektur sistem, case Folding, cleaning, tokenizing, normalization, stemming, convert negation, stopword removal, korpus, n-gram, pembobotan tf-idf, information gain, algoritma svm, kernel trick, k-fold cross validation, confusion matrix, dan hasil pengujian.",
+    "words": 42
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0017",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 3,
+    "section": "2.1 Metode Penelitian",
+    "text": "Pada penelitian ini terdapat lima tahapan alur penelitian, yaitu pengumpulan data, tahapan analisis, implementasi, pengujian akurasi, serta penarikan kesimpulan. Pada tahapan pengumpulan data, dilakukan pengumpulan data dari studi literatur yang berkaitan dengan penelitian dan pengumpulan dataset dari situs TripAdvisor dalam bentuk opini yang diberikan oleh pengunjung terhadap objek wisata pantai Malang Selatan menggunakan metode Web Scraping. Tahap berikutnya adalah tahapan analisis dilakukan analisis data, analisis preprocessing, dan analisis metode. Tahapan implementasi yaitu penerapan dari hasil analisis.",
+    "words": 76
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0018",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 3,
+    "section": "2.1 Metode Penelitian",
+    "text": "Tahapan pengujian akurasi dilakukan pengukuran performansi akurasi dari SVM-IG dengan normalisasi kata Peter Norvig. Tahapan terakhir adalah penarikan kesimpulan yaitu berdasarkan hasil dari pengujian akurasi. Berikut merupakan blok diagram alur penelitian, dapat dilihat pada Gambar 1.",
+    "words": 36
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0019",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 3,
+    "section": "2.2 Dataset",
+    "text": "Data yang digunakan bersumber dari situs TripAdvisor menggunakan teknik Web Scraping untuk mendapatkan teks opini dengan menggunakan kata kunci pantai Malang Selatan pada tanggal 1 Januari 2013 sampai 1 Juni 2022 dengan jumlah total sebanyak 1020 ulasan. Terdapat lima aspek yang telah ditentukan yaitu umum, kebersihan, keramaian, akses jalan, kondisi ombak. Masing-masing aspek pada ulasan dinotasikan polaritas sentimennya, yaitu ”0” untuk polaritas netral, ”1” untuk polaritas yang memiliki sentimen positif, dan ”-1” untuk polaritas yang memiliki sentimen negatif.",
+    "words": 78
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0020",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 3,
+    "section": "2.3 Analisis Sentimen Berbasis Aspek",
+    "text": "Analisis sentimen pada tingkat aspek juga dikenal sebagai opinion mining berbasis fitur, melakukan analisis sentimen secara lebih tepat dibandingkan dengan opini target. Mengidentifikasi polaritas sentimen (positif, negatif, atau netral) dari sebuah kalimat atau teks untuk sebuah objek yang merupakan bagian dari entitas tertentu adalah tujuan dari analisis sentimen berbasis aspek.",
+    "words": 50
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0021",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 3,
+    "section": "2.3 Analisis Sentimen Berbasis Aspek",
+    "text": "Sistem sentimen berbasis aspek mengambil kumpulan teks tentang entitas tertentu sebagai masukan, mencoba memahami aspek atau karakteristik utama dari entitas tersebut, dan kemudian mengevaluasi sentimen rata-rata teks untuk setiap aspek [3]. Produk, layanan, topik, isu, orang, organisasi, dan peristiwa adalah ilustrasi dari sebuah entitas dalam analisis sentimen berbasis aspek, sedangkan aspek adalah elemen atau karakteristik dari entitas tersebut.",
+    "words": 58
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0022",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 3,
+    "section": "2.4 Kata Baku",
+    "text": "Menurut kaidah penulisan kata bahasa Indonesia, penggunaan kata baku sangat penting dalam penulisan karya tulis ilmiah. Kata baku biasanya digunakan dalam kalimat formal atau dalam beberapa bahasa baku, termasuk bahasa lisan dan tulisan [15]. Suatu kata dapat disebut kata tidak baku apabila kata yang",
+    "words": 44
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0023",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 4,
+    "section": "2.4 Kata Baku",
+    "text": "digunakan tidak mengikuti kaidah bahasa Indonesia. Kata atipikal ini sering muncul dalam kehidupan kita sehari-hari. Beberapa contoh kesalahan ejaan bahasa Indonesia saat menulis kata tidak baku adalah: “tehknik” seharusnya “teknik”, “sepak bola” seharusnya “sepakbola”, “apotik” seharusnya “apotek”.",
+    "words": 37
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0024",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 4,
+    "section": "2.5 Arsitektur Sistem",
+    "text": "Sistem yang akan dibangun melewati beberapa tahapan yaitu memasukkan dataset, pre-processing, pembobotan dengan menggunakan TF-IDF, lalu seleksi fitur dengan Information Gain, proses klasifikasi menggunakan Support Vector Machine, proses keluaran hasil analisis sentimen berdasarkan aspek, dan pengujian akurasi.",
+    "words": 37
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0025",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 4,
+    "section": "2.6 Pre-Processing data",
+    "text": "Pre-processing data merupakan tahapan dimana data disiapkan dalam bentuk teks sebelum diproses untuk tahapan selanjutnya [10]. Tujuan dari proses ini adalah agar data lebih terstruktur dan siap untuk diolah. Proses pra-pemrosesan itu sendiri terdiri dari beberapa tahapan. Langkah-langkah persiapan yang harus dilakukan adalah sebagai berikut: 1. Case Folding, yaitu membuat semua huruf memiliki bentuk yang sama (lowercase). 2. Cleaning, yaitu pembersihan kata, tanda baca atau simbol yang tidak diperlukan pada proses hasil klasifikasi. 3. Tokenizing, yaitu pemotongan kata berdasarkan spasi.",
+    "words": 80
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0026",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 4,
+    "section": "2.6 Pre-Processing data",
+    "text": "4. Normalization, yaitu memperbaiki kesalahan kata atau singkatan ke dalam bentuk tertentu berdasarkan kamus. Pada tahapan ini menggunakan normalisasi kata dengan kamus Slang Words dan singkatan (SS) dilanjutkan normalisasi kata menggunakan Peter Norvig dengan korpus. 5. Stemming, yaitu Pengubahan kata imbuhan menjadi kata dasar. 6. Convert Negation, yaitu jika kata negasi ditemukan maka gabungkan dengan kata berikutnya. 7. Stopword Removal, yaitu menghilangkan kata yang terdapat di dalam daftar stopword.",
+    "words": 69
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0027",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.7 Kamus Slang Words dan Singkatan (SS)",
+    "text": "Setiap kata dalam kamus diperiksa untuk tahap normalisasi [14]. Kata yang benar akan digunakan sebagai gantinya jika kata yang sama ada dalam kamus. Kata yang telah melewati proses normalisasi kata dan dikenali di kamus SS menjadi kata baku.",
+    "words": 38
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0028",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.8 Peter Norvig",
+    "text": "Peter Norvig adalah sebuah algoritma yang dapat mengubah jarak kata atau kata-kata yang salah eja menjadi dua kata. Dibutuhkan beberapa pengeditan untuk mengubah satu kata menjadi kata lainnya. Peter Norvig dapat menggunakan semua operasi edit jarak jauh, termasuk menyisipkan, mengganti, mengubah urutan, dan menghapus, untuk membuat kata apa pun yang mungkin terdapat kesalahan ketik [8]. Setelah semua fitur mendapatkan kata kandidat, selanjutnya menghitung probabilitas setiap kata kandidat yang cocok dengan korpus.",
+    "words": 71
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0029",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.8 Peter Norvig",
+    "text": "Rumus untuk perhitungan Peter Norvig dapat dilakukan pada persamaan (1) berikut: 𝑐𝑜𝑟𝑟𝑒𝑐𝑡𝑖𝑜𝑛(𝑤)=argma𝑥 𝑃(𝑐|𝑤) (1) 𝑐∈𝑐𝑎𝑛𝑑𝑖𝑑𝑎𝑡𝑒𝑠 Dimana: argmax : pemilihan kandidat yang memiliki probabilitas tertinggi. c∈candidates : kandidat kata c dari kumpulan kandidat. P(c) : probabilitas kandidat c muncul pada sebuah corpus dokumen. P(w|c) : menunjukkan probabilitas bahwa kata w adalah teks yang dimaksud pada kandidat c. Dengan Teorema Bayes, setara dengan persamaan (2) berikut: 𝑃(𝑐)𝑃(𝑐|𝑤) 𝑐𝑜𝑟𝑟𝑒𝑐𝑡𝑖𝑜𝑛(𝑤)=argma𝑥 (2) 𝑐∈𝑐𝑎𝑛𝑑𝑖𝑑𝑎𝑡𝑒𝑠 𝑃(𝑤)",
+    "words": 69
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0030",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.8 Peter Norvig",
+    "text": "Setelah menghitung probabilitas kata kandidat dalam korpus, kesalahan ejaan \"Sya\" paling mendekati kata \"Saya\" pada korpus. Proses perhitungan metode ini berlanjut hingga ditemukan kata yang paling mendekati.",
+    "words": 27
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0031",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.9 Korpus",
+    "text": "Korpus adalah kumpulan teks otentik, baik tertulis maupun transkrip, yang disimpan di komputer dan dianalisis menggunakan perangkat lunak yang dirancang untuk analisis korpus [16]. Korpus tersebut dapat digunakan untuk mengumpulkan informasi bahasa di Internet, khususnya media online, setelah itu datanya dapat dianalisis. Contoh kumpulan teks yang akan ditangani dalam korpus adalah buku, majalah internasional, majalah, surat kabar, artikel, dll.",
+    "words": 59
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0032",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.10 N-gram",
+    "text": "N-gram sering digunakan untuk berbagai masalah, seperti dalam pengenalan suara, koreksi kata terjemahan, pencarian string, prediksi kata, dan koreksi ejaan [8]. Token n kata dari sebuah kalimat digunakan untuk metode N-gram. N-gram sendiri dibedakan berdasarkan jumlah n, unigrams diwakili oleh n = 1, sedangkan bigrams diwakili oleh n = 2. Berikut ini adalah ilustrasi pemenggalan kalimat dengan metode N-gram dengan frasa \"harus tetap waspada.\": 1. Unigrams : harus, tetap, waspada 2.",
+    "words": 71
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0033",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.10 N-gram",
+    "text": "Bigrams : harus tetap, tetap waspada Probabilitas sebuah N-gram dengan menggunakan Maximum Likehood Estimation (MLE) [17] adalah asumsi bahwa kemunculan suatu kata bergantung pada kemunculan kata sebelum dan sesudah kemunculannya dalam kalimat dengan menghitung jumlah kemunculan N-gram ke dalam korpus dan kemudian membaginya dengan nilai total sehingga nilainya antara 0 dan 1.",
+    "words": 52
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0034",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.10 N-gram",
+    "text": "Dapat dilihat pada persamaan (3) berikut: 𝑐𝑜𝑢𝑛𝑡(𝑊𝑖−1𝑊𝑖) 𝑃 (𝑊𝑖|𝑊𝑖−1)= (3) 1 ∑𝑚𝑐𝑜𝑢𝑛𝑡(𝑊𝑖−1𝑊) Dengan menggunakan Maximum Likehood Estimation (MLE), maka dihasilkan rumus-rumus yang dapat dilihat pada persamaan (4), dan (5) berikut: 𝑐𝑜𝑢𝑛𝑡(𝑐𝑖) 𝑃 (𝑐𝑖)= 𝑗 (4)",
+    "words": 35
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0035",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.10 N-gram",
+    "text": "𝑖𝑐𝑜𝑢𝑛𝑡(𝑐𝑟 𝑖) 𝑐𝑜𝑢𝑛𝑡(𝑊𝑖−1𝑐𝑖) 𝑃 (𝑐𝑖|𝑊𝑖−1)= 𝑗 (5)",
+    "words": 7
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0036",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 5,
+    "section": "2.10 N-gram",
+    "text": "𝑖𝑐𝑜𝑢𝑛𝑡(𝑊𝑖−1𝑐𝑟 𝑖) Dimana: 𝑃 : Probabilitas untuk unigram",
+    "words": 8
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0037",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.10 N-gram",
+    "text": "𝑃 : Probabilitas untuk bigram",
+    "words": 5
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0038",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.11 Pembobotan TF-IDF",
+    "text": "Data yang telah diproses sebelumnya harus diubah menjadi bentuk numerik, oleh karena itu diperlukan pembobotan kata [9]. Sebuah prosedur yang dikenal sebagai TF-IDF (Term Frequency - Inverse Document Frequency) melibatkan pengubahan data tekstual menjadi data numerik untuk memberikan bobot pada setiap kata. Metode ini melibatkan pengulangan kejadian kata-kata dalam dokumen. Metode yang digunakan untuk pembobotan kata TF-IDF dapat dilihat pada rumus persamaan (6) berikut:",
+    "words": 64
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0039",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.11 Pembobotan TF-IDF",
+    "text": "𝑇𝐹∗𝐼𝐷𝐹(𝑑,𝑡) =𝑇𝐹(𝑑,𝑡)∗ 𝑙𝑜𝑔( ) (6) 𝑑𝑓𝑡 Keterangan : 𝑇𝐹∗𝐼𝐷𝐹(𝑑,𝑡) : Pembobotan TF-IDF 𝑇𝐹(𝑑,𝑡) : Frekuensi munculnya term t pada dokumen d 𝑁 : Jumlah dari semua kumpulan dokumen 𝑑𝑓 : Jumlah dari dokumen yang mengandung term t",
+    "words": 37
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0040",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.12 Information Gain",
+    "text": "Information Gain adalah salah satu metode seleksi fitur yang sering digunakan oleh para peneliti untuk mengidentifikasi batas kepentingan atribut. Perbedaan antara nilai entropi sebelum dan sesudah pemisahan adalah nilai IG [18]. Nilai ini digunakan untuk menentukan atribut mana yang akan dibuang atau digunakan. Atribut yang memenuhi kriteria bobot digunakan kemudian dalam proses klasifikasi. Rumus untuk mendapatkan perhitungan dari entropi dapat dilihat pada persamaan (7) berikut: 𝐸𝑛𝑡𝑟𝑜𝑝𝑦(𝑆)= ∑𝑚 𝑝𝑙𝑜𝑔 (𝑝𝑖) (7)",
+    "words": 70
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0041",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.12 Information Gain",
+    "text": "dimana: 𝑚 : Jumlah kelas klasifikasi 𝑝 : Jumlah proporsi sampel (peluang) untuk kelas i",
+    "words": 15
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0042",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.12 Information Gain",
+    "text": "Sedangkan rumus untuk Information Gain dari suatu atribut A, ditunjukkan pada persamaan (8) berikut: 𝐺𝑎𝑖𝑛(𝑆,𝐴)=𝐸𝑛𝑡𝑟𝑜𝑝𝑦(𝑆)−∑",
+    "words": 15
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0043",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.12 Information Gain",
+    "text": "𝐸𝑛𝑡𝑟𝑜𝑝𝑦(𝑆 ) (8) 𝑣 |𝑆| 𝑣 dimana: 𝐴 : Variabel 𝑣 : Nilai yang mungkin untuk variabel A |𝑆 | : Jumlah sampel untuk nilai v",
+    "words": 26
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0044",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.12 Information Gain",
+    "text": "|𝑆| : Jumlah sampel untuk nilai v",
+    "words": 7
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0045",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.13 Support Vector Machine",
+    "text": "Support Vector Machine adalah teknik klasifikasi untuk menentukan Maximum Marginal Hyperplane (MMH) atau pembeda yang paling efektif untuk mencapai tingkat pemisahan kelas yang paling tinggi [19]. Suatu edge dapat didefinisikan sebagai jarak terpendek dari hyperplane ke salah satu sisi edge yang sama dengan jarak dari hyperplane ke sisi edge yang lain, asalkan kedua edge sejajar dengan hyperplane.",
+    "words": 57
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0046",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.13 Support Vector Machine",
+    "text": "Dapat dilihat pada persamaan (9) berikut: 𝑦 =𝑎𝑥+𝑏 (9) Persamaan garis lurus tersebut dituliskan pada persamaan (10) berikut: 𝑦−𝑎𝑥−𝑏=0 (10) Dimana: a : Kemiringan atau gradien (m) b : Bilangan konstanta, a dan b merupakan bilangan real dan a tidak nol.",
+    "words": 41
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0047",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.13 Support Vector Machine",
+    "text": "Dalam SVM, secara general sebuah hyperplane dinyatakan pada persamaan (11) berikut: 𝑤∙𝑥+𝑏=0 (11) Keterangan: w : Nilai dari bidang normal x : Data input b : posisi bidang relatif terhadap pusat koordinat, dimana skalar b bisa bernilai negatif, nol, maupun positif. Kemudian untuk memaksimalkan L terhadap 𝛼 dijelaskan pada persamaan (12) dengan memperhatikan",
+    "words": 53
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0048",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 6,
+    "section": "2.13 Support Vector Machine",
+    "text": "batasan pada persamaan (13) berikut:",
+    "words": 5
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0049",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.13 Support Vector Machine",
+    "text": "𝑚𝑎𝑥𝐿(𝛼) =∑𝑛 𝛼 − 1∑𝑛 ∑𝑛 𝛼 𝛼 𝑦𝑦𝑥𝑇𝑥 (12) 𝛼 𝑖=1 𝑖 2 𝑖=1 𝑗=1 𝑖 𝑗 𝑖 𝑗 𝑖 𝑗 𝛼 ≥0(𝑖 =1,2,…,𝑙)∑𝑙 𝛼 𝑦 =0 (13) 𝑖 𝑖,𝑖=1 𝑖 𝑖 Setelah mendapatkan Support Vector dengan 𝛼 bernilai positif, maka selanjutnya menghitung w yang",
+    "words": 46
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0050",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.13 Support Vector Machine",
+    "text": "dapat dilihat pada persamaan (14) dan menghitung b yang dapat dilihat pada persamaan (15) berikut: 𝑤 =∑𝑛 𝛼 𝑦𝑥 =0 (14) 𝑖=1 𝑖 𝑖 𝑖 𝑏=𝑦 −𝑤𝑇𝑥 (15)",
+    "words": 28
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0051",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.13 Support Vector Machine",
+    "text": "Berikutnya untuk menghitung kelas 𝑥, dapat dilihat pada persamaan (16) berikut: 𝐹( 𝑥 )=𝑊𝑇𝑥+𝑏 (16)",
+    "words": 15
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0052",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.14 Kernel Trick",
+    "text": "Pada trik kernel, hanya perlu mengetahui fungsi kernel yang digunakan untuk mendefinisikan support vector. Jadi tidak perlu diketahui bentuk fungsi nonlinier ϕ. Secara garis besar, ada empat jenis fungsi inti yang dapat digunakan, yaitu: 1. Kernel Linier, dapat dilihat pada persamaan (17) berikut: 𝐾(𝑥,𝑥 )=𝑋𝑇𝑥 (17)",
+    "words": 46
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0053",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.14 Kernel Trick",
+    "text": "2. Kernel Polynomial, dapat dilihat pada persamaan (18) berikut: 𝐾(𝑥,𝑥 )=𝑋𝑇𝑥+1)𝑑 (18)",
+    "words": 12
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0054",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.14 Kernel Trick",
+    "text": "3. Kernel Gaussian, dapat dilihat pada persamaan (19) berikut: 𝐾(𝑥,𝑥 )=𝑒𝑥𝑝 {−||𝑥−𝑥 ||2/𝜎2} (19)",
+    "words": 14
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0055",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.14 Kernel Trick",
+    "text": "4. Kernel Sigmoid, dapat dilihat pada persamaan (20) berikut: 𝐾(𝑥,𝑥 )=tanh [𝑘𝑥𝑇𝑥+𝜃] (20)",
+    "words": 13
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0056",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.15 K-fold Cross Validation",
+    "text": "K-fold Cross Validation adalah metode proses validasi untuk mengevaluasi kinerja pembelajaran mesin atau model pembelajaran mesin. Secara umum, validasi silang K-fold digunakan untuk memperkirakan akurasi karena biasnya yang relatif rendah [20].",
+    "words": 31
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0057",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.16 Confusion Matrix",
+    "text": "Confusion matrix adalah tabel yang berisi informasi tentang jumlah data uji yang benar atau jumlah data tes yang salah [21]. Dapat dilihat pada Tabel 1 berikut:",
+    "words": 26
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0058",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.16 Confusion Matrix",
+    "text": "Tingkat akurasi menjelaskan perbandingan jumlah dari prediksi benar. Dapat dilihat pada persamaan (21) berikut: TPP + TNegNeg + TNetNet 𝐴𝑐𝑐𝑢𝑟𝑎𝑐𝑦= (21) TPP+PFNeg+PFNet+NegFP+TNegNeg+NegFNet+NetFP+NetFNeg+TNetNet",
+    "words": 22
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0059",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.16 Confusion Matrix",
+    "text": "Keterangan: 1. TPP (True Possitive Positive), merupakan jumlah dokumen yang dikategorikan dengan benar sebagai bagian dari kelas positif 2. TNegNeg (True Negative Negative), merupakan jumlah dokumen yang dikategorikan dengan benar sebagai bagian dari kelas negatif. 3. TNetNet (True Netral Netral), merupakan jumlah kelas yang dikategorikan dengan benar sebagai bagian dari kelas netral. 4. PFNeg (Positive False Negatif), merupakan jumlah dokumen kelas positif yang salah diklasifikasikan sebagai dokumen kelas negatif. 5.",
+    "words": 70
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0060",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 7,
+    "section": "2.16 Confusion Matrix",
+    "text": "NegFP (Negatif False Positive), merupakan jumlah dokumen negatif yang salah diklasifikasikan sebagai dokumen kelas positif. 6. PFNet (Positive False Netral), merupakan jumlah dokumen positif yang salah diklasifiasikan sebagai dokumen kelas netral. 7. NetFP (Netral False Positive), merupakan jumlah dokumen netral yang salah diklasifikasikan sebagai dokumen kelas positif..",
+    "words": 47
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0061",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 8,
+    "section": "2.16 Confusion Matrix",
+    "text": "8. NetFNeg (Netral False Negatif), merupakan jumlah dokumen kelas netral yang salah diklasifikasikan sebagai dokumen kelas negatif. 9. NegFNet (Negatif False Netral), merupakan jumlah dokumen kelas negatif yang salah diklasifikasikan sebagai dokumen kelas netral.",
+    "words": 34
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0062",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 8,
+    "section": "3. HASIL DAN PEMBAHASAN",
+    "text": "Dataset yang digunakan untuk ulasan pariwisata pantai Malang Selatan pada pengujian ini yaitu sebanyak 1020 ulasan. Kemudian untuk polaritas dari tiap aspek dapat dilihat pada Tabel 2 berikut:",
+    "words": 28
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0063",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 8,
+    "section": "3. HASIL DAN PEMBAHASAN",
+    "text": "Dataset akan dibagi menjadi data latih dan data uji dengan menggunakan representasi k-fold cross validation sebesar 10 fold, data yang digunakan sebagai data masukan pada proses SVM training sebanyak 816 data, kemudian data yang digunakan sebagai testing sebanyak 204 data.",
+    "words": 40
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0064",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 8,
+    "section": "3.1. Hasil Pengujian Support Vector Machine Tanpa Information Gain dan Peter Norvig",
+    "text": "Klasifikasi Support Vector Machine tanpa information gain dan Peter Norvig hasil rata-rata akurasinya dapat dilihat pada Tabel 3 berikut:",
+    "words": 19
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0065",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 8,
+    "section": "3.1. Hasil Pengujian Support Vector Machine Tanpa Information Gain dan Peter Norvig",
+    "text": "Tanpa Information Gain dan Peter Norvig",
+    "words": 6
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0066",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 8,
+    "section": "3.1. Hasil Pengujian Support Vector Machine Tanpa Information Gain dan Peter Norvig",
+    "text": "Klasifikasi Support Vector Machine tanpa Information Gain dan Peter Norvig memperoleh rata-rata akurasi sebesar 0,82. Dengan akurasi terbesar yaitu 0,90 yang didapat dari aspek umum dan aspek keramaian.",
+    "words": 28
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0067",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 8,
+    "section": "3.2. Hasil Pengujian Support Vector Machine Tanpa Information Gain",
+    "text": "Klasifikasi Support Vector Machine tanpa information gain hasil rata-rata akurasinya dapat dilihat pada",
+    "words": 13
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0068",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 8,
+    "section": "3.2. Hasil Pengujian Support Vector Machine Tanpa Information Gain",
+    "text": "Tanpa Information Gain",
+    "words": 3
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0069",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 9,
+    "section": "3.2. Hasil Pengujian Support Vector Machine Tanpa Information Gain",
+    "text": "Klasifikasi Support Vector Machine tanpa Information Gain memperoleh rata-rata akurasi 0,82. Dengan akurasi terbesar yaitu 0,89 yang didapat dari aspek umum dan aspek keramaian.",
+    "words": 24
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0070",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 9,
+    "section": "3.3. Hasil Pengujian Support Vector Machine Tanpa Peter Norvig",
+    "text": "Klasifikasi Support Vector Machine tanpa peter norvig hasil rata-rata akurasinya dapat dilihat pada",
+    "words": 13
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0071",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 9,
+    "section": "3.3. Hasil Pengujian Support Vector Machine Tanpa Peter Norvig",
+    "text": "Tanpa Peter Norvig",
+    "words": 3
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0072",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 9,
+    "section": "3.3. Hasil Pengujian Support Vector Machine Tanpa Peter Norvig",
+    "text": "Klasifikasi Support Vector Machine tanpa Peter Norvig memperoleh rata-rata akurasi 0,83. Dengan akurasi terbesar yaitu 0,91 yang didapat dari aspek umum.",
+    "words": 21
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0073",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 9,
+    "section": "3.4. Hasil Pengujian Support Vector Machine Dengan Information Gain dan Peter Norvig",
+    "text": "Klasifikasi Support Vector Machine Dengan Information Gain dan Peter Norvig rata-rata akurasinya dapat dilihat pada Tabel 6 berikut:",
+    "words": 18
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0074",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 9,
+    "section": "3.4. Hasil Pengujian Support Vector Machine Dengan Information Gain dan Peter Norvig",
+    "text": "Dengan Information Gain dan Peter Norvig",
+    "words": 6
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0075",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 9,
+    "section": "3.4. Hasil Pengujian Support Vector Machine Dengan Information Gain dan Peter Norvig",
+    "text": "Klasifikasi Support Vector Machine dengan Information Gain dan Peter Norvig memperoleh rata-rata akurasinya 0,81. Dengan akurasi terbesar yaitu 0,92 yang didapat dari aspek umum.",
+    "words": 24
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0076",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 9,
+    "section": "3.5. Pembahasan Pengujian",
+    "text": "Dari hasil pengujian terhadap data uji yang telah dilakukan, hasil akurasi yang didapatkan adalah sebagai berikut pada Tabel 7 berikut:",
+    "words": 20
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0077",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 10,
+    "section": "4. PENUTUP",
+    "text": "Berdasarkan hasil keseluruhan proses yang sudah dilakukan dalam penelitian pengaruh Information Gain dengan perbaikan kata tidak baku menggunakan kamus slang words dan singkatan juga spelling correction menggunakan metode Peter Norvig kata pada analisis sentimen berbasis aspek didapatkan kesimpulan bahwa analisis sentimen berbasis aspek dengan Information gain tanpa normalisasi kata Peter Norvig menghasilkan akurasi yang lebih baik yaitu sebesar 83% dibandingkan dengan algoritma Support Vector Machine dengan Information Gain dan normalisasi kata Peter Norvig sebesar 81%.",
+    "words": 75
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0078",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 10,
+    "section": "4. PENUTUP",
+    "text": "Penggunaan normalisasi kata Peter Norvig tanpa Information Gain memperoleh akurasi rata-rata 82% dan klasifikasi Support Vector Machine tanpa normalisasi kata Peter Norvig dan Information Gain menghasilkan rata-rata akurasi sebesar 82%. Penurunan hasil akurasi tersebut disebabkan kesalahan dalam pengubahan kata karena kata yang dapat diubah tersebut hanya dapat mengoreksi 1 huruf yang salah.",
+    "words": 52
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0079",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 10,
+    "section": "4. PENUTUP",
+    "text": "Dari penelitian yang telah dilakukan, dapat dilakukan pengembangan lebih lanjut agar menjadi lebih baik kedepannya. Program ini sangat bergantung pada kualitas kamus daftar kalimat, sehingga kamus kalimat harus mencakup banyak kalimat yang umum dan menambahkan metode normalisasi kata yang dapat memperbaiki perubahan jarak huruf yang lebih dari 2 untuk mendapatkan hasil evaluasi yang lebih baik.",
+    "words": 55
+  },
+  {
+    "id": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek:0080",
+    "document": "2023-nurdiansyah-information-gain-analisis-sentimen-aspek",
+    "page": 10,
+    "section": "4. PENUTUP",
+    "text": "Mengenai saran yang dapat diberikan agar sistem berfungsi lebih baik pada pengembangan selanjutnya, diantaranya pada penelitian selanjutnya diharapkan untuk menambah jumlah data yang digunakan karena akan mempengaruhi proses identifikasi untuk mendapatkan hasil yang optimal.",
+    "words": 34
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0001",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 1,
+    "section": "Judul",
+    "text": "ANALISIS SENTIMEN MENGGUNAKAN SPEECH RECOGNITION DENGAN ALGORITMA NAIVE BAYES CLASSIFIER",
+    "words": 10
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0002",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Analisis sentimen atau disebut juga opini adalah proses pemahaman, penggalian, dan analisis data tekstual secara otomatis untuk mendapatkan informasi sentimen yang terkandung dalam sebuah kalimat opini terhadap suatu isu oleh seseorang, yang cenderung memiliki opini negatif atau positif. Tujuan dari penelitian ini adalah mengklasifikasikan data mahasiswa dan mahasiswi di lingkungan sekitar kampus Muhammadiyah Maluku Utara menjadi 2 kategori, positif dan negatif. Pada penelitian ini, teks yang kami gunakan berbahasa Indonesia yang memuat data responden dari kalangan umum dan mahasiswa.",
+    "words": 79
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0003",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Adapun pengembangan website layanan masyarakat untuk menampung opini dari masyarakat dan mahasiswa yang menggunakan fitur speech recognition untuk mengubah ucapan menjadi tulisan secara langsung (real-time) dalam bahasa Indonesia dengan input microphone. Opini publik yang terdapat pada website layanan publik dapat dijadikan sebagai bahan analisis apakah masyarakat dan mahasiswa memiliki sikap negatif terhadap keberadaan kampus Universitas Muhammadiyah Maluku Utara. Data yang digunakan terdiri dari 300 data yang terbagi menjadi 2 yaitu 220 untuk data latih dan 80 data untuk data uji.",
+    "words": 80
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0004",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Klasifikasi data sentimen menggunakan text mining dengan Naïve Bayes Classifier. Sebelum klasifikasi dilakukan beberapa langkah pengolahan kata, seperti: Case Folding, Cleaning, Stopword, Tokenizing dan Stemming. Hasil dari 80 data pengujian yang diklasifikasikan adalah 43 data sentimen positif dan 7 data negatif. Dapat diartikan bahwa 80 data uji yang terklasifikasi termasuk dalam kategori sentimen positif karena data negatif lebih kecil dari data dengan sentimen positif.",
+    "words": 64
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0005",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 1,
+    "section": "Abstrak",
+    "text": "Dapat diartikan bahwa data uji 80 termasuk dalam kategori sentimen karena data negatif lebih kecil dari sentimen positif. Akurasi pada algoritma Naïve Bayes Classifier memiliki nilai sebesar 62,5%.",
+    "words": 28
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0006",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "Pendahuluan",
+    "text": "Analisis sentimen atau disebut juga opini adalah proses pemahaman, penggalian, dan analisis data tekstual secara otomatis untuk mendapatkan informasi sentimen yang terkandung dalam sebuah kalimat opini terhadap suatu isu oleh seseorang, yang cenderung memiliki opini negatif atau positif. Tujuan dari penelitian ini adalah mengklasifikasikan data mahasiswa dan mahasiswi di lingkungan sekitar kampus Muhammadiyah Maluku Utara menjadi 2 kategori, positif dan negatif. Pada penelitian ini, teks yang kami gunakan berbahasa Indonesia yang memuat data responden dari kalangan umum dan mahasiswa.",
+    "words": 79
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0007",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "Pendahuluan",
+    "text": "Adapun pengembangan website layanan masyarakat untuk menampung opini dari masyarakat dan mahasiswa yang menggunakan fitur speech recognition untuk mengubah ucapan menjadi tulisan secara langsung (real-time) dalam bahasa Indonesia dengan input microphone. Opini publik yang terdapat pada website layanan publik dapat dijadikan sebagai bahan analisis apakah masyarakat dan mahasiswa memiliki sikap negatif terhadap keberadaan kampus Universitas Muhammadiyah Maluku Utara. Data yang digunakan terdiri dari 300 data yang terbagi menjadi 2 yaitu 220 untuk data latih dan 80 data untuk data uji.",
+    "words": 80
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0008",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "Pendahuluan",
+    "text": "Klasifikasi data sentimen menggunakan text mining dengan Naïve Bayes Classifier. Sebelum klasifikasi dilakukan beberapa langkah pengolahan kata, seperti: Case Folding, Cleaning, Stopword, Tokenizing dan Stemming. Hasil dari 80 data pengujian yang diklasifikasikan adalah 43 data sentimen positif dan 7 data negatif. Dapat diartikan bahwa 80 data uji yang terklasifikasi termasuk dalam kategori sentimen positif karena data negatif lebih kecil dari data dengan sentimen positif.",
+    "words": 64
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0009",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "Pendahuluan",
+    "text": "Dapat diartikan bahwa data uji 80 termasuk dalam kategori sentimen karena data negatif lebih kecil dari sentimen positif. Akurasi pada algoritma Naïve Bayes Classifier memiliki nilai sebesar 62,5%.",
+    "words": 28
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0010",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "2.1. Teori yang berkaitan dengan penelitian",
+    "text": "Seperti Penelitian pada tahun 2018 yang dilakukan oleh Adhi Viky Sudiantoro dan Eri Zuliarso tentang Analisis Sentimen Twitter Menggunakan Text Mining dengan Algoritma Naive Bayes Classifier, ada isu terkait pilkada menimbulkan banyak pendapat, tidak hanya opini positif juga opini negatif. Dari hasil uji Algoritma Naive Bayes Classifier sangat efektif digunakan sebagai proses klasifikasi tweet yang dibutuhkan dalam sistem analisis sentimen ini dimana nilai yang didapatkan dalam pengujian sampai 84%.",
+    "words": 69
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0011",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "2.1. Teori yang berkaitan dengan penelitian",
+    "text": "Penelitian lainnya pada tahun 2018 yang dilakukan oleh Muhammad Elra Ghifary R dan Richi Dwi Agustia tentang Pembangunan Aplikasi Transkrip Wawancara",
+    "words": 21
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0012",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "2.1. Teori yang berkaitan dengan penelitian",
+    "text": "Menggunakan Metode Speech Recognition. Wawancara yang dilakukan berbentuk wawancara mendalam (In-depth Interview) dan diskusi kelompok terarah (Focus Group Discussion) yang mana terdapat moderator sebagai pewawancara, responden sebagai terwawancara, dan notulis sebagai pencatat isi wawancara. Penelitian yang dilakukan dilakukan oleh (Gamaria dan Gunawan, 2018) mereka melakukan penelitian pada artikel berita dengan menerapkan metode Cross Latent Semantic Analysis (CLSA). Pada penelitian ini membandingkan metode LSA dan CLSA dengan menggunakan data yang berasal dari 240 artikel www.kompas.com.",
+    "words": 74
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0013",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "2.1. Teori yang berkaitan dengan penelitian",
+    "text": "Penelitian selanjutnya pada tahun 2022 yang dilakukan oleh Selva Indah Nurhafidah dan Falentino Sembiring tentang Analisis Sentimen Aplikasi Novel Online Di Google Play Store Menggunakan Algoritma Support Vector Machine. Membaca menurut Poerwadarminta adalah kegiatan yang meliputi melihat apa yang tertulis dan memahami atau mampu mengucapkan apa yang tertulis. Pada tahun 2022 sebuah penelitian dari I Komang Setia Buana yang berjudul Implementasi Aplikasi Speech to Text untuk Memudahkan Wartawan Mencatat Wawancara dengan Python.",
+    "words": 72
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0014",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "2.1. Teori yang berkaitan dengan penelitian",
+    "text": "Berita yang baik adalah berita yang dihasilkan dari sebuah penggalian informasi yang terampil. Oleh karena permasalahan tersebut, dibutuhkan alat perekam untuk merekam jawaban dari narasumber.",
+    "words": 25
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0015",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "2.2. Multinomial Naive Bayes Classifier",
+    "text": "Multinomial Naive Bayes Classifier merupakan model pengembangan dari algoritma bayes yang cocok dalam pengklasifikasian teks atau dokumen. Pada formula Multinomial Naive Bayes Classifier, kelas dokumen tidak hanya ditentukan dengan kata yang muncul tetapi juga jumlah kemunculannya (Witten & Frank, 2005).",
+    "words": 40
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0016",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "2.2. Multinomial Naive Bayes Classifier",
+    "text": "Inverse Document Frequency (IDF) adalah hubungan antara banyak dokumen yang memiliki kata (Document Frequency) dengan jumlah dokumen kalimat (D), sedangkan W adalah nilai bobot dari setiap kata pada sebuah dokumen, hasil dari pembobotan kata adalah sebagai dataset yang akan digunakan untuk tahap Naïve Bayes Classifier (Gamaria, 2017).",
+    "words": 47
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0017",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 2,
+    "section": "2.3. Speech Recognition",
+    "text": "Speech Recognition adalah sebuah proses dan teknologi yang berkaitan untuk mengubah sebuah percakapan atau speech ke dalam bentuk kata-kata yang sesuai atau entitas melalui algoritma tertentu yang diimplementasikan di dalam perangkat atau komputer. Aplikasi speech recognition sudah termasuk voice dialing, call routing, interactive voice response, data entry and dictation, voice command and control, gaming, structured document, appliance control by voice, computer-aided language learning, content-based spoken audio search, dan robotics (Häb-Umbach dkk., 2015).",
+    "words": 72
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0018",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 3,
+    "section": "2.4. Metode Penelitian",
+    "text": "Penelitian Analisis Sentimen Menggunakan Speech Recognition Dengan Algoritma Naïve Bayes Classifier Studi Kasus Universitas Muhammadiyah Maluku Utara dapa dilihat pada gambar skema di bawah ini:",
+    "words": 25
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0019",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 3,
+    "section": "2.5. Sistem yang diusulkan",
+    "text": "Perancangan sistem yang diusulkan berupa aplikasi analisis sentimen dimana sistem tersebut menggunakan teknologi Speech Recognition untuk memproses suara dari responden menjadi sebuah text yang akan diproses dan mendapatkan hasil sentimen dari responden. Dengan menggunakan sistem ini dapat membantu dalam mengolah sebuah informasi secara langsung (real time) dan otomatis untuk merubah ucapan menjadi tulisan sehingga mempercepat untuk mendapatkan informasi.",
+    "words": 58
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0020",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 3,
+    "section": "2.5. Sistem yang diusulkan",
+    "text": "Sentimen",
+    "words": 1
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0021",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 3,
+    "section": "Hasil Dan Pembahasan",
+    "text": "Pembangunan aplikasi Analisis Sentimen yang menggunakan pengenalan ucapan atau Speech Recognition dengan menggunakan algoritma Naive Bayes Classifier studi kasus Universitas Muhammadiyah Maluku Utara, yang didasarkan pada rancangan yang telah dibahas sebelumnya.",
+    "words": 31
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0022",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 3,
+    "section": "3.1.1. Halaman Utama",
+    "text": "Tampilan utama dari sisi pengguna atau user pengunjung seperti masyarakat dan mahasiswa ataupun publik yang berkepantingan untuk memberikan pengaduan melalui website layanan publik Universitas Muhammadiyah Maluku Utara.",
+    "words": 27
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0023",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 3,
+    "section": "3.1.2. Halaman Pengaduan",
+    "text": "Halaman Pengaduan memuat latar belakang singkat tentang Universitas Muhammadiyah Maluku Utara dan pertanyaan mengenai pendapat dari pengunjung pada website pelayanan publik tenatang keberadaan kampus Universitas Muhammadiyah Maluku Utara, terdapat tombol untuk fitur speech recognition atau pengenalan ucapan untuk memudahkan pengunjung agar dapat memberikan pendapat atau komentar menggunakan",
+    "words": 47
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0024",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 3,
+    "section": "3.1.2. Halaman Pengaduan",
+    "text": "suara sebagai inputan.",
+    "words": 3
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0025",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 4,
+    "section": "3.2.1. Halaman Utama",
+    "text": "Halaman Utama terdapat informasi berupa visualisasi dalam bentuk grafik batang dan grafik pie yang memvisualisasikan data positif, negatif dan dataset, terdapat pula informasi berupa numerik yang menampilkan jumlah dataset, positif dan negatif.",
+    "words": 32
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0026",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 4,
+    "section": "3.2.2. Halaman Hasil Klasifikasi",
+    "text": "Halaman Hasil Klasifikasi dalam bentuk tabel, pada data tersebut hasil komentar telah diolah melalui Text Processing dan juga Classification menggunakan algoritma Naive Bayes Classifier untuk mengidentifikasi dan mengelompokkan data sentimen dari responden, pada halaman tersebut juga terdapat fitur Print dan Search.",
+    "words": 41
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0027",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 4,
+    "section": "3.3. Pengujian",
+    "text": "Hasil pengujian Algoritma Naive Bayes Classifier sebagai tahap klasifikasi analisis sentimen pelayanan publik mengenai keberadaan kampus Universitas Muhammadiyah Maluku Utara sangat diperlukan dalam sistem analisis sentimen ini dimana nilai yang didapat pada pengujian tersebut adalah sampai dengan 62,5%, berdasarkan data uji dari 80 responden, 53, 75% termasuk dalam kategori positif, 8,75% termasuk dalam kategori negatif, artinya dari 80 data uji sebanyak 43 data responden termasuk dalam kategori positif, 7 data responden dalam kategori negatif, sedangkan 30 data responden tidak termasuk dalam kategori positif atau negatif.",
+    "words": 85
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0028",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 4,
+    "section": "Simpulan Dan Saran",
+    "text": "Telah dikembangkan sistem analisis sentimen berbasis website sebagai sarana pelayanan publik di Universitas Muhammadiyah Maluku Utara dengan menggunakan bahasa pemrograman Python dan MySQL. Berdasarkan hasil analisis, perancangan, dan pengujian yang didapatkan, sistem analisis sentimen pelayanan publik di Universitas Muhammadiyah Maluku Utara menggunakan speech recognition untuk memudahkan pengunjung dalam memberikan komentar atau sentimen tentang keberadaan Kampus Universitas Muhammadiyah Maluku Utara. Analisis sentimen ini dapat diperluas tidak hanya terbatas pada masyarakat atau mahasiswa yang berada di sekitar Kampus Universitas Muhammadiyah Maluku Utara.",
+    "words": 80
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0029",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 4,
+    "section": "Simpulan Dan Saran",
+    "text": "Algoritma untuk proses analisis ini juga dapat menggunakan algoritma data mining lainnya, sehingga diperoleh perbandingan hasil analisis antara Naive Bayes Classifier dengan algoritma lain seperti Support Vector Machine atau SVM.",
+    "words": 30
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0030",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 4,
+    "section": "Simpulan Dan Saran",
+    "text": "Pustaka Acuan",
+    "words": 2
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0031",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 4,
+    "section": "Simpulan Dan Saran",
+    "text": "Anwar, A. (2019). Pengertian dan Sejarah Bahasa Pemrograman Python. ilmuti.org.",
+    "words": 10
+  },
+  {
+    "id": "2023-tamrin-speech-recognition-naive-bayes-sentimen:0032",
+    "document": "2023-tamrin-speech-recognition-naive-bayes-sentimen",
+    "page": 4,
+    "section": "Simpulan Dan Saran",
+    "text": "Buana, I. K. S. (2020). Implementasi Aplikasi Speech to Text untuk Memudahkan Wartawan Mencatat Wawancara dengan Python. Jurnal Sistem Dan Informatika (JSI).",
+    "words": 22
+  }
+]
